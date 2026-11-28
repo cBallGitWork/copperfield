@@ -2,7 +2,7 @@
   "manifest": {
     "season": "26-27",
     "gameweek": 12,
-    "exportedAt": "2026-11-28T16:21:59.883Z",
+    "exportedAt": "2026-11-28T21:16:34.466Z",
     "rows": 20,
     "sources": [
       {
@@ -15,7 +15,7 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-28T16:21:59.883Z",
+  "fetchedAt": "2026-11-28T21:16:34.466Z",
   "source": "rotowire+ffscout",
   "clubs": {
     "MUN": {
@@ -75,6 +75,10 @@
       ],
       "lineup": "confirmed",
       "absent": [
+        {
+          "code": 95658,
+          "status": "OUT"
+        },
         {
           "code": 535301,
           "status": "OUT"
@@ -151,6 +155,26 @@
       "lineup": "confirmed",
       "absent": [
         {
+          "code": 75115,
+          "status": "QUES"
+        },
+        {
+          "code": 183656,
+          "status": "QUES"
+        },
+        {
+          "code": 593174,
+          "status": "QUES"
+        },
+        {
+          "code": 194010,
+          "status": "QUES"
+        },
+        {
+          "code": 543295,
+          "status": "QUES"
+        },
+        {
           "code": 502500,
           "status": "OUT"
         },
@@ -159,23 +183,7 @@
           "status": "OUT"
         },
         {
-          "code": 183656,
-          "status": "OUT"
-        },
-        {
-          "code": 593174,
-          "status": "OUT"
-        },
-        {
-          "code": 194010,
-          "status": "OUT"
-        },
-        {
           "code": 472713,
-          "status": "OUT"
-        },
-        {
-          "code": 543295,
           "status": "OUT"
         }
       ]
@@ -236,7 +244,12 @@
         }
       ],
       "lineup": "confirmed",
-      "absent": []
+      "absent": [
+        {
+          "code": 226182,
+          "status": "OUT"
+        }
+      ]
     },
     "COV": {
       "formation": "3-4-2-1",
@@ -296,11 +309,15 @@
       "lineup": "confirmed",
       "absent": [
         {
-          "code": 539142,
-          "status": "OUT"
+          "code": 210156,
+          "status": "QUES"
         },
         {
-          "code": 210156,
+          "code": 661888,
+          "status": "QUES"
+        },
+        {
+          "code": 539142,
           "status": "OUT"
         },
         {
@@ -313,10 +330,6 @@
         },
         {
           "code": 176412,
-          "status": "OUT"
-        },
-        {
-          "code": 661888,
           "status": "OUT"
         }
       ]
@@ -436,10 +449,6 @@
       ],
       "lineup": "confirmed",
       "absent": [
-        {
-          "code": 199796,
-          "status": "QUES"
-        },
         {
           "code": 449871,
           "status": "OUT"
@@ -813,7 +822,7 @@
           "prob": 0.9
         },
         {
-          "code": 477555,
+          "code": 184349,
           "prob": 0.9
         },
         {
@@ -833,6 +842,10 @@
       "absent": [
         {
           "code": 174874,
+          "status": "OUT"
+        },
+        {
+          "code": 477555,
           "status": "OUT"
         },
         {
@@ -1216,11 +1229,11 @@
           "prob": 0.9
         },
         {
-          "code": 547719,
+          "code": 232653,
           "prob": 0.9
         },
         {
-          "code": 232653,
+          "code": 547719,
           "prob": 0.9
         },
         {
