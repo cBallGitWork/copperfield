@@ -224,7 +224,7 @@ function Day({ at, weekday, deskOnly }: { at: string | null; weekday: boolean; d
         DASH
       ) : (
         <>
-          <span className={weekday ? "" : "hidden lg:inline"}>{londonWeekday(at)} </span>
+          <span className={weekday ? "" : "hidden lg:inline"}>{londonWeekday(at)}{"\u00a0"}</span>
           {londonDayMonth(at)}
         </>
       )}
