@@ -87,6 +87,8 @@ export interface DayPoints {
 export interface DraftSide {
   teamId: string;
   name: string;
+  /** The league's short name for the side, "Bannan"; null when it has none. */
+  short: string | null;
   /** Fantrax's total to the cut-off. */
   total: number | null;
   /** The same points by London day, in order: the running score. */

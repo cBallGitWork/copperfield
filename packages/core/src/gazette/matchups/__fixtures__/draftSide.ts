@@ -11,6 +11,6 @@ export function eleven(tag: string, over: Record<number, DraftMan> = {}): DraftM
 }
 
 /** A side with its eleven and bench, the bench numbered to come on in the order given, its total scored on one day. */
-export function draftSide(name: string, total: number, men: DraftMan[], bench: DraftMan[] = [], byDay: DayPoints[] = [{ day: SATURDAY, points: total }]): DraftSide {
-  return { teamId: name, name, total, byDay, eleven: men, bench, subOrder: bench.map((m) => m.fantraxId) };
+export function draftSide(name: string, total: number, men: DraftMan[], bench: DraftMan[] = [], byDay: DayPoints[] = [{ day: SATURDAY, points: total }], short: string | null = null): DraftSide {
+  return { teamId: name, name, short, total, byDay, eleven: men, bench, subOrder: bench.map((m) => m.fantraxId) };
 }
