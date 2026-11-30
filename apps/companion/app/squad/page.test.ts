@@ -2,28 +2,28 @@ import { describe, expect, it, vi } from "vitest";
 
 const reads = vi.hoisted(() => ({ signedIn: vi.fn() }));
 vi.mock("../session", () => ({ signedIn: reads.signedIn }));
+vi.mock("next/navigation", () => ({
+  redirect: (to: string) => {
+    throw new Error(`redirect ${to}`);
+  },
+}));
 vi.mock("./SquadIndex", () => ({ default: function SquadIndex() {} }));
-vi.mock("./SignIn", () => ({ default: function SignIn() {} }));
 vi.mock("../league/SectionNav", () => ({ default: () => null }));
-vi.mock("../components/shell/PageHeader", () => ({ default: () => null }));
 
 import SquadsPage from "./page";
 import SquadIndex from "./SquadIndex";
+import { signInFor } from "../playersGate";
 
 /** The page's props for a query. */
 const props = (query: { next?: string }) => ({ searchParams: Promise.resolve(query) });
 
-/** The elements a page drew, one level down. */
-const drawn = (page: unknown) => [(page as { props: { children: unknown } }).props.children].flat();
 
 // 17 Nov 2026: crawlers followed the player gate to /squad and paid a Fantrax read each.
 describe("the player gate's landing", () => {
-  it("draws only the code box for a signed-out reader the gate sent, reading no league", async () => {
+  // 30 Nov 2026: signing in here lit Draft on the rail, so the gate signs in under Data; old links follow it there.
+  it("forwards a signed-out reader the gate sent to Data's sign-in, reading no league", async () => {
     reads.signedIn.mockResolvedValue(false);
-    const page = await SquadsPage(props({ next: "/players/stats" }));
-    expect((page as { type: unknown }).type).not.toBe(SquadIndex);
-    const signIn = drawn(page).find((child) => (child as { type?: { name?: string } }).type?.name === "SignIn");
-    expect((signIn as { props: { next: string } }).props.next).toBe("/players/stats");
+    await expect(SquadsPage(props({ next: "/players/stats" }))).rejects.toThrow(`redirect ${signInFor("/players/stats")}`);
   });
 
   it("draws the squads for a signed-in reader, even with a page to return to", async () => {

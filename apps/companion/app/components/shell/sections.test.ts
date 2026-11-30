@@ -21,6 +21,7 @@ import {
 } from "./sections";
 import { LEAGUE } from "../../league/routes";
 import { POOL } from "../../players/routes";
+import { SIGN_IN } from "../../playersGate";
 import { PREM, PREM_FIXTURES, premFixturesHref } from "../../prem/routes";
 import config from "../../../next.config";
 import { MY_TEAM, SQUAD } from "../../squad/routes";
@@ -119,6 +120,8 @@ describe("which phone tab lights", () => {
     [`${PREM}/match/12345`, "Prem"],
     [POOL, "Data"],
     [`${POOL}/abc`, "Data"],
+    // 30 Nov 2026: the gate's sign-in lit Draft, sharing `/squad` with the index.
+    [SIGN_IN, "Data"],
   ];
 
   for (const matchday of [false, true]) {
