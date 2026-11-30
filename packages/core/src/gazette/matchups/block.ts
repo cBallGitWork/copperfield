@@ -99,12 +99,19 @@ function lastLines(ctx: MatchupContext): string[] {
   });
 }
 
+/** Each side's short name, for after its full name once; a side without one, or whose short is its name, has none. */
+function shortLine(ctx: MatchupContext): string | null {
+  const shorts = SIDES.map((w) => ctx.state[w].side).flatMap((s) => (s.short === null || s.short === s.name ? [] : [`${s.short} for ${s.name}`]));
+  return shorts.length === 0 ? null : `SHORT NAMES, for each side after its full name once: ${listed(shorts, "and")}.`;
+}
+
 export function matchupBlock(ctx: MatchupContext, n: number): string {
   const angle = ctx.angle;
   const cast = new Set(angle?.cast ?? []);
   const line = (t: Thread) => `- ${told(ctx, t)}`;
   return briefOf([
     `MATCH-UP ${n}: ${ctx.state.home.side.name} v ${ctx.state.away.side.name}${n === 1 ? ", THE LEAD" : ""}`,
+    shortLine(ctx),
     ctx.derby ? derbyBrief(ctx.derby) : null,
     `THE RESULT, printed above your words, never in them: ${ctx.state.score}.`,
     angle === null ? "THE STORY: the result alone." : `THE STORY, which your first sentence tells: ${told(ctx, angle.story)}`,

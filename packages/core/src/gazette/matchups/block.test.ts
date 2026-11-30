@@ -41,3 +41,11 @@ describe("matchupBlock's cast", () => {
     expect(block).toContain("- 123: an early off");
   });
 });
+
+describe("matchupBlock's short names", () => {
+  it("gives each side's short name for after its full name, and none for a side without one or whose short is its name", () => {
+    const ctx = contextOf(draftSide("If anyone can, Bannan can", 53, eleven("b"), [], undefined, "Bannan"), draftSide("its_ohi", 30, eleven("o"), [], undefined, "its_ohi"));
+    expect(matchupBlock(ctx, 1)).toContain("SHORT NAMES, for each side after its full name once: Bannan for If anyone can, Bannan can.");
+    expect(matchupBlock(contextOf(draftSide("A", 40, eleven("h")), draftSide("B", 30, eleven("a"))), 1)).not.toContain("SHORT NAMES");
+  });
+});

@@ -46,6 +46,7 @@ import { draftManOf, type ManReads } from "./draftMen";
 import { draftPast, pastAngles, pastProse } from "./draftPast";
 import { draftSeason, gameweekFacts, placeOf, ranksAfter, sweepOf } from "./draftSeason";
 import { earlierSheets } from "./earlierSheets";
+import shortNames from "../../data/leagues/short-names.json";
 
 // The draft match-up desk's reads for one gameweek, made into each match-up's facts and story at its end: Fantrax's
 // points by London day, bench orders and fitness news, the football layer's goals and minutes, the table, runs, meetings
@@ -125,6 +126,7 @@ export async function draftDesk(gameweek: number): Promise<DraftDesk> {
     return {
       teamId,
       name: team.teamName,
+      short: shortNames.shortNames[teamId as keyof typeof shortNames.shortNames]?.short ?? null,
       total: days === undefined ? null : days.reduce((sum, d) => sum + d.points, 0),
       byDay: days ?? [],
       eleven: sheet.starters.map((m) => draftMan(m, sheet)),

@@ -26,7 +26,7 @@ EACH MATCH-UP, in the brief's order, the first being the lead, is a short report
 NAMES, as UK reports give them:
 - The first time a man appears, give him as the brief's THE CAST or THE RETURNS gives him: his club and full name, with no "the" before them and never a position. After that, his surname alone, and a surname alone never before his full name in that match-up. Never a first name alone, an initial or a name cut short, and every sentence ends complete.
 - Never set a man's club after his name with "of", and never write a man's club as the side he kept out: he keeps a clean sheet for his club.
-- A side's name takes a plural verb, and it prints as its manager wrote it, even at the start of a sentence.
+- A side's name takes a plural verb. Give a side's full name once in a match-up, as its manager wrote it; after that, the short name SHORT NAMES gives it, where it gives one. Never open a sentence with a name that starts lower-case, and never add 's to a side's name that is a phrase: rewrite the sentence instead.
 
 THE GAME, in the words UK football writers use, never the same one twice on the page and never "returned" for points:
 - Reserves: when a man in a side's eleven did not play, a reserve comes off the bench automatically. Say it the way managers do: Millar did not play, so Meunier subbed on, or came off the bench, or was auto-subbed on, never auto-subbed alone, which reads as taken off. A reserve played his own match in full; he is never a Premier League substitute. Only a man the brief gives as coming on for his side came off the bench; a man in the eleven started for his side.
