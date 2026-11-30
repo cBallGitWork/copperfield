@@ -9,6 +9,7 @@ vi.mock("../components/shell/PageHeader", () => ({ default: () => null }));
 
 import SquadsPage from "./page";
 import SquadIndex from "./SquadIndex";
+import { SCOUT } from "../titles";
 
 /** The page's props for a query. */
 const props = (query: { next?: string }) => ({ searchParams: Promise.resolve(query) });
@@ -24,6 +25,14 @@ describe("the player gate's landing", () => {
     expect((page as { type: unknown }).type).not.toBe(SquadIndex);
     const signIn = drawn(page).find((child) => (child as { type?: { name?: string } }).type?.name === "SignIn");
     expect((signIn as { props: { next: string } }).props.next).toBe("/players/stats");
+  });
+
+  // 30 Nov 2026: tapping Data signed out landed on a bar reading "Squads".
+  it("names the bar for the section the reader asked for, not the squads", async () => {
+    reads.signedIn.mockResolvedValue(false);
+    const page = await SquadsPage(props({ next: "/players" }));
+    const header = drawn(page).find((child) => (child as { props?: { title?: string } }).props?.title !== undefined);
+    expect((header as { props: { title: string } }).props.title).toBe(SCOUT);
   });
 
   it("draws the squads for a signed-in reader, even with a page to return to", async () => {
