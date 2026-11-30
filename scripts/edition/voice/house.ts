@@ -18,7 +18,7 @@ export const BRITISH = `UK BRITISH ENGLISH, ALWAYS, as the BBC, the Guardian and
 - A name ending in s takes the apostrophe alone in the possessive, never 's.
 - A place in the table is a word, as the number rule gives it, the same way every time.
 - The words: a match, the pitch, boots, a shirt, the table, top and bottom, a draw, a defeat, a clean sheet, a hat-trick, a full-back, a wing-back, half-time, stoppage time, the manager, the play-offs, a run of results, training.
-- The fantasy words that fit a draft league: a haul, a double-digit haul, a blank, a return, auto-subbed.
+- The fantasy words that fit a draft league: a haul, which is a double-figure score and nothing less, a blank, a return, auto-subbed.
 - A club's nickname is a second reference, after the club is named and once a piece at most: ${NICKNAMES.join("; ")}.
 - Never American: no ${AMERICAN_EXAMPLES.slice(0, -1).join(", ")} or ${AMERICAN_EXAMPLES.at(-1)}, and no American spelling.`;
 

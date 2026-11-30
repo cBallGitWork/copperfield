@@ -2,7 +2,7 @@ import { CLEAN_SHEET_MINUTES, DRAFT_DESK, DRAFT_NEWS } from "../../config";
 import { blank } from "../../league/autoSubs";
 import type { MatchupContext } from "./brief";
 import { counted } from "./state";
-import { benchLines, clubLines, fitnessLine, isLate, keeperHauled, lostCleanLine, minutesLine, newLine, pts, returnCount, scoredLine, uncoveredLine, whenScored } from "./stories";
+import { benchLines, clubLines, fitnessLine, hauled, isLate, keeperHauled, lostCleanLine, minutesLine, newLine, pts, returnCount, scoredLine, uncoveredLine, whenScored } from "./stories";
 import { thread, type Thread, type ThreadKind } from "./thread";
 import { SIDES, otherSide } from "../side";
 import type { DraftMan, GoalTime, SlotWorth } from "./types";
@@ -46,8 +46,8 @@ export function manThreads(ctx: MatchupContext, worth: SlotWorth, gameweek: numb
       const scored = scoredLine(m, worth);
       if (scored !== null && keeperHauled(m, worth)) {
         const [base, cap] = DRAFT_NEWS.weight["keeper-haul"];
-        add("keeper-haul", [m], [named(m, scored)], false, Math.min(cap, base + DRAFT_NEWS.keeperHaulPerPoint * ((m.points ?? 0) - DRAFT_DESK.keeperHaul)));
-      } else if (scored !== null && returnCount(m) > 1) add("haul", [m], [named(m, scored)]);
+        add("keeper-haul", [m], [named(m, scored)], false, Math.min(cap, base + DRAFT_NEWS.keeperHaulPerPoint * ((m.points ?? 0) - DRAFT_DESK.haul)));
+      } else if (scored !== null && hauled(m)) add("haul", [m], [named(m, scored)]);
       const hit = crossfire(m, counted(them));
       if (hit !== null) add("crossfire", [m, hit.victim], [named(m, `scored ${whenScored(hit.t)}, the goal that cost ${hit.victim.name} his clean sheet for ${them.side.name}`)]);
       for (const t of m.scoredAt.filter(isLate)) add("late-goal", [m], [named(m, `scored ${whenScored(t)}`)], t.added !== undefined);

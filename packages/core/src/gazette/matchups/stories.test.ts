@@ -12,11 +12,15 @@ describe("a draft man's facts, each in its own line", () => {
   it("says what a man who returned scored, a late goal with its time, and nothing for a blank", () => {
     expect(scoredLine(draftMan("Isak", "F", 11, 90, 0, { goals: 1, assists: 1, scoredAt: [goalAt(90, 4)] }), worth)).toBe("hauled 11: a goal in added time (90+4) and an assist");
     expect(scoredLine(draftMan("Hall", "D", 8, 90, 0, { goals: 1, scoredAt: [goalAt(30)] }), worth)).toBe("got 8: a goal");
+    // A haul is double figures, as fantasy managers say it: two returns for nine points is not one.
+    expect(scoredLine(draftMan("Barnes", "M", 9, 90, 0, { goals: 1, assists: 1, scoredAt: [goalAt(30)] }), worth)).toBe("got 9: a goal and an assist");
+    expect(scoredLine(draftMan("Ajer", "D", 14, 90, 0, { goals: 1, cleanSheets: 1, scoredAt: [goalAt(30)] }), worth)).toBe("hauled 14: a goal and a clean sheet");
     expect(scoredLine(draftMan("Giles", "D", 1, 90), worth)).toBeNull();
   });
 
-  it("calls a keeper's 8 or more a haul, and knows a keeper by the league's goalie slot, not a missing goal price", () => {
-    expect(scoredLine(draftMan("Pickford", "G", 9, 90, 0, { cleanSheets: 1 }), worth)).toBe("hauled 9 in goal, a clean sheet among it");
+  it("calls a keeper's double figures a haul, and knows a keeper by the league's goalie slot, not a missing goal price", () => {
+    expect(scoredLine(draftMan("Pickford", "G", 10, 90, 0, { cleanSheets: 1 }), worth)).toBe("hauled 10 in goal, a clean sheet among it");
+    expect(scoredLine(draftMan("Pickford", "G", 9, 90, 0, { cleanSheets: 1 }), worth)).toBe("got 9: a clean sheet");
     expect(scoredLine(draftMan("Hall", "D", 9, 90, 0, { goals: 1 }), { ...worth, returns: {}, keeper: "G" })).toBe("got 9: a goal");
   });
 

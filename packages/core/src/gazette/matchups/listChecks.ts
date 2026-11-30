@@ -6,6 +6,7 @@ import { blanked } from "../proofing";
 import { surname } from "../../names";
 import type { MatchupContext } from "./brief";
 import { everyMan } from "./state";
+import { hauled } from "./stories";
 import { SIDES } from "../side";
 import type { DraftMan } from "./types";
 import type { DraftPiece } from "./writing";
@@ -121,10 +122,10 @@ export function listFaults(piece: DraftPiece, ctx: MatchupContext, at: number, b
   const most = at === 0 ? DRAFT_WRITING.leadMen : DRAFT_WRITING.men;
   const everyone = named(prose, men);
   if (everyone.length > most) flag(`more than ${most} men in one match-up`, everyone.map((m) => m.man.name).join(", "));
-  // A haul is more than one return, or a keeper's haul the brief itself calls one.
+  // A haul is double figures, as fantasy managers say it.
   for (const s of all.filter((x) => /\bhaul/iu.test(x))) {
     const who = named(s, men);
-    if (who.length === 1 && who[0].man.goals + who[0].man.assists + who[0].man.cleanSheets < 2 && !block.includes(`${who[0].man.name} hauled`)) flag("a haul is more than one return", s);
+    if (who.length === 1 && !hauled(who[0].man)) flag("a haul is a double-figure score", s);
   }
   // Each fact once: a score told twice is the tell.
   const scores = [...prose.matchAll(SCORE)].map((m) => m[0]);
