@@ -2,12 +2,11 @@ import { clubById, londonDayAndTime, openingGameweek } from "@epl/core";
 import { named } from "../components/gazette/named";
 import Teaser from "../components/gazette/Teaser";
 import Brief from "../components/gazette/Brief";
-import Drawing from "../components/gazette/Drawing";
 import Splash from "../components/gazette/Splash";
 import Deals from "../components/gazette/Deals";
 import Lead from "../components/gazette/Stories";
-import Picture from "../components/gazette/Picture";
-import StoryFace, { hasPicture } from "../components/gazette/StoryFace";
+import { hasPicture } from "../components/gazette/StoryFace";
+import SplashPicture from "../components/gazette/SplashPicture";
 import Masthead from "../components/gazette/Masthead";
 import ReadViews from "../components/shell/ReadViews";
 import TeamOfTheWeek from "../components/gazette/TeamOfTheWeek";
@@ -54,17 +53,11 @@ export default async function GazettePage() {
   // Twin shoulders carry pictures together or not at all: headlines at two heights read as a fault.
   const shouldersPictured = shoulders.every(hasPicture);
   const briefs = paper.filed.slice(SHOULDER_STORIES + 1, HEADLINES_SHOWN + 1);
-  // The lead: the splash's picture (the drawing, the story's own, else the desk's) over its headline.
+  // The lead: the splash's own picture, if it has one, over its headline.
   const splash = paper.filed[0];
   const lead = splash ? (
     <>
-      {splash.image !== null ? (
-        <Drawing story={splash} />
-      ) : hasPicture(splash) ? (
-        <StoryFace story={splash} clubs={clubs} rank="splash" />
-      ) : paper.stories[0] ? (
-        <Picture lead={paper.stories[0]} who={who} clubs={clubs} />
-      ) : null}
+      <SplashPicture story={splash} clubs={clubs} />
       <Splash story={splash} />
     </>
   ) : paper.stories[0] ? (
@@ -85,7 +78,7 @@ export default async function GazettePage() {
         {/* The lead column: no gutter beside the sidebar, so a full-bleed picture stops at its edge. */}
         <div className="flex flex-col gap-5 @3xl:[--page-gutter:0px]">
           {/* The lead is journalism at all times, as a headline: the article is at `/paper/{slug}`.
-              A filed column leads over the desk's own story and keeps the desk's picture. */}
+              A filed column leads over the desk's own story. */}
           {lead !== null ? (
             // A phone stacks the three ranks; from 28rem the stories are one grid of equal cards,
             // the lead across two columns, and two rows too from 42rem, where the grid is three wide.

@@ -57,8 +57,9 @@ business, and when lineups lock.
 3. **The lead** — a full-bleed picture band, then a headline set larger
    than anything but the masthead, and a standfirst. See *The lead* below.
 4. **The column**, when one has been filed about this round — and then it
-   *leads*, taking the picture the desk chose and dropping the desk's own
-   headline. It runs as a **splash** (`gazette/Splash`): the
+   *leads*, dropping the desk's own headline and picture. It prints its own
+   picture or none: never the desk's man over another story's headline (Craig,
+   30 Nov 2026). It runs as a **splash** (`gazette/Splash`): the
    headline, the deck, the ornament rule, and the dateline with its writer's name,
    ending "read on".
    See *The written column* below.
@@ -87,8 +88,8 @@ business, and when lineups lock.
    deleted on 9 Oct with the other retired columns; `normalizeStory` refuses a
    filed one, so it prints nowhere.
 
-   The splash's own picture is `gazette/Drawing` when CI drew one and
-   `gazette/Face` otherwise; it was `Splash.tsx` until 3 Sep 2026, which is the
+   The splash's own picture (`gazette/SplashPicture`) is `gazette/Drawing` when CI drew one,
+   its own man or columnist otherwise, and nothing when it has neither; it was `Splash.tsx` until 3 Sep 2026, which is the
    wrong word for a photograph — a paper's splash is its top story, and that
    name is now on the component that prints one.
 
