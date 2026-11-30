@@ -74,9 +74,16 @@ export async function matchReads(gameweek: number, fixtures: readonly DatedFixtu
     const homeTeam = detail.teams[0]?.team.id;
     out.set(ours.code, plGoals(detail, optaToCode).map((g) => ({ ...g, clubId: String(g.teamId) === String(homeTeam) ? ours.homeClubId : ours.awayClubId, kickoff: ours.kickoff })));
     const sheets = plTeamSheets(detail, optaToCode);
-    if (sheets !== null) starters.set(ours.code, new Set([...sheets.home.lineup, ...sheets.away.lineup].flatMap((man) => (man.code === null ? [] : [man.code]))));
+    const joined = sheets === null ? null : joinedStarters(sheets.home.lineup, sheets.away.lineup);
+    if (joined !== null) starters.set(ours.code, joined);
   }
   return { goals: out, starters, offs };
+}
+
+/** Both sides' starters by FPL code; null when nobody joins, which is a feed that lost its ids, never a match of substitutes. */
+export function joinedStarters(home: readonly { code: number | null }[], away: readonly { code: number | null }[]): Set<number> | null {
+  const codes = new Set([...home, ...away].flatMap((man) => (man.code === null ? [] : [man.code])));
+  return codes.size === 0 ? null : codes;
 }
 
 /** Whether a man started, from the sheets of the matches he played; null when one of them has no sheet, so a sheet
