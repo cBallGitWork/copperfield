@@ -38,7 +38,7 @@ export function weightOf(m: ReportMan, involved: number): number {
 }
 
 /** The match's sections, weightiest first, `budget` at most. Themes in this order fill it: owned men on the two sides of one
- *  head-to-head; owned points left on a bench; claims this gameweek; a free agent with the points and a second reason
+ *  head-to-head; owned points left on a bench; claims this gameweek; an owned man who scored or made one, where none of those did; a free agent with the points and a second reason
  *  (a goal or an assist, a first league start, dropped this week) alone; any other owned man; the other free agents in
  *  one section. Free agents who do not fit alone share the last place. */
 export function pickSections(men: readonly ReportMan[], events: readonly MatchEvent[], budget: number, star: ReportMan | null): SectionPick[] {
@@ -72,7 +72,11 @@ export function pickSections(men: readonly ReportMan[], events: readonly MatchEv
   const must = free.filter((m) => Math.abs(m.points ?? 0) >= newsPoints && (involved(m) > 0 || firstLeagueStart(m) || m.dropped !== null));
   const others = free.filter((m) => !must.includes(m));
 
-  const picks = [...ties, ...group(bench), ...group(claims)].slice(0, budget);
+  // The page is the league's: where no section yet tells a league man who scored or made one, the weightiest such man is
+  // told before any free agent.
+  const told = [...ties, ...group(bench), ...group(claims)];
+  const scorer = told.some((p) => p.men.some((m) => m.holder !== null && involved(m) > 0)) ? undefined : owned.find((m) => involved(m) > 0 && take(m));
+  const picks = [...told, ...(scorer === undefined ? [] : [one(scorer)])].slice(0, budget);
   const room = budget - picks.length;
   if (room > 0 && must.length > room) {
     // More free agents to tell than places: the weightiest stand alone, the rest share the last place.

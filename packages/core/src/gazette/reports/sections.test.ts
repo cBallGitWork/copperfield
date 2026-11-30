@@ -49,9 +49,10 @@ describe("pickSections' themes and budget", () => {
   const free = (code: number, name: string, points: number) => reportMan(code, name, "away", { points });
   const held = (code: number, name: string, points: number) => reportMan(code, name, "home", { points, holder: heldBy("Notemail") });
 
-  it("holds the budget: free agents who outscored every owned man share one section rather than pass it", () => {
+  it("tells a league man who scored or made one before free agents who outscored him, who share what is left", () => {
     const match = matchInput([held(1, "Bukayo Saka", 6), free(3, "Cole Palmer", 9), free(4, "Enzo Fernandez", 8)], [moment("10", "goal", [3, null]), moment("20", "goal", [4, null]), moment("30", "goal", [1, null])], [1, 2]);
-    expect(picked(match, 1)).toEqual(["Cole Palmer + Enzo Fernandez"]);
+    expect(picked(match, 1)).toEqual(["Bukayo Saka"]);
+    expect(picked(match, 2)).toEqual(["Cole Palmer + Enzo Fernandez", "Bukayo Saka"]);
   });
 
   it("ranks by points and news, never by the Star man's mark", () => {
