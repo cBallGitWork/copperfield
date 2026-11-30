@@ -26,3 +26,9 @@ export function settleAfter(
   if (since !== null && since <= rules.lifetime) return null;
   return rules.settle;
 }
+
+/** Seconds until a second refresh after a tap onto another page, or null: the tap drew a copy fetched ahead, which a read
+ *  past its lifetime answered with its old reading. `from` is null on the open, which `settleAfter` decides. */
+export function landedAfter(from: string | null, to: string, settle: number): number | null {
+  return from === null || from === to ? null : settle;
+}
