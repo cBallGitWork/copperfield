@@ -17,22 +17,22 @@ describe("the stakes on gameweek 6's Sunday page", () => {
   });
 
   it("says Kamada's and Pino's points are on their sides' benches, and whom one plays, never how the tie stands", () => {
-    expect(stakeOf("Daichi Kamada")).toBe("The Truffle Pigs has Kamada on the bench, for eight points against Cowthenbeef; domeitalycoach has Pino on the bench, for six points.");
+    expect(stakeOf("Daichi Kamada")).toBe("The Truffle Pigs have Kamada on the bench, for eight points against Cowthenbeef; domeitalycoach have Pino on the bench, for six points.");
   });
 
   it("names a head-to-head once on the page, on the section with both its sides", () => {
     expect(page.join("\n").match(/against (?:The Raccoons|domeitalycoach)\b/gu)).toHaveLength(1);
-    expect(stakeOf("Erling Haaland")).toBe("The Raccoons has Haaland, for six points; domeitalycoach has Donnarumma, for eight points.");
-    expect(stakeOf("Kiernan Dewsbury-Hall")).toBe("The Raccoons has Dewsbury-Hall, for 11 points; domeitalycoach claimed Maitland-Niles on Wednesday, for five points against The Raccoons.");
+    expect(stakeOf("Erling Haaland")).toBe("The Raccoons have Haaland, for six points; domeitalycoach have Donnarumma, for eight points.");
+    expect(stakeOf("Kiernan Dewsbury-Hall")).toBe("The Raccoons have Dewsbury-Hall, for 11 points; domeitalycoach claimed Maitland-Niles on Wednesday, for five points against The Raccoons.");
   });
 
   it("prints nothing that goes stale before the gameweek ends: no running score, no men to play, no margin", () => {
     expect(page.join("\n")).not.toMatch(/\d+-\d+|to play|margin|leads|trails|level/u);
   });
 
-  it("gives every man his points, and calls every side singular, as it has him", () => {
+  it("gives every man his points, and calls every side plural, as UK papers do", () => {
     for (const stake of page) expect(stake).toMatch(/\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|no) points?\b/u);
-    expect(page.join("\n")).not.toMatch(/\b(?:have|lead|trail|are level)\b/u);
+    expect(page.join("\n")).not.toMatch(/\b(?:has|lead|trail|are level)\b/u);
   });
 
   it("gives a free agent his points and his first league start, naming each man of a shared section", () => {
@@ -49,24 +49,24 @@ describe("dayStakes' templates", () => {
   const said = (m: ReportMan) => dayStakes([[one(m)]])[0][0];
 
   it("says who has him, what he scored for them and whom they play this gameweek, every opponent of a double header", () => {
-    expect(said(held([tie()]))).toBe("Notemail has him, for seven points against test2.");
-    expect(said(held([tie(), tie("test3")]))).toBe("Notemail has him, for seven points against test2 and test3.");
+    expect(said(held([tie()]))).toBe("Notemail have him, for seven points against test2.");
+    expect(said(held([tie(), tie("test3")]))).toBe("Notemail have him, for seven points against test2 and test3.");
   });
 
   it("gives a finished tie's result, which cannot go stale, higher figure first", () => {
-    expect(said(held([tie("test2", true)]))).toBe("Notemail has him, for seven points, and beat test2 38-34.");
-    expect(said(held([tieWith("test2", 34, 38, { over: true })]))).toBe("Notemail has him, for seven points, and lost 38-34 to test2.");
+    expect(said(held([tie("test2", true)]))).toBe("Notemail have him, for seven points, and beat test2 38-34.");
+    expect(said(held([tieWith("test2", 34, 38, { over: true })]))).toBe("Notemail have him, for seven points, and lost 38-34 to test2.");
   });
 
   it("tells a claim this gameweek and a reserve's points, and nothing about a margin", () => {
     expect(said(held([], { since: "Saturday" }))).toBe("Notemail claimed him on Saturday, for seven points.");
-    expect(said(held([tie()], { fielded: false }))).toBe("Notemail has him on the bench, for seven points against test2.");
-    expect(said(held([tie()], { fielded: false, since: "Friday" }, 0))).toBe("Notemail claimed him on Friday and has him on the bench, for no points against test2.");
+    expect(said(held([tie()], { fielded: false }))).toBe("Notemail have him on the bench, for seven points against test2.");
+    expect(said(held([tie()], { fielded: false, since: "Friday" }, 0))).toBe("Notemail claimed him on Friday and have him on the bench, for no points against test2.");
   });
 
   it("names the opponent once on the page, on the weightiest section", () => {
     const [first, second] = [held([tie()]), reportMan(2, "Kai Havertz", "home", { points: 2, holder: heldBy("Notemail", [tie()]) })];
-    expect(dayStakes([[one(second, 1)], [one(first, 5)]])).toEqual([["Notemail has him, for two points."], ["Notemail has him, for seven points against test2."]]);
+    expect(dayStakes([[one(second, 1)], [one(first, 5)]])).toEqual([["Notemail have him, for two points."], ["Notemail have him, for seven points against test2."]]);
   });
 
   it("names and prices every man of a section of three", () => {

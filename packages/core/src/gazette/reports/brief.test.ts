@@ -39,7 +39,7 @@ describe("buildReportsBrief on Tottenham 2-3 Aston Villa", () => {
   it("gives a man a manager lost to injury a section, and the stake to the desk", () => {
     expect(brief).toMatch(/^- \d\. Pedro Porro \(Tottenham Hotspur\): went off injured/mu);
     expect(brief).not.toMatch(/STAKE|Dave's Dons/u);
-    expect(deskDay(input())[0].sections.find((s) => s.men[0].name === "Pedro Porro")?.stake).toBe("Dave's Dons has him, for two points against Notemail.");
+    expect(deskDay(input())[0].sections.find((s) => s.men[0].name === "Pedro Porro")?.stake).toBe("Dave's Dons have him, for two points against Notemail.");
   });
 
   it("plans the paragraphs in match order, marks the turn's, ends on the last of them, and hands the table to the standfirst alone", () => {
@@ -74,7 +74,7 @@ describe("buildReportsBrief on Tottenham 2-3 Aston Villa", () => {
 
   it("gives a head-to-head as whom his side plays, never how it stands", () => {
     const buendia = input({ matches: [spursVilla({ holders: new Map([[codeOf("Buendía"), heldBy("Notemail", [tieWith("test2", 34, 38)])]]), points: new Map([[codeOf("Buendía"), 7]]) })] });
-    expect(deskDay(buendia)[0].sections.map((s) => s.stake)).toContain("Notemail has him, for seven points against test2.");
+    expect(deskDay(buendia)[0].sections.map((s) => s.stake)).toContain("Notemail have him, for seven points against test2.");
   });
 
   it("says what VAR decided", () => {

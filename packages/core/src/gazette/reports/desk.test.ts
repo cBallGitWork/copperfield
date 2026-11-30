@@ -60,13 +60,13 @@ describe("deskDay's stakes", () => {
   };
 
   it("names a head-to-head once a page while the gameweek runs, and its result once it is over", () => {
-    expect(stakes(false).filter((s) => s.includes("Notemail"))).toEqual(["Notemail has Buendía, for seven points; test2 has Gallagher, for six points against Notemail.", "Notemail has him, for six points."]);
-    expect(stakes(true).filter((s) => s.includes("38-34"))).toEqual(["Notemail has Buendía, for seven points; test2 has Gallagher, for six points, and lost 38-34 to Notemail."]);
+    expect(stakes(false).filter((s) => s.includes("Notemail"))).toEqual(["Notemail have Buendía, for seven points; test2 have Gallagher, for six points against Notemail.", "Notemail have him, for six points."]);
+    expect(stakes(true).filter((s) => s.includes("38-34"))).toEqual(["Notemail have Buendía, for seven points; test2 have Gallagher, for six points, and lost 38-34 to Notemail."]);
   });
 
   it("names both ties of a double header", () => {
     const both = heldBy("Notemail", [tieWith("test2", 38, 34), tieWith("test3", 38, 40)]);
     const [made] = deskDay(spursVillaDay([spursVilla({ holders: new Map([[codeOf("Buendía"), both]]), points: new Map([[codeOf("Buendía"), 7]]) })]));
-    expect(made.sections.map((s) => s.stake).filter((s) => s.includes("Notemail"))).toEqual(["Notemail has him, for seven points against test2 and test3."]);
+    expect(made.sections.map((s) => s.stake).filter((s) => s.includes("Notemail"))).toEqual(["Notemail have him, for seven points against test2 and test3."]);
   });
 });
