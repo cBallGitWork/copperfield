@@ -112,7 +112,7 @@ describe("threadsOf", () => {
     const keeper = draftMan("Raya", "G", 10, 90, 0, { club: "Arsenal", cleanSheets: 1 });
     const cameo = draftMan("Hemmings", "M", 6, 20, 0, { club: "Aston Villa", started: false, goals: 1 });
     const ctx = contextOf(draftSide("A", 40, eleven("h")), draftSide("B", 30, eleven("a", { 0: keeper, 5: cameo })));
-    expect(kinds(ctx).find((t) => t.kind === "keeper-haul")?.weight).toBe(55);
+    expect(kinds(ctx).find((t) => t.kind === "keeper-haul")?.weight).toBe(45);
     expect(kinds(ctx).find((t) => t.kind === "non-starter")?.weight).toBe(45);
   });
 

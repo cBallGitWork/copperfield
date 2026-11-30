@@ -6,8 +6,8 @@ export const DRAFT_DESK = {
   earlyOff: 60,
   /** A clean sheet is told, won or lost late, only where the slot pays at least this for one: a midfielder's 1 is not. */
   cleanSheetStory: 4,
-  /** A keeper's score that is a haul, clean sheet and saves together. */
-  keeperHaul: 8,
+  /** A score that is a haul, a keeper's included: double figures, as fantasy managers say it. */
+  haul: 10,
   /** A reserve's score that is a talking point though it counts for nobody. */
   benchScore: 6,
   /** Wins or defeats in a row that make a streak; results unbeaten or without a win, a draw among them, that make a run. */

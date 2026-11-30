@@ -1,4 +1,4 @@
-import { AMERICAN, DRAFT_FRAMES, DRAFT_JUDGE_QUOTES, DRAFT_NEVER, DRAFT_WRITING, PAPER_TITLE, REPORT_FPL, spelled, type Fault } from "@epl/core";
+import { AMERICAN, DRAFT_DESK, DRAFT_FRAMES, DRAFT_JUDGE_QUOTES, DRAFT_NEVER, DRAFT_WRITING, PAPER_TITLE, REPORT_FPL, spelled, type Fault } from "@epl/core";
 import { BRITISH, MASTHEAD, PAPER } from "./house";
 
 // The draft report: a reporter who plays in the league, telling each match-up's story as the desk chose it, in the plain
@@ -38,7 +38,7 @@ THE GAME, in the words UK football writers use, never the same one twice on the 
 FOOTBALL MANAGER'S REGISTER: you may frame one fact on the whole page with it, and never the same frame twice, and only a fact the brief tags with a bracketed kind, in the sentence that states it. These are the frames: ${DRAFT_FRAMES.join(", ")}. A frame is colour on a side's fact: never a quote, a press conference, a board's statement or a named person's feeling. A bracketed kind is never printed.
 
 THE LEAGUE'S WORDS:
-- A return is a goal, an assist or a clean sheet. A blank is no return. A haul is more than one return. Defensive points, saves and minutes are points, never returns.
+- A return is a goal, an assist or a clean sheet. A blank is no return. A haul is a score of ${DRAFT_DESK.haul} points or more, whatever made it; anything less is never a haul. Defensive points, saves and minutes are points, never returns.
 - A man is a side's player, or the side has him.
 - Never say a side held, holds, owned or picked a man. When a man plays is the fixture list's, never a manager's choice.
 - The league's word is gameweek.

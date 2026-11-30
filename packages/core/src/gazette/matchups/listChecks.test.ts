@@ -25,11 +25,11 @@ describe("listFaults", () => {
     expect(faults(["Gross scored 11 points thanks to a goal and an assist on Saturday."])).not.toContain("send-back: two sentences in a row of the same shape");
   });
 
-  it("sends back a haul of one return", () => {
-    const hall = contextOf(draftSide("test2", 30, eleven("t", { 1: draftMan("Hall", "D", 8, 90, 0, { club: "Newcastle", goals: 1 }) })), draftSide("123", 40, eleven("o")));
+  it("sends back a haul short of double figures, however many returns made it", () => {
+    const hall = contextOf(draftSide("test2", 30, eleven("t", { 1: draftMan("Hall", "D", 9, 90, 0, { club: "Newcastle", goals: 1, assists: 1 }) })), draftSide("123", 40, eleven("o")));
     const said = (line: string) => listFaults({ paragraphs: [line, "test2 go to test3 next on Sunday."] }, hall, 1, matchupBlock(hall, 2), []).map((f) => f.check);
-    expect(said("Hall's goal was an eight-point haul on Saturday.")).toContain("a haul is more than one return");
-    expect(said("Hall scored for eight points on Saturday.")).not.toContain("a haul is more than one return");
+    expect(said("Hall's goal and assist were a nine-point haul on Saturday.")).toContain("a haul is a double-figure score");
+    expect(said("Hall scored and set one up for nine points on Saturday.")).not.toContain("a haul is a double-figure score");
   });
 
   it("counts the men named, and sends back a score told twice", () => {
@@ -92,7 +92,7 @@ describe("listFaults", () => {
       const keeper = contextOf(draftSide("Dons", 20 + (man.points ?? 0), eleven("h", { 0: man })), draftSide("Rovers", 22, eleven("a")));
       return listFaults({ paragraphs: [line] }, keeper, 0, matchupBlock(keeper, 1), []).map((f) => f.check);
     };
-    expect(told(pickford(9, { cleanSheets: 1 }), "Pickford hauled 9 in goal on Saturday.")).not.toContain("a haul is more than one return");
+    expect(told(pickford(10, { cleanSheets: 1 }), "Pickford hauled 10 in goal on Saturday.")).not.toContain("a haul is a double-figure score");
     expect(told(pickford(3, { concededFirstAt: [goalAt(88)] }), "Pickford lost a clean sheet worth 4 points to a goal in the 88th minute on Saturday.")).not.toContain("a man's points misstated");
   });
 

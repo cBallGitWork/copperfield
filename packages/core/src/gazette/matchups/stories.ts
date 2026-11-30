@@ -9,7 +9,7 @@ import { priceOf } from "./worth";
 import { minutePhrases } from "../reports/minutes";
 
 // Each fact about a draft man in the game's own words, for the threads and the brief: a return is a goal, an assist or a
-// clean sheet, a blank is none, a haul is more than one. Pure.
+// clean sheet, a blank is none, a haul is double figures. Pure.
 
 /** "1 point", "6 points". */
 export const pts = (n: number) => howMany(n, "point");
@@ -33,14 +33,16 @@ export function returnWords(m: Pick<DraftMan, "goals" | "assists" | "cleanSheets
   return listed(said.filter((x): x is string => x !== null), "and");
 }
 
+/** A score in double figures, whatever made it. */
+export const hauled = (m: DraftMan) => (m.points ?? 0) >= DRAFT_DESK.haul;
+
 /** "got 6: a clean sheet", "hauled 11: a goal, an assist and a clean sheet"; null for a blank. */
 function gotLine(m: DraftMan): string | null {
-  const returns = returnCount(m);
-  return returns === 0 ? null : `${returns > 1 ? "hauled" : "got"} ${m.points ?? 0}: ${returnWords(m)}`;
+  return returnCount(m) === 0 ? null : `${hauled(m) ? "hauled" : "got"} ${m.points ?? 0}: ${returnWords(m)}`;
 }
 
-/** A keeper's big score is a haul whatever it is made of. */
-export const keeperHauled = (m: DraftMan, worth: SlotWorth) => worth.keeper !== null && m.slot === worth.keeper && (m.points ?? 0) >= DRAFT_DESK.keeperHaul;
+/** A keeper's haul is told in goal whatever it is made of. */
+export const keeperHauled = (m: DraftMan, worth: SlotWorth) => worth.keeper !== null && m.slot === worth.keeper && hauled(m);
 
 /** What he scored, a keeper's haul told as one; null for a blank. */
 export const scoredLine = (m: DraftMan, worth: SlotWorth) => (keeperHauled(m, worth) ? `hauled ${m.points} in goal${m.cleanSheets > 0 ? ", a clean sheet among it" : ""}` : gotLine(m));
