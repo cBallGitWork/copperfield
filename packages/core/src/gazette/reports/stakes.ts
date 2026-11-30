@@ -41,7 +41,7 @@ function clause(m: ReportMan, who: string, own: readonly HeadToHeadStake[], open
     return `${opens ? capital(who) : who}, a free agent${since}, ${n}${firstLeagueStart(m) ? " in his first league start this season" : ""}`;
   }
   const { team, since, fielded } = m.holder;
-  const has = since === null ? `${team} has ${who}` : `${team} claimed ${who} on ${since}${fielded ? "" : " and has him"}`;
+  const has = since === null ? `${team} have ${who}` : `${team} claimed ${who} on ${since}${fielded ? "" : " and have him"}`;
   return `${has}${fielded ? "" : " on the bench"}, for ${n}${ties(own)}`;
 }
 
