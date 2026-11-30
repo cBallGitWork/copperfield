@@ -65,7 +65,7 @@ describe("a transfer under a thumb (Craig, 19 Oct 2026: two rows, not three)", (
   });
 
   it("hides the weekday on the league's list, below the desk", () => {
-    expect(render()).toContain('<span class="hidden lg:inline">Fri </span>16 Oct');
+    expect(render()).toContain('<span class="hidden lg:inline">Fri\u00a0</span>16 Oct');
   });
 
   it("names a trade's partner as who he dealt with, apart from the mover's plate (UX-8)", () => {
@@ -81,7 +81,13 @@ describe("a transfer under a thumb (Craig, 19 Oct 2026: two rows, not three)", (
 
   it("keeps a team's own date over its type, weekday and all", () => {
     expect(cells(render(BEEF))).toEqual(["Waiver", ""]);
-    expect(render(BEEF)).toContain('<span class="">Fri </span>16 Oct');
+    expect(render(BEEF)).toContain('<span class="">Fri\u00a0</span>16 Oct');
+  });
+
+  // 30 Nov 2026: the spine is a flex box, which drops a child's trailing plain space, so the desk read "Fri16 Oct".
+  it("never ends the weekday on a plain space, which the spine's flex box would drop", () => {
+    expect(render()).not.toContain("Fri </span>");
+    expect(render(BEEF)).not.toContain("Fri </span>");
   });
 });
 
