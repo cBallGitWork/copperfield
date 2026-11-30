@@ -163,6 +163,11 @@ export async function matchdayInput(opts: {
       say(`  no team sheets for fixture ${fixture.code}`);
       continue;
     }
+    // A sheet nobody on which joins to FPL is a feed that lost its ids: the report would have no scorer, no sub, no man.
+    if (plPlayerCodes(detail, optaToCode).size === 0) {
+      say(`  ⚠ fixture ${fixture.code}: no man on the Premier League's sheet joins to FPL, so no report`);
+      continue;
+    }
     const [homeStaff, awayStaff] = await Promise.all([fetchPlStaff(sheets.home.teamId).catch(() => ({})), fetchPlStaff(sheets.away.teamId).catch(() => ({}))]);
     const moments = plMoments(stream.events.content, plPlayerCodes(detail, optaToCode));
     const injured = [...moments].flatMap((m) => (m.injury ? [m.kind === "substitution" ? m.men[1] : m.men[0]] : [])).filter((c): c is number => c !== null);

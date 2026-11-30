@@ -26,9 +26,10 @@ export function fetchPlRound(gameweek: number): Promise<RawPlFixturePage> {
   );
 }
 
-/** One fixture in full: team sheets, formations, shirt numbers, referee; the only complete source of the player-id join. */
+/** One fixture in full: team sheets, formations, shirt numbers, referee; the only complete source of the player-id join.
+ *  `altIds=true` is required: since GW12 of 26/27 a man carries his Opta id only when asked, and without it nobody joins. */
 export function fetchPlFixture(id: number): Promise<RawPlFixture> {
-  return get<RawPlFixture>(`/fixtures/${id}`);
+  return get<RawPlFixture>(`/fixtures/${id}?altIds=true`);
 }
 
 /** Opta's commentary for one fixture; an unplayed one answers its header and an empty `content`, not an error. */

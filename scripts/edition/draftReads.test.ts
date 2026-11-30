@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { mapLeagueInfo, scoringOf } from "@epl/core";
 import real from "../../packages/core/src/league/fantrax/__fixtures__/leagueInfoScoringReal.json";
 import rehearsal from "../../packages/core/src/league/fantrax/__fixtures__/leagueInfoScoringRehearsal.json";
-import { categoryIds, mostPaid, offClocks, slotWorth, startedOf, tallies } from "./draftReads";
+import { categoryIds, joinedStarters, mostPaid, offClocks, slotWorth, startedOf, tallies } from "./draftReads";
 
 describe("offClocks", () => {
   const moment = (kind: string, men: [number | null, number | null], minute: string) => ({ id: 0, minute, half: 2, kind, men, shot: null }) as unknown as Parameters<typeof offClocks>[0][number];
@@ -10,6 +10,17 @@ describe("offClocks", () => {
   it("gives each man the clock he went off at, by substitution or injury, and nobody else one", () => {
     const clocks = offClocks([moment("substitution", [7, 3], "52"), moment("injured-off", [9, null], "45+2"), moment("goal", [5, 7], "60")]);
     expect([...clocks]).toEqual([[3, "52"], [9, "45+2"]]);
+  });
+});
+
+describe("joinedStarters", () => {
+  const man = (code: number | null) => ({ code });
+  it("gives the starters both sheets join to FPL", () => {
+    expect(joinedStarters([man(10), man(null)], [man(11)])).toEqual(new Set([10, 11]));
+  });
+
+  it("gives no sheet when nobody on it joins, so a broken feed never benches every man", () => {
+    expect(joinedStarters([man(null), man(null)], [man(null)])).toBeNull();
   });
 });
 
