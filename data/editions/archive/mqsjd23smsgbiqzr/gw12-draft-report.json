@@ -1,0 +1,1543 @@
+{
+  "slug": "gw12-draft-report",
+  "kind": "draft-report",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 12,
+  "gameweek": 12,
+  "filedAt": "2026-11-30T00:50:42.384Z",
+  "expiresAt": null,
+  "edition": "Sunday Draft Report",
+  "byline": "The Dugout",
+  "headline": "A fall from grace to third",
+  "deck": "domeitalycoach beat its_ohi 45-42",
+  "body": "",
+  "subjects": [
+    "draft-report:gw12:gameweek"
+  ],
+  "image": null,
+  "face": {
+    "code": 487838,
+    "name": "Hall",
+    "clubId": 17,
+    "position": "D"
+  },
+  "ties": [],
+  "extras": {
+    "draft": {
+      "cutoff": "gameweek",
+      "gameweek": 12,
+      "matchups": [
+        {
+          "home": {
+            "teamId": "0g0j5mkomuqqwsbu",
+            "name": "domeitalycoach",
+            "score": 45,
+            "rankBefore": 7,
+            "rankAfter": 5,
+            "run": "LWLDW",
+            "returns": {
+              "goals": [
+                {
+                  "name": "Szoboszlai",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Havertz",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "assists": [
+                {
+                  "name": "Wirtz",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "cleanSheets": [
+                {
+                  "name": "Hall",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Van Hecke",
+                  "count": 1,
+                  "minutes": []
+                }
+              ]
+            },
+            "eleven": [
+              {
+                "name": "Donnarumma",
+                "slot": "G",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Hall",
+                "slot": "D",
+                "points": 8,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Van Hecke",
+                "slot": "D",
+                "points": 7,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Smith",
+                "slot": "D",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Rudoni",
+                "slot": "M",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Szoboszlai",
+                "slot": "M",
+                "points": 7,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Wirtz",
+                "slot": "M",
+                "points": 6,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Kamara",
+                "slot": "M",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Ayari",
+                "slot": "M",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Doku",
+                "slot": "F",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Havertz",
+                "slot": "F",
+                "points": 6,
+                "next": null,
+                "mark": null
+              }
+            ],
+            "bench": [
+              {
+                "name": "Castagne",
+                "slot": "D",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Kayode",
+                "slot": "D",
+                "points": 10,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Estêvão",
+                "slot": "F",
+                "points": null,
+                "next": null,
+                "mark": null
+              }
+            ]
+          },
+          "away": {
+            "teamId": "qgucu9dgmufwva1x",
+            "name": "its_ohi",
+            "score": 42,
+            "rankBefore": 2,
+            "rankAfter": 3,
+            "run": "WWLWL",
+            "returns": {
+              "goals": [
+                {
+                  "name": "Ajer",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "McBurnie",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "assists": [
+                {
+                  "name": "McBurnie",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "cleanSheets": [
+                {
+                  "name": "Ajer",
+                  "count": 1,
+                  "minutes": []
+                }
+              ]
+            },
+            "eleven": [
+              {
+                "name": "Martinez",
+                "slot": "G",
+                "points": 4,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Ajer",
+                "slot": "D",
+                "points": 14,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Mitchell",
+                "slot": "D",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Konsa",
+                "slot": "D",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Cash",
+                "slot": "D",
+                "points": 0,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "McGinn",
+                "slot": "M",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Rayan",
+                "slot": "M",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Mac Allister",
+                "slot": "M",
+                "points": 4,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Tielemans",
+                "slot": "M",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "McBurnie",
+                "slot": "F",
+                "points": 9,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Cunha",
+                "slot": "F",
+                "points": 1,
+                "next": null,
+                "mark": null
+              }
+            ],
+            "bench": [
+              {
+                "name": "Suzuki",
+                "slot": "G",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Buendía",
+                "slot": "M",
+                "points": null,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Rice",
+                "slot": "M",
+                "points": null,
+                "next": null,
+                "mark": null
+              }
+            ]
+          },
+          "verdict": "domeitalycoach beat its_ohi 45-42",
+          "standfirst": "domeitalycoach went into the Milan Derby seventh in the table, five places below its_ohi in second.",
+          "paragraphs": [
+            "Brentford's Kristoffer Ajer came off the bench for its_ohi and scored one of the Bees' four at Man Utd, with a clean sheet on top that brought him 14 points. its_ohi's Oli McBurnie had a hand in two of the five goals when Crystal Palace lost 2-3 to Hull City.",
+            "Newcastle's Lewis Hall was auto-subbed for domeitalycoach and took eight points from a clean sheet in the Magpies' 1-0 win at Brighton, where one goal was enough. Florian Wirtz set up Dominik Szoboszlai for Liverpool's goal in the 1-1 draw at Everton, and Kai Havertz scored in Arsenal's 2-2 draw with Man City.",
+            "its_ohi slipped to third, and domeitalycoach rose to fifth with GlengarryHearts to come."
+          ],
+          "story": {
+            "kind": "upset",
+            "family": "upset",
+            "teamIds": [
+              "0g0j5mkomuqqwsbu",
+              "qgucu9dgmufwva1x"
+            ],
+            "cast": [
+              "05y9n",
+              "05uel"
+            ]
+          },
+          "face": {
+            "code": 191866,
+            "name": "Ajer",
+            "clubId": 4,
+            "position": "D"
+          }
+        },
+        {
+          "home": {
+            "teamId": "7to6xosimu8hyyw5",
+            "name": "If anyone can, Bannan can",
+            "score": 53,
+            "rankBefore": 1,
+            "rankAfter": 1,
+            "run": "WWWDW",
+            "returns": {
+              "goals": [
+                {
+                  "name": "Gibbs-White",
+                  "count": 2,
+                  "minutes": []
+                },
+                {
+                  "name": "Strand Larsen",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "assists": [
+                {
+                  "name": "Gvardiol",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Enciso",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Evanilson",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "cleanSheets": [
+                {
+                  "name": "Kinsky",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Muharemović",
+                  "count": 1,
+                  "minutes": []
+                }
+              ]
+            },
+            "eleven": [
+              {
+                "name": "Kinsky",
+                "slot": "G",
+                "points": 6,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Lindelöf",
+                "slot": "D",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Williams",
+                "slot": "D",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Gvardiol",
+                "slot": "D",
+                "points": 5,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Muharemović",
+                "slot": "D",
+                "points": 7,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Truffert",
+                "slot": "D",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Enciso",
+                "slot": "M",
+                "points": 5,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Rogers",
+                "slot": "M",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Gibbs-White",
+                "slot": "M",
+                "points": 12,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Evanilson",
+                "slot": "F",
+                "points": 5,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Strand Larsen",
+                "slot": "F",
+                "points": 6,
+                "next": null,
+                "mark": null
+              }
+            ],
+            "bench": [
+              {
+                "name": "Saliba",
+                "slot": "D",
+                "points": null,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Mateta",
+                "slot": "F",
+                "points": null,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Raya",
+                "slot": "G",
+                "points": 2,
+                "next": null,
+                "mark": null
+              }
+            ]
+          },
+          "away": {
+            "teamId": "uexqrijomu8l5asi",
+            "name": "AtleticoTimHortons",
+            "score": 30,
+            "rankBefore": 8,
+            "rankAfter": 9,
+            "run": "LLWDL",
+            "returns": {
+              "goals": [
+                {
+                  "name": "Tavernier",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "assists": [],
+              "cleanSheets": [
+                {
+                  "name": "Trafford",
+                  "count": 1,
+                  "minutes": []
+                }
+              ]
+            },
+            "eleven": [
+              {
+                "name": "Trafford",
+                "slot": "G",
+                "points": 7,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Branthwaite",
+                "slot": "D",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Mykolenko",
+                "slot": "D",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Maatsen",
+                "slot": "D",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Calafiori",
+                "slot": "D",
+                "points": 0,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Foden",
+                "slot": "M",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "De Cuyper",
+                "slot": "M",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Murphy",
+                "slot": "M",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Gross",
+                "slot": "M",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Tonali",
+                "slot": "M",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Tavernier",
+                "slot": "F",
+                "points": 6,
+                "next": null,
+                "mark": null
+              }
+            ],
+            "bench": [
+              {
+                "name": "Robinson",
+                "slot": "D",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Semenyo",
+                "slot": "F",
+                "points": null,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Kroupi.Jr",
+                "slot": "F",
+                "points": 0,
+                "next": null,
+                "mark": null
+              }
+            ]
+          },
+          "verdict": "If anyone can, Bannan can beat AtleticoTimHortons 53-30",
+          "standfirst": "If anyone can, Bannan can won the Tim Hortons Derby by 23 points.",
+          "paragraphs": [
+            "Nott'm Forest's Morgan Gibbs-White subbed on for them and got two of the three goals that beat Chelsea 3-2, worth 12 points.",
+            "Leeds kept Coventry City out in a 3-0 win that paid both sides. Tarik Muharemović had a return from it for If anyone can, Bannan can, and Leeds's James Trafford took seven points for AtleticoTimHortons.",
+            "Strand Larsen, signed this gameweek, had a goal at Crystal Palace. If anyone can, Bannan can stay top of the pile and six without defeat, and their 53 is the best score of their season. Gross blanked for AtleticoTimHortons, who fell to ninth."
+          ],
+          "story": {
+            "kind": "rout",
+            "family": "margin",
+            "teamIds": [
+              "7to6xosimu8hyyw5",
+              "uexqrijomu8l5asi"
+            ],
+            "cast": [
+              "04qr9",
+              "05oz3"
+            ]
+          },
+          "face": {
+            "code": 222531,
+            "name": "Gibbs-White",
+            "clubId": 18,
+            "position": "M"
+          }
+        },
+        {
+          "home": {
+            "teamId": "l5kunst8msgbirdf",
+            "name": "The Raccoons",
+            "score": 31,
+            "rankBefore": 3,
+            "rankAfter": 2,
+            "run": "LLWDW",
+            "returns": {
+              "goals": [
+                {
+                  "name": "Haaland",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "assists": [
+                {
+                  "name": "Dewsbury-Hall",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "cleanSheets": []
+            },
+            "eleven": [
+              {
+                "name": "Petrović",
+                "slot": "G",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Kerkez",
+                "slot": "D",
+                "points": 4,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Khalaili",
+                "slot": "D",
+                "points": 0,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Matheus N.",
+                "slot": "D",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Williams-Barnett",
+                "slot": "M",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Mainoo",
+                "slot": "M",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Dewsbury-Hall",
+                "slot": "M",
+                "points": 6,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Palmer",
+                "slot": "M",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Barry",
+                "slot": "F",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Osula",
+                "slot": "F",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Haaland",
+                "slot": "F",
+                "points": 7,
+                "next": null,
+                "mark": null
+              }
+            ],
+            "bench": [
+              {
+                "name": "Scott",
+                "slot": "M",
+                "points": 4,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Hinshelwood",
+                "slot": "M",
+                "points": null,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Pedro Porro",
+                "slot": "D",
+                "points": null,
+                "next": null,
+                "mark": null
+              }
+            ]
+          },
+          "away": {
+            "teamId": "aekx2715mtzgcl3f",
+            "name": "The Truffle Pigs",
+            "score": 25,
+            "rankBefore": 4,
+            "rankAfter": 6,
+            "run": "LLWWW",
+            "returns": {
+              "goals": [],
+              "assists": [],
+              "cleanSheets": []
+            },
+            "eleven": [
+              {
+                "name": "Becker",
+                "slot": "G",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Kadıoğlu",
+                "slot": "D",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Vuskovic",
+                "slot": "D",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Jacquet",
+                "slot": "D",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Araujo",
+                "slot": "D",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Madueke",
+                "slot": "M",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Fernandes",
+                "slot": "M",
+                "points": 4,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Fernandes",
+                "slot": "M",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Kudus",
+                "slot": "M",
+                "points": 4,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Jackson",
+                "slot": "F",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Okafor",
+                "slot": "F",
+                "points": 2,
+                "next": null,
+                "mark": null
+              }
+            ],
+            "bench": [
+              {
+                "name": "Dorgu",
+                "slot": "D",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Kostoulas",
+                "slot": "F",
+                "points": 0,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Thiago",
+                "slot": "F",
+                "points": null,
+                "next": null,
+                "mark": null
+              }
+            ]
+          },
+          "verdict": "The Raccoons beat The Truffle Pigs 31-25",
+          "standfirst": "The Raccoons ended The Truffle Pigs' run of three wins.",
+          "paragraphs": [
+            "Man City's Erling Haaland came off the bench for The Raccoons and got a goal in a 2-2 at Arsenal, for seven points. Man Utd's Bruno Fernandes was auto-subbed for The Truffle Pigs, and his four points came from a blank in a 4-0 home defeat by Brentford.",
+            "Kiernan Dewsbury-Hall had the only other return of the match-up, an assist in the 1-1 between Everton and Liverpool, and Barry blanked for The Raccoons.",
+            "The Raccoons are four without defeat and up to second. The Truffle Pigs went down to sixth on 25, their lowest score of the season."
+          ],
+          "story": {
+            "kind": "streak-ended",
+            "family": "season",
+            "teamIds": [
+              "l5kunst8msgbirdf",
+              "aekx2715mtzgcl3f"
+            ],
+            "cast": [
+              "05gcr",
+              "061vq"
+            ]
+          },
+          "face": {
+            "code": 141746,
+            "name": "Fernandes",
+            "clubId": 16,
+            "position": "M"
+          }
+        },
+        {
+          "home": {
+            "teamId": "ipnp5y4mmu9j7kop",
+            "name": "Hazza Maguazza's Redempshazza",
+            "score": 31,
+            "rankBefore": 6,
+            "rankAfter": 8,
+            "run": "WWWLL",
+            "returns": {
+              "goals": [
+                {
+                  "name": "Enzo",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Kluivert",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "assists": [
+                {
+                  "name": "Delap",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "cleanSheets": [
+                {
+                  "name": "Justin",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Bogle",
+                  "count": 1,
+                  "minutes": []
+                }
+              ]
+            },
+            "eleven": [
+              {
+                "name": "Pickford",
+                "slot": "G",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Justin",
+                "slot": "D",
+                "points": 6,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Bogle",
+                "slot": "D",
+                "points": 5,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Gabriel",
+                "slot": "D",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Dunk",
+                "slot": "D",
+                "points": null,
+                "next": null,
+                "mark": "dnp"
+              },
+              {
+                "name": "Gakpo",
+                "slot": "M",
+                "points": null,
+                "next": null,
+                "mark": "dnp"
+              },
+              {
+                "name": "Enzo",
+                "slot": "M",
+                "points": 6,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Bobb",
+                "slot": "M",
+                "points": null,
+                "next": null,
+                "mark": "dnp"
+              },
+              {
+                "name": "Kluivert",
+                "slot": "M",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Welbeck",
+                "slot": "F",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Delap",
+                "slot": "F",
+                "points": 5,
+                "next": null,
+                "mark": null
+              }
+            ],
+            "bench": [
+              {
+                "name": "Saka",
+                "slot": "M",
+                "points": null,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "White",
+                "slot": "D",
+                "points": null,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Tarkowski",
+                "slot": "D",
+                "points": null,
+                "next": null,
+                "mark": null
+              }
+            ]
+          },
+          "away": {
+            "teamId": "syjkob6cmuobagfu",
+            "name": "GlengarryHearts",
+            "score": 45,
+            "rankBefore": 9,
+            "rankAfter": 7,
+            "run": "LWLLW",
+            "returns": {
+              "goals": [
+                {
+                  "name": "Barnes",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Schade",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "assists": [
+                {
+                  "name": "Ampadu",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "cleanSheets": [
+                {
+                  "name": "Kelleher",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Ampadu",
+                  "count": 1,
+                  "minutes": []
+                }
+              ]
+            },
+            "eleven": [
+              {
+                "name": "Kelleher",
+                "slot": "G",
+                "points": 7,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Ampadu",
+                "slot": "D",
+                "points": 9,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Mukiele",
+                "slot": "D",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Hill",
+                "slot": "D",
+                "points": 4,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Virgil",
+                "slot": "D",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Le Fée",
+                "slot": "M",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Barnes",
+                "slot": "M",
+                "points": 8,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Anderson",
+                "slot": "M",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Schade",
+                "slot": "M",
+                "points": 6,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Belloumi",
+                "slot": "F",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Isak",
+                "slot": "F",
+                "points": 2,
+                "next": null,
+                "mark": null
+              }
+            ],
+            "bench": [
+              {
+                "name": "Rúben",
+                "slot": "D",
+                "points": null,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Iwobi",
+                "slot": "F",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Gyökeres",
+                "slot": "F",
+                "points": 1,
+                "next": null,
+                "mark": null
+              }
+            ]
+          },
+          "verdict": "GlengarryHearts beat Hazza Maguazza's Redempshazza 45-31",
+          "standfirst": "Leeds's Ethan Ampadu set up a goal and kept a clean sheet for GlengarryHearts in the 3-0 win over Coventry City, a 9-point haul from their bench.",
+          "paragraphs": [
+            "Hazza Maguazza's Redempshazza had James Justin and Jayden Bogle in that Leeds defence, and both had a share of Ampadu's clean sheet. Harvey Barnes scored the only goal of Newcastle's win at Brighton for GlengarryHearts.",
+            "Man City's Enzo was promoted from the bench for Hazza Maguazza's Redempshazza and scored in 66 minutes of the 2-2 draw at Arsenal, which gave him six points.",
+            "GlengarryHearts rose from ninth to seventh. Hazza Maguazza's Redempshazza have lost three in a row and are under pressure in eighth."
+          ],
+          "story": {
+            "kind": "haul",
+            "family": "star",
+            "teamIds": [
+              "ipnp5y4mmu9j7kop",
+              "syjkob6cmuobagfu"
+            ],
+            "cast": [
+              "04lav",
+              "068ym"
+            ]
+          },
+          "face": {
+            "code": 199598,
+            "name": "Ampadu",
+            "clubId": 13,
+            "position": "D"
+          }
+        },
+        {
+          "home": {
+            "teamId": "7z8fy0pnmuogbtdw",
+            "name": "Cowthenbeef",
+            "score": 47,
+            "rankBefore": 5,
+            "rankAfter": 4,
+            "run": "WLLWL",
+            "returns": {
+              "goals": [
+                {
+                  "name": "Timber",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Calvert-Lewin",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "assists": [
+                {
+                  "name": "Gudmundsson",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Muñoz",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Manzambi",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "cleanSheets": [
+                {
+                  "name": "Gudmundsson",
+                  "count": 1,
+                  "minutes": []
+                }
+              ]
+            },
+            "eleven": [
+              {
+                "name": "Verbruggen",
+                "slot": "G",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Gudmundsson",
+                "slot": "D",
+                "points": 9,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Muñoz",
+                "slot": "D",
+                "points": 4,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Silva",
+                "slot": "D",
+                "points": 4,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Timber",
+                "slot": "D",
+                "points": 7,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Gomez",
+                "slot": "M",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Ndiaye",
+                "slot": "M",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Manzambi",
+                "slot": "M",
+                "points": 7,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Bruno G.",
+                "slot": "M",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Ngumoha",
+                "slot": "M",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Calvert-Lewin",
+                "slot": "F",
+                "points": 6,
+                "next": null,
+                "mark": null
+              }
+            ],
+            "bench": [
+              {
+                "name": "Cherki",
+                "slot": "M",
+                "points": null,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Tzolis",
+                "slot": "F",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "João Pedro",
+                "slot": "F",
+                "points": null,
+                "next": null,
+                "mark": null
+              }
+            ]
+          },
+          "away": {
+            "teamId": "kpj0z744muh1qwtd",
+            "name": "Bayern Bru",
+            "score": 39,
+            "rankBefore": 10,
+            "rankAfter": 10,
+            "run": "WLLLL",
+            "returns": {
+              "goals": [
+                {
+                  "name": "Alysson",
+                  "count": 1,
+                  "minutes": []
+                }
+              ],
+              "assists": [
+                {
+                  "name": "Robertson",
+                  "count": 1,
+                  "minutes": []
+                },
+                {
+                  "name": "Neto",
+                  "count": 2,
+                  "minutes": []
+                }
+              ],
+              "cleanSheets": [
+                {
+                  "name": "Robertson",
+                  "count": 1,
+                  "minutes": []
+                }
+              ]
+            },
+            "eleven": [
+              {
+                "name": "Tzolakis",
+                "slot": "G",
+                "points": 4,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Robertson",
+                "slot": "D",
+                "points": 9,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Ajayi",
+                "slot": "D",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Boscagli",
+                "slot": "D",
+                "points": 0,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Neto",
+                "slot": "M",
+                "points": 7,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Lewis-Potter",
+                "slot": "M",
+                "points": 5,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Ødegaard",
+                "slot": "M",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Mbeumo",
+                "slot": "M",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Barcola",
+                "slot": "F",
+                "points": 3,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Solanke",
+                "slot": "F",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Alysson",
+                "slot": "F",
+                "points": 5,
+                "next": null,
+                "mark": null
+              }
+            ],
+            "bench": [
+              {
+                "name": "Guéhi",
+                "slot": "D",
+                "points": 2,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "Munoz",
+                "slot": "F",
+                "points": 1,
+                "next": null,
+                "mark": null
+              },
+              {
+                "name": "O'Reilly",
+                "slot": "D",
+                "points": 1,
+                "next": null,
+                "mark": null
+              }
+            ]
+          },
+          "verdict": "Cowthenbeef beat Bayern Bru 47-39",
+          "standfirst": "Cowthenbeef and Bayern Bru each had a man in Nott'm Forest's 3-2 win over Chelsea, where Chelsea's Pedro Neto did more than Nott'm Forest's Daniel Muñoz.",
+          "paragraphs": [
+            "Both came off the bench. Neto had the assist for each Chelsea goal for seven points, and Muñoz had one for the winning side, worth four points.",
+            "Jurriën Timber had a goal for Cowthenbeef in a 2-2 at Arsenal, and Dominic Calvert-Lewin got a goal in Leeds's 3-0 home win. Verbruggen blanked. Andrew Robertson had an assist and a clean sheet for Bayern Bru in Spurs' 2-0 win at Sunderland.",
+            "Cowthenbeef went up to fourth. Pressure mounts on Bayern Bru, who have lost five in a row and meet If anyone can, Bannan can next."
+          ],
+          "story": {
+            "kind": "same-match",
+            "family": "people",
+            "teamIds": [
+              "7z8fy0pnmuogbtdw",
+              "kpj0z744muh1qwtd"
+            ],
+            "cast": [
+              "06jgi",
+              "056iy"
+            ]
+          },
+          "face": {
+            "code": 247348,
+            "name": "Muñoz",
+            "clubId": 18,
+            "position": "D"
+          }
+        }
+      ]
+    }
+  }
+}
