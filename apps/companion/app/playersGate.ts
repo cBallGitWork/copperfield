@@ -1,26 +1,29 @@
 import { LEAGUE_TIMEZONE } from "@epl/core";
-import { SQUAD } from "./squad/routes";
 
 // The player section is for the league's managers: crawlers walked its every sort and filter, each an uncached render
-// (Craig, 17 Nov 2026: "have to enter the code to get signed in to access that section"). The code goes in on Squad only.
+// (Craig, 17 Nov 2026: "have to enter the code to get signed in to access that section"). A refused reader signs in on
+// the section's own page, so the rail lights Data there (30 Nov 2026: on `/squad` it lit Draft).
 
 /** The section only a signed-in manager reads. */
 export const GATED = "/players";
 
-/** Whether a path is in the gated section: `/players` and everything under it, never `/playersfoo`. */
+/** The section's sign-in: under it, so the rail lights Data, and left open, or nobody could reach it. */
+export const SIGN_IN = `${GATED}/sign-in`;
+
+/** Whether a path is in the gated section: `/players` and everything under it, never `/playersfoo`, never its sign-in. */
 export function gated(pathname: string): boolean {
-  return pathname === GATED || pathname.startsWith(`${GATED}/`);
+  return pathname !== SIGN_IN && (pathname === GATED || pathname.startsWith(`${GATED}/`));
 }
 
-/** Squad's sign-in, carrying the page a refused reader asked for. */
+/** The section's sign-in, carrying the page a refused reader asked for. */
 export function signInFor(pathAndQuery: string): string {
-  return `${SQUAD}?next=${encodeURIComponent(pathAndQuery)}`;
+  return `${SIGN_IN}?next=${encodeURIComponent(pathAndQuery)}`;
 }
 
 /** The page to land on after signing in, or null: only ever inside the gated section, so `next` sends nobody off-site. */
 export function returnTo(raw: unknown): string | null {
   if (typeof raw !== "string" || raw.includes("\\")) return null;
-  return /^\/players(?:[/?#]|$)/.test(raw) ? raw : null;
+  return gated(raw.split(/[?#]/)[0]) ? raw : null;
 }
 
 /** London hours the section is offline for everybody, from `from` up to `to` (Craig, 17 Nov 2026: "between midnight

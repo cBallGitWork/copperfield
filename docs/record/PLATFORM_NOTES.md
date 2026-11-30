@@ -65,8 +65,10 @@ limit is 300.
 Craig: "have to enter the code to get signed in to access that section … don't allow a log in on that page though".
 Crawlers walked every sort and filter of `/players` (Meta on 2 Nov; another under the 60-a-minute rate limit on 17 Nov),
 each an uncached render that asked FPL, which refuses Vercel with 403, so nothing cached: about 98% of a day's
-function errors. `proxy.ts` sends any `/players…` request without a valid team cookie to `/squad?next=<page>`; the code
-goes in there only, and `claimTeam` lands on `next` when it is inside the section (`playersGate.ts`). Every manager has
+function errors. `proxy.ts` sends any `/players…` request without a valid team cookie to `/players/sign-in?next=<page>`,
+the section's own page and the one path the gate leaves open, so the rail lights Data (Craig, 30 Nov 2026: yes, under
+Data; never on the board itself); `/squad?next=` forwards there. `claimTeam` lands on `next` when it is inside the
+section (`playersGate.ts`). Every manager has
 a code. From midnight to 7am London (`CLOSED_HOURS`) the section is offline for everybody: the proxy answers a one-line
 503 page, so the night costs no render (Craig: "between midnight and 7am take that page offline"). `robots.txt` asks
 every crawler, not only Meta's, to leave `/players`; the firewall's `block all bots` rule denies any user agent

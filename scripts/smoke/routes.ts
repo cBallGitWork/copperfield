@@ -32,6 +32,7 @@ const ROUTES = [
   "/players/teams",
   "/players/planner",
   "/players/planner?view=defence",
+  "/players/sign-in?next=%2Fplayers",
   "/matchday",
   "/prem",
   "/prem/fixtures",

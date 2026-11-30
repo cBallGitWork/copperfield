@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { closedAt, gated, returnTo, signInFor } from "./playersGate";
+import { SIGN_IN, closedAt, gated, returnTo, signInFor } from "./playersGate";
 
 describe("gated", () => {
   it("is the player section and everything under it", () => {
@@ -14,12 +14,16 @@ describe("gated", () => {
     expect(gated("/prem/match/61/stats")).toBe(false);
     expect(gated("/playersfoo")).toBe(false);
   });
+
+  it("leaves its own sign-in open, or nobody could reach it", () => {
+    expect(gated(SIGN_IN)).toBe(false);
+  });
 });
 
 describe("signInFor", () => {
-  it("sends a refused reader to Squad with the page they asked for", () => {
+  it("sends a refused reader to Data's sign-in with the page they asked for", () => {
     expect(signInFor("/players/stats?group=attributes&per=90")).toBe(
-      "/squad?next=%2Fplayers%2Fstats%3Fgroup%3Dattributes%26per%3D90",
+      "/players/sign-in?next=%2Fplayers%2Fstats%3Fgroup%3Dattributes%26per%3D90",
     );
   });
 });
@@ -35,6 +39,7 @@ describe("returnTo", () => {
     expect(returnTo("//evil.example/players")).toBeNull();
     expect(returnTo("/players\\@evil.example")).toBeNull();
     expect(returnTo("/playersfoo")).toBeNull();
+    expect(returnTo(SIGN_IN)).toBeNull();
     expect(returnTo("/league")).toBeNull();
     expect(returnTo("")).toBeNull();
     expect(returnTo(null)).toBeNull();

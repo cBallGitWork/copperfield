@@ -30,6 +30,7 @@ export const DESK_ROUTES = [
   "/players/teams",
   "/players/planner",
   "/players/planner?view=defence",
+  "/players/sign-in",
   "/matchday",
   // The Live tab's Top stats is a query, so nothing links a crawler to it.
   "/matchday?view=stats",
