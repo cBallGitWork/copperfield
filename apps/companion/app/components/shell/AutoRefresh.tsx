@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { useRouter } from "next/navigation";
-import { nextPoll, settleAfter } from "./cadence";
+import { usePathname, useRouter } from "next/navigation";
+import { landedAfter, nextPoll, settleAfter } from "./cadence";
 import type { Ahead } from "./sections";
 import { reloadIfBehind } from "./newerBuild";
 import { LIVE_REVALIDATE, POLL } from "../../config";
@@ -26,6 +26,7 @@ export default function AutoRefresh({
   ahead: Ahead;
 }) {
   const router = useRouter();
+  const pathname = usePathname();
   // Strings, so new arrays of the same tabs on every render do not restart the clock.
   const each = ahead.each.join(" ");
   const once = ahead.once.join(" ");
@@ -35,6 +36,9 @@ export default function AutoRefresh({
   const settling = useRef<ReturnType<typeof setTimeout>>(undefined);
   const warming = useRef<ReturnType<typeof setTimeout>>(undefined);
   const warmDue = useRef("");
+  // The layout outlives a tap, so the timer's effect never sees one: this asks again behind it.
+  const refreshing = useRef<() => void>(() => {});
+  const landedOn = useRef<string | null>(null);
   useEffect(
     () => () => {
       clearTimeout(settling.current);
@@ -73,6 +77,7 @@ export default function AutoRefresh({
         warm(each);
       });
     };
+    refreshing.current = refresh;
 
     // A stale read answers with its old reading and fetches behind it, so an open or a return asks once more.
     const settle = (since: number | null) => {
@@ -115,6 +120,14 @@ export default function AutoRefresh({
       document.removeEventListener("visibilitychange", returned);
     };
   }, [router, liveIn, liveOffered, each, once]);
+
+  useEffect(() => {
+    const wait = landedAfter(landedOn.current, pathname, POLL.settle);
+    landedOn.current = pathname;
+    if (wait === null) return;
+    clearTimeout(settling.current);
+    settling.current = setTimeout(() => refreshing.current(), wait * 1000);
+  }, [pathname]);
 
   return null;
 }

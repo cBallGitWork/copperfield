@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { nextPoll, settleAfter } from "./cadence";
+import { landedAfter, nextPoll, settleAfter } from "./cadence";
 
 const rates = { live: 30, idle: 300 };
 
@@ -52,5 +52,16 @@ describe("settleAfter", () => {
   it("never asks twice outside a match window with Live shut", () => {
     expect(settleAfter(null, 0, null, shut, rules)).toBeNull();
     expect(settleAfter(400, 0, 600, shut, rules)).toBeNull();
+  });
+});
+
+describe("landedAfter", () => {
+  it("asks again a settle after a tap onto another page, which drew a copy fetched ahead", () => {
+    expect(landedAfter("/", "/matchday", 4)).toBe(4);
+  });
+
+  it("leaves the open to `settleAfter`, and a refresh of the same page alone", () => {
+    expect(landedAfter(null, "/matchday", 4)).toBeNull();
+    expect(landedAfter("/matchday", "/matchday", 4)).toBeNull();
   });
 });
