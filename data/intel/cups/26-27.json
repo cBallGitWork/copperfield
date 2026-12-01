@@ -2,12 +2,12 @@
  "manifest": {
   "season": "26-27",
   "gameweek": null,
-  "exportedAt": "2026-11-24T14:03:15.166Z",
+  "exportedAt": "2026-12-01T08:01:09.141Z",
   "rows": 120,
   "sources": [
    {
     "path": "data/match_logs/team_match_log/season=26-27/team_match_log.parquet",
-    "mtime": "2026-11-24T08:30:57.873Z"
+    "mtime": "2026-12-01T08:00:41.213Z"
    }
   ]
  },
@@ -80,7 +80,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Sporting CP",
-    "score": null
+    "score": {
+     "for": 2,
+     "against": 2
+    }
    },
    {
     "competition": "champions_league",
@@ -228,7 +231,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Borussia Dortmund",
-    "score": null
+    "score": {
+     "for": 1,
+     "against": 1
+    }
    },
    {
     "competition": "champions_league",
@@ -423,7 +429,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Galatasaray",
-    "score": null
+    "score": {
+     "for": 0,
+     "against": 1
+    }
    },
    {
     "competition": "champions_league",
@@ -635,7 +644,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Club Brugge",
-    "score": null
+    "score": {
+     "for": 3,
+     "against": 0
+    }
    },
    {
     "competition": "champions_league",
@@ -759,7 +771,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Real Sociedad",
-    "score": null
+    "score": {
+     "for": 2,
+     "against": 1
+    }
    },
    {
     "competition": "europa_league",
@@ -890,7 +905,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Universitatea Craiova",
-    "score": null
+    "score": {
+     "for": 4,
+     "against": 0
+    }
    },
    {
     "competition": "conference_league",
@@ -1029,7 +1047,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Napoli",
-    "score": null
+    "score": {
+     "for": 2,
+     "against": 2
+    }
    },
    {
     "competition": "champions_league",
@@ -1177,7 +1198,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Jagiellonia Białystok",
-    "score": null
+    "score": {
+     "for": 1,
+     "against": 1
+    }
    },
    {
     "competition": "europa_league",
@@ -1313,7 +1337,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Celta Vigo",
-    "score": null
+    "score": {
+     "for": 2,
+     "against": 1
+    }
    },
    {
     "competition": "europa_league",
