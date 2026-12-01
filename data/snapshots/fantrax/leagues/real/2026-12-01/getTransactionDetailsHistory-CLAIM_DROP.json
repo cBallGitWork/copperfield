@@ -3,7 +3,7 @@
     "totalNumPages": 2,
     "pageNumber": 1,
     "maxResultsPerPage": 100,
-    "totalNumResults": 128
+    "totalNumResults": 135
   },
   "filterSettings": {
     "positionOrGroup": "ALL",
@@ -236,6 +236,808 @@
     "rows": [
       {
         "scorer": {
+          "teamName": "Coventry City",
+          "urlName": "brandon-thomas-asante",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
+          "scorerId": "076db",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Nov 28, 1:28 PM: Thomas-Asante generated one shot (one...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110001",
+          "name": "Brandon Thomas-Asante",
+          "teamShortName": "COV",
+          "shortName": "B. Thomas-Asante"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "numInGroup": 2,
+        "txSetId": "mvsdd65amx53qpm3",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Hazza Maguazza's Redempshazza",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "ipnp5y4mmu9j7kop"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 1, 2026, 2:40PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Ipswich",
+          "urlName": "emersonn-correia-da-silva",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Ipswich_Town.png",
+          "scorerId": "0784w",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 1, 6:00 PM: Emersonn registered one shot (zero on...",
+              "typeId": "14"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "701"
+          ],
+          "teamId": "110271",
+          "name": "Emersonn",
+          "teamShortName": "IPS",
+          "shortName": "Emersonn"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "txSetId": "mvsdd65amx53qpm3",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Ipswich",
+          "urlName": "emersonn-correia-da-silva",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Ipswich_Town.png",
+          "scorerId": "0784w",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 1, 6:00 PM: Emersonn registered one shot (zero on...",
+              "typeId": "14"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "701"
+          ],
+          "teamId": "110271",
+          "name": "Emersonn",
+          "teamShortName": "IPS",
+          "shortName": "Emersonn"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "tmbjltpvmx51693q",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Hazza Maguazza's Redempshazza",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "ipnp5y4mmu9j7kop"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 1, 2026, 1:28PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Fulham",
+          "urlName": "oscar-bobb",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
+          "scorerId": "05ye7",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Groin - Out for next game - Expected return Jan 2",
+              "typeId": "30"
+            },
+            {
+              "tooltip": "Nov 29, 8:56 AM: Bobb (groin) has been ruled out for...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110063",
+          "name": "Oscar Bobb",
+          "teamShortName": "FUL",
+          "shortName": "O. Bobb"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "disabled": true,
+        "txSetId": "tmbjltpvmx51693q",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Hull City",
+          "urlName": "regan-slater",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Hull_City_3.png",
+          "scorerId": "05o2p",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Nov 30, 9:40 PM: Slater scored one goal and assisted...",
+              "typeId": "14"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110067",
+          "name": "Regan Slater",
+          "teamShortName": "HUL",
+          "shortName": "R. Slater"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "numInGroup": 2,
+        "txSetId": "wqvud0qymx50vm90",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Truffle Pigs",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "aekx2715mtzgcl3f"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 1, 2026, 1:20PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Everton",
+          "urlName": "jack-grealish",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Everton.png",
+          "scorerId": "02lm7",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Nov 30, 11:24 AM: Grealish registered three crosses (zero...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110050",
+          "name": "Jack Grealish",
+          "teamShortName": "EVE",
+          "shortName": "J. Grealish"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "txSetId": "wqvud0qymx50vm90",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Everton",
+          "urlName": "jack-grealish",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Everton.png",
+          "scorerId": "02lm7",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Nov 30, 11:24 AM: Grealish registered three crosses (zero...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110050",
+          "name": "Jack Grealish",
+          "teamShortName": "EVE",
+          "shortName": "J. Grealish"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "lcaz8xg6mx50rr81",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Truffle Pigs",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "aekx2715mtzgcl3f"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 1, 2026, 1:17PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Ipswich",
+          "urlName": "leif-davis",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Ipswich_Town.png",
+          "scorerId": "05nil",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 1, 6:02 PM: Davis registered five crosses (zero...",
+              "typeId": "14"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110271",
+          "name": "Leif Davis",
+          "teamShortName": "IPS",
+          "shortName": "L. Davis"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "disabled": true,
+        "txSetId": "lcaz8xg6mx50rr81",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Coventry City",
+          "urlName": "tatsuhiro-sakamoto",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
+          "scorerId": "076d4",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Nov 28, 1:29 PM: Sakamoto recorded two tackles (one won)...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110001",
+          "name": "Tatsuhiro Sakamoto",
+          "teamShortName": "COV",
+          "shortName": "T. Sakamoto"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "numInGroup": 2,
+        "txSetId": "mi540z4amx50cymg",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "If anyone can, Bannan can",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "7to6xosimu8hyyw5"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 1, 2026, 1:06PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Tottenham Hotspur",
+          "urlName": "antonin-kinsky",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
+          "scorerId": "06r6s",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "704"
+          ],
+          "defaultPosId": "704",
+          "posShortNames": "G",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Nov 30, 4:11 PM: Kinsky recorded one save and allowed...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "704"
+          ],
+          "teamId": "110160",
+          "name": "Antonin Kinsky",
+          "teamShortName": "TOT",
+          "shortName": "A. Kinsky"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "txSetId": "mi540z4amx50cymg",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Tottenham Hotspur",
+          "urlName": "micky-van-de-ven",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
+          "scorerId": "06ezb",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Nov 30, 4:17 PM: van de Ven generated one shot (zero on...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110160",
+          "name": "Micky van de Ven",
+          "teamShortName": "TOT",
+          "shortName": "M. van de Ven"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "9wrmg33rmx4znsaz",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 1, 2026, 12:46PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Liverpool",
+          "urlName": "rio-ngumoha",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
+          "scorerId": "06r2g",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Nov 30, 11:10 AM: Ngumoha generated two shots (zero on...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110070",
+          "name": "Rio Ngumoha",
+          "teamShortName": "LIV",
+          "shortName": "R. Ngumoha"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "disabled": true,
+        "txSetId": "9wrmg33rmx4znsaz",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Newcastle United",
+          "urlName": "anthony-elanga",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
+          "scorerId": "05ogb",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Nov 30, 9:45 AM: Elanga registered two shots (one on...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110101",
+          "name": "Anthony Elanga",
+          "teamShortName": "NEW",
+          "shortName": "A. Elanga"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "numInGroup": 2,
+        "txSetId": "c34zapszmx4pvmvh",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 1, 2026, 8:12AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Manchester United",
+          "urlName": "kobbie-mainoo",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_United.png",
+          "scorerId": "0666p",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Nov 30, 11:57 AM: Mainoo recorded two shots (zero on...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110090",
+          "name": "Kobbie Mainoo",
+          "teamShortName": "MUN",
+          "shortName": "K. Mainoo"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "txSetId": "c34zapszmx4pvmvh",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "13",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
           "teamName": "Sunderland",
           "urlName": "robin-roefs",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Sunderland.png",
@@ -255,7 +1057,7 @@
             },
             {
               "tooltip": "Nov 30, 4:21 PM: Roefs registered two saves and allowed...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -274,6 +1076,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "idau240wmx4cp9a4",
         "feesUsed": false,
@@ -341,6 +1144,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "idau240wmx4cp9a4",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -395,7 +1199,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "45gm28dtmx4cmytg",
         "feesUsed": false,
@@ -460,7 +1263,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "45gm28dtmx4cmytg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -479,7 +1281,6 @@
           "urlName": "leif-davis",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Ipswich_Town.png",
           "scorerId": "05nil",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -489,12 +1290,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Nov 28, 3:36 PM: Davis scored one goal to go with three...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 6:02 PM: Davis registered five crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -513,6 +1310,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ia4q3jkymx3rwuur",
         "feesUsed": false,
@@ -556,7 +1354,7 @@
           "icons": [
             {
               "tooltip": "Nov 30, 10:58 AM: Dorgu registered three shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -575,6 +1373,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "ia4q3jkymx3rwuur",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -627,7 +1426,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "a41idewemx3rf31f",
         "feesUsed": false,
@@ -697,7 +1495,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "a41idewemx3rf31f",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -750,6 +1547,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "g02880ftmx26o181",
         "feesUsed": false,
@@ -797,12 +1595,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Undisclosed - Late fitness test (Game-time decision) - Expected return Dec 2",
-              "typeId": "1"
+              "tooltip": "Undisclosed - Out for next game - Expected return Dec 5",
+              "typeId": "30"
             },
             {
-              "tooltip": "Nov 29, 6:45 PM: Dunk (undisclosed) was absent from...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 4:16 AM: Dunk (undisclosed) has been ruled out...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -821,6 +1619,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "g02880ftmx26o181",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -873,7 +1672,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "t77nyw71mx34vd69",
         "feesUsed": false,
@@ -941,7 +1739,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "t77nyw71mx34vd69",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -994,6 +1791,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1ejmpyramx26mya1",
         "feesUsed": false,
@@ -1061,6 +1859,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "1ejmpyramx26mya1",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1113,7 +1912,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "f5yt691kmx3f9v8t",
         "feesUsed": false,
@@ -1181,7 +1979,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "f5yt691kmx3f9v8t",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1234,6 +2031,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ahrh2eflmx2tvzkr",
         "feesUsed": false,
@@ -1298,6 +2096,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "ahrh2eflmx2tvzkr",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1350,7 +2149,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lm6swjufmx2f3akp",
         "feesUsed": false,
@@ -1418,7 +2216,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "lm6swjufmx2f3akp",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1466,6 +2263,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "iriktme9mx26k2m7",
         "feesUsed": false,
@@ -1528,6 +2326,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "iriktme9mx26k2m7",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1575,7 +2374,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4p52fog8mx2aadi0",
         "feesUsed": false,
@@ -1645,7 +2443,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "4p52fog8mx2aadi0",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1693,6 +2490,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "65t6b9esmwzd4qn3",
         "feesUsed": false,
@@ -1757,6 +2555,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "65t6b9esmwzd4qn3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1809,7 +2608,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xwsrip01mwz80i9f",
         "feesUsed": false,
@@ -1857,7 +2655,7 @@
             },
             {
               "tooltip": "Nov 30, 12:32 PM: Awoniyi (ankle) remains unavailable for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -1876,7 +2674,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "xwsrip01mwz80i9f",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1910,7 +2707,7 @@
             },
             {
               "tooltip": "Nov 24, 11:31 AM: Williams-Barnett signed a new contract...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -1929,6 +2726,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4uvhghn7mwz070op",
         "feesUsed": false,
@@ -1996,6 +2794,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "4uvhghn7mwz070op",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2048,7 +2847,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "gjkw2r8rmwxxwh0b",
         "feesUsed": false,
@@ -2116,7 +2914,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "gjkw2r8rmwxxwh0b",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2169,6 +2966,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "6tdorfdzmwwiq6as",
         "feesUsed": false,
@@ -2231,6 +3029,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "6tdorfdzmwwiq6as",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2283,7 +3082,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "zhwzyr1tmwsv75x2",
         "feesUsed": false,
@@ -2317,7 +3115,6 @@
           "urlName": "micky-van-de-ven",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06ezb",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -2327,12 +3124,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
               "tooltip": "Nov 30, 4:17 PM: van de Ven generated one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2351,7 +3144,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "zhwzyr1tmwsv75x2",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2381,7 +3173,7 @@
           "icons": [
             {
               "tooltip": "Nov 30, 11:10 AM: Ngumoha generated two shots (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2401,6 +3193,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lmyfmc6nmwwin19q",
         "feesUsed": false,
@@ -2448,7 +3241,7 @@
             },
             {
               "tooltip": "Nov 30, 8:52 AM: Brobbey (muscular) is not yet ready to...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2467,6 +3260,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "lmyfmc6nmwwin19q",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2520,7 +3314,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "j6ca7h9kmwqnwze8",
         "feesUsed": false,
@@ -2588,7 +3381,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "j6ca7h9kmwqnwze8",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2641,6 +3433,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "11gmayc2mwqc8ke5",
         "feesUsed": false,
@@ -2703,6 +3496,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "11gmayc2mwqc8ke5",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2750,7 +3544,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "y7ap8gzjmwqc88dx",
         "feesUsed": false,
@@ -2799,7 +3592,7 @@
             },
             {
               "tooltip": "Nov 30, 11:17 AM: Garner had three shots (one on goal),...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2818,7 +3611,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "y7ap8gzjmwqc88dx",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2871,6 +3663,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "m0dkzyqwmworbemn",
         "feesUsed": false,
@@ -2938,6 +3731,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "m0dkzyqwmworbemn",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2970,7 +3764,7 @@
             },
             {
               "tooltip": "Nov 30, 12:32 PM: Awoniyi (ankle) remains unavailable for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2989,7 +3783,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "hu7xtweamwnfbptl",
         "feesUsed": false,
@@ -3038,7 +3831,7 @@
             },
             {
               "tooltip": "Nov 24, 3:38 AM: Armstrong registered one shot (one on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -3057,7 +3850,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "hu7xtweamwnfbptl",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3105,6 +3897,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "u9llpmlxmwnfalil",
         "feesUsed": false,
@@ -3152,7 +3945,7 @@
             },
             {
               "tooltip": "Nov 30, 8:49 AM: Xhaka (calf) is set to undergo an MRI...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -3171,6 +3964,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "u9llpmlxmwnfalil",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3204,7 +3998,7 @@
             },
             {
               "tooltip": "Nov 30, 11:57 AM: Mainoo recorded two shots (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -3223,7 +4017,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ropkxqnnmwntjdg9",
         "feesUsed": false,
@@ -3291,7 +4084,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "ropkxqnnmwntjdg9",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3346,6 +4138,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "2uythrdcmwnkkq72",
         "feesUsed": false,
@@ -3408,6 +4201,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "2uythrdcmwnkkq72",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3436,7 +4230,7 @@
           "icons": [
             {
               "tooltip": "Nov 30, 10:58 AM: Dorgu registered three shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -3455,7 +4249,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "gqdrhkuxmwlpwfu8",
         "feesUsed": false,
@@ -3523,7 +4316,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "gqdrhkuxmwlpwfu8",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3576,6 +4368,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "hetzcixvmw9lg3ik",
         "feesUsed": false,
@@ -3632,6 +4425,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "hetzcixvmw9lg3ik",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3684,7 +4478,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "vegq2io2mw9r6c2j",
         "feesUsed": false,
@@ -3734,7 +4527,7 @@
             },
             {
               "tooltip": "Nov 24, 3:39 AM: George recorded one cross (zero...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -3754,7 +4547,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "vegq2io2mw9r6c2j",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3802,6 +4594,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "8c41zqgwmw8btj42",
         "feesUsed": false,
@@ -3870,6 +4663,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "8c41zqgwmw8btj42",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3922,7 +4716,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "blu9xp0rmw5dxacl",
         "feesUsed": false,
@@ -3971,7 +4764,7 @@
             },
             {
               "tooltip": "Nov 30, 11:22 AM: O'Brien registered one shot (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -3990,7 +4783,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "blu9xp0rmw5dxacl",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4024,7 +4816,7 @@
             },
             {
               "tooltip": "Nov 24, 3:38 AM: Armstrong registered one shot (one on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -4043,6 +4835,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "yoaszi8lmw5c53wu",
         "feesUsed": false,
@@ -4085,8 +4878,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Nov 28, 3:24 PM: Emersonn scored one goal to go with two...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 6:00 PM: Emersonn registered one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -4105,6 +4898,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "yoaszi8lmw5c53wu",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4132,8 +4926,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Nov 28, 3:24 PM: Emersonn scored one goal to go with two...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 6:00 PM: Emersonn registered one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -4152,7 +4946,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "tujzv23mmw5c382u",
         "feesUsed": false,
@@ -4201,7 +4994,7 @@
             },
             {
               "tooltip": "Nov 30, 10:16 AM: Wissa generated two tackles (one won)...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4220,7 +5013,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "tujzv23mmw5c382u",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4255,7 +5047,7 @@
             },
             {
               "tooltip": "Nov 24, 3:39 AM: George recorded one cross (zero...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -4275,6 +5067,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "qcj3eopcmw59ppmd",
         "feesUsed": false,
@@ -4342,6 +5135,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "qcj3eopcmw59ppmd",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4394,7 +5188,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "98vgx1jemw4zbs55",
         "feesUsed": false,
@@ -4461,7 +5254,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "98vgx1jemw4zbs55",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4495,7 +5287,7 @@
             },
             {
               "tooltip": "Nov 30, 11:17 AM: Garner had three shots (one on goal),...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4514,6 +5306,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1tekvw5wmw43stfp",
         "feesUsed": false,
@@ -4581,6 +5374,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "1tekvw5wmw43stfp",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4633,7 +5427,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mx7w022fmw43pbaw",
         "feesUsed": false,
@@ -4703,7 +5496,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "mx7w022fmw43pbaw",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4756,6 +5548,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "x3s5zcb4mw43g4oq",
         "feesUsed": false,
@@ -4823,6 +5616,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "x3s5zcb4mw43g4oq",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4875,7 +5669,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "r0if4352mw2hkn0b",
         "feesUsed": false,
@@ -4945,7 +5738,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "r0if4352mw2hkn0b",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4979,7 +5771,7 @@
             },
             {
               "tooltip": "Nov 30, 11:22 AM: O'Brien registered one shot (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4998,6 +5790,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "3rlyruk9mvzotezz",
         "feesUsed": false,
@@ -5065,6 +5858,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "3rlyruk9mvzotezz",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5083,7 +5877,6 @@
           "urlName": "jack-rudoni",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "076d3",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -5092,10 +5885,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Nov 28, 1:29 PM: Rudoni had three crosses (zero...",
               "typeId": "9"
@@ -5117,7 +5906,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lgami8l0mw2cs4y3",
         "feesUsed": false,
@@ -5185,7 +5973,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "lgami8l0mw2cs4y3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5238,6 +6025,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1lae0uckmvzosci1",
         "feesUsed": false,
@@ -5305,6 +6093,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "1lae0uckmvzosci1",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5359,7 +6148,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "j1dspm1qmw09x7b5",
         "feesUsed": false,
@@ -5427,7 +6215,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "j1dspm1qmw09x7b5",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5477,6 +6264,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "uwt7eyyumw25rkff",
         "feesUsed": false,
@@ -5519,8 +6307,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Nov 28, 3:24 PM: Emersonn scored one goal to go with two...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 6:00 PM: Emersonn registered one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -5539,6 +6327,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "uwt7eyyumw25rkff",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5593,7 +6382,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "8rbwt4obmvve1464",
         "feesUsed": false,
@@ -5661,7 +6449,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "8rbwt4obmvve1464",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5714,6 +6501,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "f8aah1cimvv75ts5",
         "feesUsed": false,
@@ -5781,6 +6569,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "f8aah1cimvv75ts5",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5833,7 +6622,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "fqelot9tmvttz0sg",
         "feesUsed": false,
@@ -5901,7 +6689,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "fqelot9tmvttz0sg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5954,6 +6741,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "06wey7w7mvttgblo",
         "feesUsed": false,
@@ -6021,6 +6809,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "06wey7w7mvttgblo",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6073,7 +6862,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "fz14l4zvmvttfd7g",
         "feesUsed": false,
@@ -6142,7 +6930,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "fz14l4zvmvttfd7g",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6195,6 +6982,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "d0a8qh5tmvtd9to3",
         "feesUsed": false,
@@ -6262,6 +7050,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "d0a8qh5tmvtd9to3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6295,7 +7084,7 @@
             },
             {
               "tooltip": "Nov 30, 4:11 PM: Kinsky recorded one save and allowed...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6314,7 +7103,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "0cneji21mvtc77xe",
         "feesUsed": false,
@@ -6382,7 +7170,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "0cneji21mvtc77xe",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6435,6 +7222,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "zrud5pszmvsm78sz",
         "feesUsed": false,
@@ -6484,7 +7272,7 @@
             },
             {
               "tooltip": "Nov 30, 4:47 AM: Minteh generated one shot (one on goal)...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6504,6 +7292,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "zrud5pszmvsm78sz",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6556,7 +7345,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "n3deh10tmvqufu32",
         "feesUsed": false,
@@ -6619,7 +7407,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "n3deh10tmvqufu32",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6672,6 +7459,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9n2poti8mvr4yn4o",
         "feesUsed": false,
@@ -6736,6 +7524,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "9n2poti8mvr4yn4o",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6785,7 +7574,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "w407exvimvru4jya",
         "feesUsed": false,
@@ -6855,7 +7643,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "w407exvimvru4jya",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6884,7 +7671,7 @@
           "icons": [
             {
               "tooltip": "Nov 30, 4:13 PM: Robertson assisted once to go with four...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6903,6 +7690,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "b86xcv0xmvoxd9po",
         "feesUsed": false,
@@ -6969,6 +7757,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "b86xcv0xmvoxd9po",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7021,7 +7810,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "p21og71nmvqu4afc",
         "feesUsed": false,
@@ -7089,7 +7877,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "p21og71nmvqu4afc",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7142,6 +7929,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "w5o3xdoomvo7qh0r",
         "feesUsed": false,
@@ -7209,6 +7997,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "w5o3xdoomvo7qh0r",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7261,7 +8050,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "11rhm7ikmvrqzfsl",
         "feesUsed": false,
@@ -7295,7 +8083,6 @@
           "urlName": "jack-rudoni",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "076d3",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -7304,10 +8091,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Nov 28, 1:29 PM: Rudoni had three crosses (zero...",
               "typeId": "9"
@@ -7329,7 +8112,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "11rhm7ikmvrqzfsl",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7362,7 +8144,7 @@
             },
             {
               "tooltip": "Nov 30, 8:52 AM: Brobbey (muscular) is not yet ready to...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7381,6 +8163,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "m1z8raq8mvr3d7mi",
         "feesUsed": false,
@@ -7448,6 +8231,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "m1z8raq8mvr3d7mi",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7501,7 +8285,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1tm80lfdmvmq90ix",
         "feesUsed": false,
@@ -7569,7 +8352,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "1tm80lfdmvmq90ix",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7622,6 +8404,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lhg4i2jmmvqu5ch3",
         "feesUsed": false,
@@ -7689,6 +8472,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "lhg4i2jmmvqu5ch3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7741,7 +8525,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "gonm9u3hmvo7q7l2",
         "feesUsed": false,
@@ -7775,7 +8558,6 @@
           "urlName": "bobby-thomas",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "05l2z",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -7784,10 +8566,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Nov 28, 1:30 PM: Thomas had one tackle (zero won), five...",
               "typeId": "9"
@@ -7809,7 +8587,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "gonm9u3hmvo7q7l2",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7828,7 +8605,6 @@
           "urlName": "micky-van-de-ven",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06ezb",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -7838,12 +8614,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
               "tooltip": "Nov 30, 4:17 PM: van de Ven generated one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7862,6 +8634,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "8j2s5f2hmvocexkm",
         "feesUsed": false,
@@ -7929,6 +8702,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "8j2s5f2hmvocexkm",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7981,7 +8755,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ifyhr3vgmvl9fb94",
         "feesUsed": false,
@@ -8049,7 +8822,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "ifyhr3vgmvl9fb94",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8104,6 +8876,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "fh4ybmk5mvl8jc91",
         "feesUsed": false,
@@ -8148,7 +8921,7 @@
           "icons": [
             {
               "tooltip": "Nov 30, 11:24 AM: Grealish registered three crosses (zero...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8168,6 +8941,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "fh4ybmk5mvl8jc91",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8220,7 +8994,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "s5cr5nybmvl69ls0",
         "feesUsed": false,
@@ -8268,7 +9041,7 @@
             },
             {
               "tooltip": "Nov 30, 8:52 AM: Brobbey (muscular) is not yet ready to...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8287,7 +9060,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "s5cr5nybmvl69ls0",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8306,7 +9078,6 @@
           "urlName": "jack-rudoni",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "076d3",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -8315,10 +9086,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Nov 28, 1:29 PM: Rudoni had three crosses (zero...",
               "typeId": "9"
@@ -8340,6 +9107,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mc1athqpmvl3qay0",
         "feesUsed": false,
@@ -8409,6 +9177,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "mc1athqpmvl3qay0",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8460,7 +9229,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "0kll8gqhmvk1p6vt",
         "feesUsed": false,
@@ -8528,7 +9296,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "0kll8gqhmvk1p6vt",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8556,8 +9323,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Nov 28, 3:24 PM: Emersonn scored one goal to go with two...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 6:00 PM: Emersonn registered one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -8576,6 +9343,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "2a627yh4mvjz7lv7",
         "feesUsed": false,
@@ -8609,7 +9377,6 @@
           "urlName": "zian-flemming",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Ipswich_Town.png",
           "scorerId": "06uzo",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -8619,12 +9386,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Nov 29, 2:01 PM: Flemming generated one shot (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 5:42 PM: Flemming had one shot (zero on goal) in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -8643,6 +9406,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "2a627yh4mvjz7lv7",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8695,7 +9459,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "w1wnbl03mvjsnx3j",
         "feesUsed": false,
@@ -8763,7 +9526,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "w1wnbl03mvjsnx3j",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8816,6 +9578,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ku6i1zfimvitbn4d",
         "feesUsed": false,
@@ -8883,6 +9646,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "ku6i1zfimvitbn4d",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8916,7 +9680,7 @@
             },
             {
               "tooltip": "Nov 30, 4:19 PM: van Hecke recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8935,7 +9699,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1uvt7g5mmvifnjv0",
         "feesUsed": false,
@@ -9003,7 +9766,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "1uvt7g5mmvifnjv0",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9058,6 +9820,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "pyroycssmvihv9be",
         "feesUsed": false,
@@ -9125,6 +9888,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "pyroycssmvihv9be",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9172,7 +9936,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "a98euprtmvihob97",
         "feesUsed": false,
@@ -9240,7 +10003,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "a98euprtmvihob97",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9293,6 +10055,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "it70ykm1mvi13ol7",
         "feesUsed": false,
@@ -9341,7 +10104,7 @@
             },
             {
               "tooltip": "Nov 30, 4:19 PM: van Hecke recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9360,6 +10123,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "it70ykm1mvi13ol7",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9412,7 +10176,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "o7nw7we1mvgg3w4r",
         "feesUsed": false,
@@ -9480,7 +10243,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "o7nw7we1mvgg3w4r",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9499,7 +10261,6 @@
           "urlName": "zian-flemming",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Ipswich_Town.png",
           "scorerId": "06uzo",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -9509,12 +10270,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Nov 29, 2:01 PM: Flemming generated one shot (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 5:42 PM: Flemming had one shot (zero on goal) in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9533,6 +10290,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "afhqpx2mmvcl3nj3",
         "feesUsed": false,
@@ -9600,6 +10358,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "afhqpx2mmvcl3nj3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9634,7 +10393,7 @@
             },
             {
               "tooltip": "Nov 30, 4:47 AM: Minteh generated one shot (one on goal)...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9654,7 +10413,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "nhgtw4yfmvebe4gf",
         "feesUsed": false,
@@ -9697,12 +10455,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Undisclosed - Late fitness test (Game-time decision) - Expected return Dec 2",
-              "typeId": "1"
+              "tooltip": "Heel - Out for next game - Expected return Dec 6",
+              "typeId": "30"
             },
             {
-              "tooltip": "Nov 29, 8:47 AM: Fernandez-Pardo (undisclosed) has been...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 9:23 AM: Fernandez-Pardo is out of Wednesday's...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9721,7 +10479,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "nhgtw4yfmvebe4gf",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9774,6 +10531,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9pd803upmvdw285v",
         "feesUsed": false,
@@ -9822,7 +10580,7 @@
             },
             {
               "tooltip": "Nov 30, 4:21 PM: Roefs registered two saves and allowed...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9841,6 +10599,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "9pd803upmvdw285v",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9893,7 +10652,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "vbgm9yt8mvgfxvb8",
         "feesUsed": false,
@@ -9961,7 +10719,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "vbgm9yt8mvgfxvb8",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9995,7 +10752,7 @@
             },
             {
               "tooltip": "Nov 24, 6:59 AM: Tonali has returned to team training...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -10014,6 +10771,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "0iagsg2xmvfrnv1f",
         "feesUsed": false,
@@ -10062,7 +10820,7 @@
             },
             {
               "tooltip": "Nov 30, 11:57 AM: Mainoo recorded two shots (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -10081,6 +10839,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "0iagsg2xmvfrnv1f",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10133,7 +10892,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rja9bikdmvh3v4ll",
         "feesUsed": false,
@@ -10182,7 +10940,7 @@
             },
             {
               "tooltip": "Nov 30, 4:11 PM: Kinsky recorded one save and allowed...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -10201,7 +10959,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "rja9bikdmvh3v4ll",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10256,6 +11013,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9n7lnmr4mve2d4j3",
         "feesUsed": false,
@@ -10323,6 +11081,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "9n7lnmr4mve2d4j3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10375,7 +11134,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xrmp74z9mvcl24ej",
         "feesUsed": false,
@@ -10409,6 +11167,7 @@
           "urlName": "ryan-sessegnon",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "04qfm",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -10417,6 +11176,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Nov 29, 5:13 PM: Sessegnon had five crosses (two...",
               "typeId": "9"
@@ -10438,7 +11201,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "xrmp74z9mvcl24ej",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10491,6 +11253,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "6bsgny3dmvbiin2y",
         "feesUsed": false,
@@ -10555,6 +11318,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "6bsgny3dmvbiin2y",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10573,7 +11337,6 @@
           "urlName": "bobby-thomas",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "05l2z",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -10582,10 +11345,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Nov 28, 1:30 PM: Thomas had one tackle (zero won), five...",
               "typeId": "9"
@@ -10607,7 +11366,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ct6qif0gmvbg0udi",
         "feesUsed": false,
@@ -10670,7 +11428,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "ct6qif0gmvbg0udi",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10704,7 +11461,7 @@
             },
             {
               "tooltip": "Nov 30, 5:55 AM: Ayari had two shots (one on goal), one...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -10723,6 +11480,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "8mmuth9lmvbfwj3r",
         "feesUsed": false,
@@ -10771,7 +11529,7 @@
             },
             {
               "tooltip": "Nov 24, 6:59 AM: Tonali has returned to team training...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -10790,6 +11548,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "8mmuth9lmvbfwj3r",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10808,6 +11567,7 @@
           "urlName": "ryan-sessegnon",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "04qfm",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -10816,6 +11576,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Nov 29, 5:13 PM: Sessegnon had five crosses (two...",
               "typeId": "9"
@@ -10837,7 +11601,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "k4xegzd2mvbf7pvs",
         "feesUsed": false,
@@ -10907,7 +11670,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "k4xegzd2mvbf7pvs",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10962,6 +11724,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "tv071d9emvbevf47",
         "feesUsed": false,
@@ -11005,7 +11768,7 @@
           "icons": [
             {
               "tooltip": "Nov 24, 3:42 AM: Diouf had three crosses (one accurate)...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -11024,6 +11787,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "tv071d9emvbevf47",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11076,7 +11840,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5wkr7zq1mvbese9v",
         "feesUsed": false,
@@ -11139,7 +11902,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "5wkr7zq1mvbese9v",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11192,6 +11954,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "khj8xqrhmv9rgw5v",
         "feesUsed": false,
@@ -11254,6 +12017,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "khj8xqrhmv9rgw5v",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11306,7 +12070,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "q8d93x4jmvaxy6q2",
         "feesUsed": false,
@@ -11351,7 +12114,7 @@
           "icons": [
             {
               "tooltip": "Nov 30, 9:45 AM: Elanga registered two shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11371,7 +12134,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "q8d93x4jmvaxy6q2",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11426,6 +12188,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4sje1rofmvaxb2pj",
         "feesUsed": false,
@@ -11475,7 +12238,7 @@
             },
             {
               "tooltip": "Nov 30, 4:47 AM: Minteh generated one shot (one on goal)...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11495,6 +12258,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "4sje1rofmvaxb2pj",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11547,7 +12311,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "m3w26fntmvau2ok1",
         "feesUsed": false,
@@ -11614,7 +12377,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "m3w26fntmvau2ok1",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11664,6 +12426,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "19ahr1kzmva0ydb9",
         "feesUsed": false,
@@ -11733,6 +12496,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "19ahr1kzmva0ydb9",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11785,7 +12549,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xgwjt9g7mv9ug86j",
         "feesUsed": false,
@@ -11853,7 +12616,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "xgwjt9g7mv9ug86j",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11906,6 +12668,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "6vcln2eamv9uft2t",
         "feesUsed": false,
@@ -11968,6 +12731,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "6vcln2eamv9uft2t",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11996,7 +12760,7 @@
           "icons": [
             {
               "tooltip": "Nov 24, 3:42 AM: Diouf had three crosses (one accurate)...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -12015,7 +12779,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "h970brermv9uf55a",
         "feesUsed": false,
@@ -12064,7 +12827,7 @@
             },
             {
               "tooltip": "Nov 30, 9:00 AM: Thiaw registered one tackle (one won)...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12083,7 +12846,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "h970brermv9uf55a",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12117,7 +12879,7 @@
             },
             {
               "tooltip": "Nov 30, 4:11 PM: Kinsky recorded one save and allowed...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12136,6 +12898,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "l0qbmie6mv9rbci9",
         "feesUsed": false,
@@ -12203,6 +12966,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "l0qbmie6mv9rbci9",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12255,7 +13019,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ny3lfbc3mv8jrmw2",
         "feesUsed": false,
@@ -12324,7 +13087,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "ny3lfbc3mv8jrmw2",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12377,6 +13139,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5j5857rymv8i73xn",
         "feesUsed": false,
@@ -12444,6 +13207,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "5j5857rymv8i73xn",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12496,7 +13260,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rhl57auymv6i1b4y",
         "feesUsed": false,
@@ -12564,7 +13327,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "rhl57auymv6i1b4y",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12616,6 +13378,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "o6q1xwplmv735129",
         "feesUsed": false,
@@ -12683,6 +13446,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "o6q1xwplmv735129",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12716,7 +13480,7 @@
             },
             {
               "tooltip": "Nov 30, 4:19 PM: van Hecke recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12735,7 +13499,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "c0g0uqd5mv6i0lsv",
         "feesUsed": false,
@@ -12769,7 +13532,6 @@
           "urlName": "leif-davis",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Ipswich_Town.png",
           "scorerId": "05nil",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -12779,12 +13541,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Nov 28, 3:36 PM: Davis scored one goal to go with three...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 6:02 PM: Davis registered five crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -12803,7 +13561,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "c0g0uqd5mv6i0lsv",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12856,6 +13613,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "bb8wop7dmv40h9x2",
         "feesUsed": false,
@@ -12889,7 +13647,6 @@
           "urlName": "daizen-maeda",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Ipswich_Town.png",
           "scorerId": "0784x",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -12899,10 +13656,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Nov 29, 2:04 PM: Maeda recorded no stats in Saturday's...",
               "typeId": "9"
@@ -12925,6 +13678,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "bb8wop7dmv40h9x2",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12977,7 +13731,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "d246685wmv6hcxl6",
         "feesUsed": false,
@@ -13026,7 +13779,7 @@
             },
             {
               "tooltip": "Nov 30, 11:17 AM: Garner had three shots (one on goal),...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13045,7 +13798,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "d246685wmv6hcxl6",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13098,6 +13850,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lcsq4v2imv5kgbzb",
         "feesUsed": false,
@@ -13165,6 +13918,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "lcsq4v2imv5kgbzb",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13217,7 +13971,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9j6eci7kmv3ln7jw",
         "feesUsed": false,
@@ -13285,7 +14038,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "9j6eci7kmv3ln7jw",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13340,6 +14092,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "k1rbotgomv8atdaa",
         "feesUsed": false,
@@ -13407,6 +14160,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "k1rbotgomv8atdaa",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13454,7 +14208,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "amos0diemv5pxzeo",
         "feesUsed": false,
@@ -13501,8 +14254,8 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Nov 27, 9:24 AM: Ruggeri (hamstring) remains unavailable...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 10:10 AM: Ruggeri (hamstring) is back in training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -13521,7 +14274,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "amos0diemv5pxzeo",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13574,6 +14326,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "czgyob4gmv2jxbq4",
         "feesUsed": false,
@@ -13641,6 +14394,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "czgyob4gmv2jxbq4",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13693,7 +14447,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "adm4nw0cmv4cdmcg",
         "feesUsed": false,
@@ -13760,7 +14513,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "adm4nw0cmv4cdmcg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13813,6 +14565,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "txcbu2lvmv28txh7",
         "feesUsed": false,
@@ -13880,6 +14633,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "txcbu2lvmv28txh7",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13934,7 +14688,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "b9e5vpfmmv28sk54",
         "feesUsed": false,
@@ -14002,7 +14755,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "b9e5vpfmmv28sk54",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14050,6 +14802,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4wd5tsbfmv26injp",
         "feesUsed": false,
@@ -14117,6 +14870,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "4wd5tsbfmv26injp",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14169,7 +14923,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lv5yjne8mv23zlgv",
         "feesUsed": false,
@@ -14237,7 +14990,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "lv5yjne8mv23zlgv",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14271,7 +15023,7 @@
             },
             {
               "tooltip": "Nov 30, 9:00 AM: Thiaw registered one tackle (one won)...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -14290,6 +15042,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "l2uv5gq8mv1e1qig",
         "feesUsed": false,
@@ -14352,6 +15105,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "l2uv5gq8mv1e1qig",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14399,7 +15153,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "imp4lvqzmv1dvndb",
         "feesUsed": false,
@@ -14433,7 +15186,6 @@
           "urlName": "zian-flemming",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Ipswich_Town.png",
           "scorerId": "06uzo",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -14443,12 +15195,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Nov 29, 2:01 PM: Flemming generated one shot (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 5:42 PM: Flemming had one shot (zero on goal) in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14467,7 +15215,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "imp4lvqzmv1dvndb",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14520,6 +15267,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "duwsewq6mv1bpcct",
         "feesUsed": false,
@@ -14587,6 +15335,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "duwsewq6mv1bpcct",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14640,7 +15389,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1u8uac2lmv14pwax",
         "feesUsed": false,
@@ -14707,7 +15455,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "1u8uac2lmv14pwax",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14760,6 +15507,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1i1qusgdmv047usg",
         "feesUsed": false,
@@ -14802,8 +15550,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Nov 28, 3:24 PM: Emersonn scored one goal to go with two...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 6:00 PM: Emersonn registered one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14822,6 +15570,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "1i1qusgdmv047usg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14853,8 +15602,8 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Nov 27, 9:24 AM: Ruggeri (hamstring) remains unavailable...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 10:10 AM: Ruggeri (hamstring) is back in training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14873,7 +15622,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5sgkobkamuykiclt",
         "feesUsed": false,
@@ -14941,7 +15689,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "5sgkobkamuykiclt",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14991,6 +15738,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "vsb6aesmmuykhrxy",
         "feesUsed": false,
@@ -15060,6 +15808,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "vsb6aesmmuykhrxy",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -15078,7 +15827,6 @@
           "urlName": "zian-flemming",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Ipswich_Town.png",
           "scorerId": "06uzo",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -15088,12 +15836,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Nov 29, 2:01 PM: Flemming generated one shot (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 1, 5:42 PM: Flemming had one shot (zero on goal) in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -15112,7 +15856,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "f2xv4fu8muykgqgj",
         "feesUsed": false,
@@ -15180,7 +15923,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "f2xv4fu8muykgqgj",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -15235,6 +15977,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rgdjun8qmuyiai32",
         "feesUsed": false,
@@ -15297,6 +16040,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "rgdjun8qmuyiai32",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -15344,7 +16088,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "w4p75wlpmuyhytci",
         "feesUsed": false,
@@ -15388,7 +16131,7 @@
           "icons": [
             {
               "tooltip": "Nov 30, 10:58 AM: Dorgu registered three shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -15407,7 +16150,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "w4p75wlpmuyhytci",
         "feesUsed": false,
         "transactionCode": "DROP",

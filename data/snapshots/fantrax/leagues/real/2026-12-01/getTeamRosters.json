@@ -32,7 +32,7 @@
         {
           "id": "072wq",
           "position": "M",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "02lz0",
@@ -57,7 +57,7 @@
         {
           "id": "04agz",
           "position": "M",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "05o4b",
@@ -83,11 +83,6 @@
         {
           "id": "04sjt",
           "position": "G",
-          "status": "ACTIVE"
-        },
-        {
-          "id": "05nil",
-          "position": "D",
           "status": "ACTIVE"
         },
         {
@@ -146,6 +141,11 @@
           "status": "ACTIVE"
         },
         {
+          "id": "05o2p",
+          "position": "M",
+          "status": "ACTIVE"
+        },
+        {
           "id": "078i7",
           "position": "D",
           "status": "ACTIVE"
@@ -184,7 +184,7 @@
         {
           "id": "06v0p",
           "position": "M",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "04abn",
@@ -223,8 +223,8 @@
         },
         {
           "id": "038ze",
-          "position": "F",
-          "status": "RESERVE"
+          "position": "M",
+          "status": "ACTIVE"
         }
       ],
       "salaryCap": 200
@@ -250,7 +250,7 @@
         {
           "id": "06v07",
           "position": "M",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "05g2o",
@@ -265,7 +265,7 @@
         {
           "id": "06yb7",
           "position": "D",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "07848",
@@ -283,6 +283,11 @@
           "status": "ACTIVE"
         },
         {
+          "id": "06ezb",
+          "position": "D",
+          "status": "ACTIVE"
+        },
+        {
           "id": "0787y",
           "position": "D",
           "status": "ACTIVE"
@@ -290,17 +295,12 @@
         {
           "id": "05ylj",
           "position": "M",
-          "status": "ACTIVE"
-        },
-        {
-          "id": "06r2g",
-          "position": "M",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "06dmj",
           "position": "D",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         }
       ],
       "salaryCap": 200
@@ -314,9 +314,14 @@
           "status": "ACTIVE"
         },
         {
+          "id": "076db",
+          "position": "F",
+          "status": "ACTIVE"
+        },
+        {
           "id": "067yv",
           "position": "M",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "068ym",
@@ -354,11 +359,6 @@
           "status": "ACTIVE"
         },
         {
-          "id": "05ye7",
-          "position": "M",
-          "status": "RESERVE"
-        },
-        {
           "id": "06clt",
           "position": "M",
           "status": "ACTIVE"
@@ -387,7 +387,7 @@
         {
           "id": "06y9o",
           "position": "F",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "03rzp",
@@ -397,7 +397,7 @@
         {
           "id": "04abb",
           "position": "M",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "06y9m",
@@ -461,9 +461,14 @@
       "teamName": "The Raccoons",
       "rosterItems": [
         {
+          "id": "05ogb",
+          "position": "M",
+          "status": "ACTIVE"
+        },
+        {
           "id": "06do9",
           "position": "D",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "06qq9",
@@ -471,14 +476,9 @@
           "status": "ACTIVE"
         },
         {
-          "id": "0666p",
-          "position": "M",
-          "status": "RESERVE"
-        },
-        {
           "id": "06ybp",
           "position": "F",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "05gcc",
@@ -523,7 +523,7 @@
         {
           "id": "06f8y",
           "position": "M",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "05l8q",
@@ -630,12 +630,12 @@
         {
           "id": "05tqx",
           "position": "G",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "0784y",
           "position": "D",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "06uyc",
@@ -645,7 +645,7 @@
         {
           "id": "05r8o",
           "position": "F",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "06p6j",
@@ -663,6 +663,11 @@
           "status": "ACTIVE"
         },
         {
+          "id": "076d4",
+          "position": "M",
+          "status": "ACTIVE"
+        },
+        {
           "id": "05uht",
           "position": "M",
           "status": "ACTIVE"
@@ -675,12 +680,7 @@
         {
           "id": "06mow",
           "position": "F",
-          "status": "ACTIVE"
-        },
-        {
-          "id": "06r6s",
-          "position": "G",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         }
       ],
       "salaryCap": 200
