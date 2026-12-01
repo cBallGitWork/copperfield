@@ -1,0 +1,135 @@
+{
+  "slug": "gw12-bin-xi",
+  "kind": "bin-xi",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 12,
+  "gameweek": 12,
+  "filedAt": "2026-12-01T07:33:37.977Z",
+  "expiresAt": null,
+  "edition": "Bins Out",
+  "byline": "Top Bins",
+  "headline": "Longstaff makes the short list",
+  "deck": "Sean Longstaff's 16 points led a Bin XI that scored 96, more than any side in the league.",
+  "body": "Sean Longstaff scored twice, made another and kept a clean sheet in 69 minutes as Leeds United beat Coventry City 3-0. Both his shots were on target, and he won three tackles besides.\n\nThe back six is largely Newcastle United's. Lukas Hornícek made eight saves in the 1-0 win at Brighton & Hove Albion, with Dan Burn, Malick Thiaw and Valentino Livramento keeping the sheet clean in front of him; Sepp van den Berg had his in Brentford's 4-0 win at Manchester United, and Nico Elvedi his for Leeds. Every man in the middle scored: Regan Slater added an assist as Hull City won 3-2 at Crystal Palace, Adam Wharton scored for the Eagles in defeat, and Joao Gomes found the net in Aston Villa's 2-2 draw at Ipswich Town. Callum Wilson scored twice in 52 minutes for Brentford and is now a doubt.",
+  "subjects": [
+    "bin-xi:gw12"
+  ],
+  "image": null,
+  "face": {
+    "code": 180135,
+    "name": "Sean Longstaff",
+    "clubId": 13,
+    "position": "M"
+  },
+  "ties": [],
+  "extras": {
+    "bin": {
+      "shape": "5-4-1",
+      "total": 96,
+      "xi": [
+        {
+          "name": "Lukas Hornícek",
+          "code": 470551,
+          "slot": "G",
+          "club": "NEW",
+          "points": 9,
+          "minutes": 90
+        },
+        {
+          "name": "Sepp van den Berg",
+          "code": 444765,
+          "slot": "D",
+          "club": "BRE",
+          "points": 8,
+          "minutes": 90
+        },
+        {
+          "name": "Nico Elvedi",
+          "code": 173774,
+          "slot": "D",
+          "club": "LEE",
+          "points": 7,
+          "minutes": 90
+        },
+        {
+          "name": "Dan Burn",
+          "code": 78916,
+          "slot": "D",
+          "club": "NEW",
+          "points": 7,
+          "minutes": 90
+        },
+        {
+          "name": "Malick Thiaw",
+          "code": 465642,
+          "slot": "D",
+          "club": "NEW",
+          "points": 6,
+          "minutes": 90
+        },
+        {
+          "name": "Valentino Livramento",
+          "code": 441191,
+          "slot": "D",
+          "club": "NEW",
+          "points": 6,
+          "minutes": 83
+        },
+        {
+          "name": "Sean Longstaff",
+          "code": 180135,
+          "slot": "M",
+          "club": "LEE",
+          "points": 16,
+          "minutes": 69
+        },
+        {
+          "name": "Regan Slater",
+          "code": 243413,
+          "slot": "M",
+          "club": "HUL",
+          "points": 11,
+          "minutes": 86
+        },
+        {
+          "name": "Adam Wharton",
+          "code": 496221,
+          "slot": "M",
+          "club": "CRY",
+          "points": 9,
+          "minutes": 90
+        },
+        {
+          "name": "Joao Gomes",
+          "code": 448089,
+          "slot": "M",
+          "club": "AVL",
+          "points": 8,
+          "minutes": 77
+        },
+        {
+          "name": "Callum Wilson",
+          "code": 75115,
+          "slot": "F",
+          "club": "BRE",
+          "points": 9,
+          "minutes": 52
+        }
+      ],
+      "keyStats": [
+        {
+          "label": "Most shots",
+          "value": "Longstaff, Slater, Wilson 2"
+        },
+        {
+          "label": "Chances created",
+          "value": "Wharton 2"
+        },
+        {
+          "label": "Top xG",
+          "value": "Longstaff 0.59, Wilson 0.48, Gomes 0.31"
+        }
+      ]
+    }
+  }
+}
