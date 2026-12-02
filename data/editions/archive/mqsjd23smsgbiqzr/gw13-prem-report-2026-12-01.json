@@ -1,0 +1,448 @@
+{
+  "slug": "gw13-prem-report-2026-12-01",
+  "kind": "match-report",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 13,
+  "gameweek": 13,
+  "filedAt": "2026-12-02T04:22:08.222Z",
+  "expiresAt": null,
+  "edition": "Tuesday Prem Report",
+  "byline": "The Back Page",
+  "headline": "No doubting Thomas-Asante",
+  "deck": "Coventry City beat Ipswich Town 2-0",
+  "body": "",
+  "subjects": [
+    "match-report:gw13:2026-12-01"
+  ],
+  "image": null,
+  "face": {
+    "code": 230730,
+    "name": "Thomas-Asante",
+    "clubId": 7,
+    "position": null
+  },
+  "ties": [],
+  "extras": {
+    "reports": [
+      {
+        "fixtureCode": 2645319,
+        "kickoff": "2026-12-01T20:00:00Z",
+        "home": {
+          "code": 9,
+          "score": 2,
+          "goals": [
+            "Thomas-Asante 42",
+            "Thomas-Asante 88"
+          ],
+          "assists": [
+            "Rudoni 88"
+          ],
+          "manager": "Frank Lampard",
+          "lineup": {
+            "formation": "4-2-3-1",
+            "lines": [
+              [
+                {
+                  "name": "Rushworth",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7.1
+                }
+              ],
+              [
+                {
+                  "name": "van Ewijk",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7.5
+                },
+                {
+                  "name": "Thomas",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7
+                },
+                {
+                  "name": "Pinnock",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 6.7
+                },
+                {
+                  "name": "Mfuni",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": null
+                }
+              ],
+              [
+                {
+                  "name": "Torp",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Onyeka",
+                    "minute": "77",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 5.8
+                },
+                {
+                  "name": "Grimes",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Hamer",
+                    "minute": "85",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 5.6
+                }
+              ],
+              [
+                {
+                  "name": "Sakamoto",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.6
+                },
+                {
+                  "name": "Rudoni",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Cherif",
+                    "minute": "90+2",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 7.1
+                },
+                {
+                  "name": "Gboho",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Mason-Clark",
+                    "minute": "77",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": null
+                }
+              ],
+              [
+                {
+                  "name": "Thomas-Asante",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 6.9
+                }
+              ]
+            ],
+            "unused": [
+              "Simms",
+              "Dasilva",
+              "Bentley",
+              "Latibeaudiere",
+              "Kesler-Hayden"
+            ]
+          },
+          "next": "Manchester United (a)"
+        },
+        "away": {
+          "code": 40,
+          "score": 0,
+          "goals": [],
+          "assists": [],
+          "manager": null,
+          "lineup": {
+            "formation": "4-2-3-1",
+            "lines": [
+              [
+                {
+                  "name": "Walton",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.1
+                }
+              ],
+              [
+                {
+                  "name": "Ouattara",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Akpom",
+                    "minute": "85",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 4.7
+                },
+                {
+                  "name": "O'Shea",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3.5
+                },
+                {
+                  "name": "Diop",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.5
+                },
+                {
+                  "name": "Davis",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3.5
+                }
+              ],
+              [
+                {
+                  "name": "Lukic",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Matusiwa",
+                    "minute": "86",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 4.4
+                },
+                {
+                  "name": "Palacios",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Florentino",
+                    "minute": "85",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 4.9
+                }
+              ],
+              [
+                {
+                  "name": "Issahaku",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3.4
+                },
+                {
+                  "name": "Enciso",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.1
+                },
+                {
+                  "name": "Philogene",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Clarke",
+                    "minute": "58",
+                    "booked": true,
+                    "mark": 2.5
+                  },
+                  "mark": 2.9
+                }
+              ],
+              [
+                {
+                  "name": "Emersonn",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Flemming",
+                    "minute": "71",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 3.5
+                }
+              ]
+            ],
+            "unused": [
+              "Núñez",
+              "Maeda",
+              "Scherpen",
+              "Greaves"
+            ]
+          },
+          "next": "Leeds United (a)"
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 0
+        },
+        "venue": "Coventry Building Society Arena",
+        "attendance": 29200,
+        "referee": "Andrew Kitchen",
+        "standfirst": "Coventry City beat Ipswich Town 2-0, leaving the visitors without a win in seven.",
+        "account": "Coventry went ahead just before half-time, Brandon Thomas-Asante finishing low into the corner. It was the first goal of the match and sent Coventry in at the break a goal to the good. Thomas-Asante scored again with two minutes left, Jack Rudoni's pass setting him up to finish into the top corner.",
+        "sections": [
+          {
+            "head": "Thomas-Asante's two goals",
+            "pitch": "Brandon Thomas-Asante took six shots against Ipswich, two of which went in, and he was the only man to score on either side.",
+            "stake": "Hazza Maguazza's Redempshazza claimed him on Tuesday, for 10 points against its_ohi."
+          },
+          {
+            "head": "Rushworth's clean sheet shared",
+            "pitch": "Carl Rushworth, Milan van Ewijk and Ethan Pinnock each kept a clean sheet for Coventry. Van Ewijk added two defensive points.",
+            "stake": "Van Ewijk, a free agent, eight points; Rushworth, a free agent, seven points; Pinnock, a free agent, seven points."
+          },
+          {
+            "head": "Rudoni's assist and chances",
+            "pitch": "Jack Rudoni created eight chances in all and had three shots of his own, while collecting a pair of defensive points.",
+            "stake": "domeitalycoach have him, for eight points against GlengarryHearts."
+          }
+        ],
+        "keyStats": [
+          {
+            "label": "Points",
+            "value": "Thomas-Asante 10 (Hazza Maguazza's Redempshazza), van Ewijk 8, Rudoni 8 (domeitalycoach), Rushworth 7"
+          },
+          {
+            "label": "Shots",
+            "value": "21 (8 on target) v 13 (2)"
+          },
+          {
+            "label": "xG",
+            "value": "Coventry 2.12, Ipswich 1.08"
+          },
+          {
+            "label": "Saves",
+            "value": "Walton 6"
+          },
+          {
+            "label": "DefCon",
+            "value": "Torp 2, van Ewijk 2, Rudoni 2"
+          },
+          {
+            "label": "Clean sheet, full match",
+            "value": "Rushworth, Pinnock, Mfuni, van Ewijk, Thomas"
+          },
+          {
+            "label": "Off before the hour",
+            "value": "Philogene 58"
+          },
+          {
+            "label": "Most shots",
+            "value": "Thomas-Asante 6 (3 on target, 2 goals)"
+          },
+          {
+            "label": "Chances created",
+            "value": "Rudoni 8 (1 assist)"
+          }
+        ],
+        "star": {
+          "name": "van Ewijk",
+          "club": "Coventry",
+          "holder": null,
+          "mark": 7.5,
+          "did": ""
+        },
+        "rows": [
+          {
+            "minute": "42",
+            "kind": "Goal",
+            "side": "home",
+            "text": "Thomas-Asante"
+          },
+          {
+            "minute": "57",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Issahaku"
+          },
+          {
+            "minute": "58",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Clarke for Philogene"
+          },
+          {
+            "minute": "71",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Flemming for Emersonn"
+          },
+          {
+            "minute": "77",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Onyeka for Torp"
+          },
+          {
+            "minute": "77",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Mason-Clark for Gboho"
+          },
+          {
+            "minute": "78",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Clarke"
+          },
+          {
+            "minute": "85",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Akpom for Ouattara"
+          },
+          {
+            "minute": "85",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Hamer for Grimes"
+          },
+          {
+            "minute": "85",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Florentino for Palacios"
+          },
+          {
+            "minute": "86",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Matusiwa for Lukic"
+          },
+          {
+            "minute": "88",
+            "kind": "Goal",
+            "side": "home",
+            "text": "Thomas-Asante (Rudoni)"
+          },
+          {
+            "minute": "90+2",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Cherif for Rudoni"
+          }
+        ],
+        "video": "JkUqJbGTTfA"
+      }
+    ]
+  }
+}
