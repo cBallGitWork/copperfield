@@ -1,0 +1,147 @@
+{
+  "slug": "gw14-presser-2026-12-02",
+  "kind": "presser",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 14,
+  "gameweek": 14,
+  "filedAt": "2026-12-03T18:43:08.170Z",
+  "expiresAt": "2026-12-05T12:15:00.000Z",
+  "edition": "The Team Sheet",
+  "byline": "The Team Sheet",
+  "headline": "Wednesday Pressers",
+  "deck": "Maddison's condition to be checked after Sunderland, Bobb out until January or February",
+  "body": "James Maddison has played in the Tottenham Hotspur first XI after a long time out, and Roberto De Zerbi says the management of a player with his kind of problem is totally different. His condition will be assessed after the Sunderland match.",
+  "subjects": [
+    "presser:gw14:2026-12-02"
+  ],
+  "image": null,
+  "face": {
+    "code": 172780,
+    "name": "James Maddison",
+    "clubId": 19,
+    "position": null
+  },
+  "ties": [],
+  "extras": {
+    "teamNews": [
+      {
+        "club": "Tottenham Hotspur",
+        "code": 6,
+        "line": "Tosin and Lucas Bergvall are available. Dejan Kulusevski is improving week by week without a fixed return, and Udogie and Robertson share the left-back minutes.",
+        "men": [
+          {
+            "name": "James Maddison",
+            "status": "FIT",
+            "note": "back in the first XI after a long absence; condition assessed after Sunderland"
+          },
+          {
+            "name": "Dejan Kulusevski",
+            "status": "Doubt",
+            "note": "no set timescale; could play Thursday, Sunday or within ten days"
+          },
+          {
+            "name": "Tosin",
+            "status": "FIT",
+            "note": ""
+          },
+          {
+            "name": "Lucas Bergvall",
+            "status": "FIT",
+            "note": ""
+          },
+          {
+            "name": "Udogie",
+            "status": "FIT",
+            "note": "back from injury; minutes shared with Robertson"
+          },
+          {
+            "name": "Robertson",
+            "status": "FIT",
+            "note": "minutes shared with Udogie"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Mykhailo Mudryk"
+          },
+          {
+            "name": "Xavi"
+          },
+          {
+            "name": "Sávio"
+          },
+          {
+            "name": "Wilson Odobert"
+          },
+          {
+            "name": "Mathys Tel"
+          }
+        ],
+        "quote": {
+          "text": "I don’t know how much time. Maybe he can play tomorrow, Sunday, or in the next 10 days.",
+          "said": "Roberto De Zerbi"
+        },
+        "fixture": {
+          "opponent": "Arsenal",
+          "home": true,
+          "kickoff": "2026-12-06T16:30:00Z"
+        }
+      },
+      {
+        "club": "Fulham",
+        "code": 54,
+        "line": "Oscar Bobb has surgery on Wednesday and is not expected back before January or February, while Emile Smith Rowe is ruled out with continuing pain and the right-wing place is open.",
+        "men": [
+          {
+            "name": "Gonzalo Garcia",
+            "status": "FIT",
+            "note": "option on the right; played there recently"
+          },
+          {
+            "name": "Ryan Sessegnon",
+            "status": "FIT",
+            "note": "option on the right"
+          },
+          {
+            "name": "Kevin",
+            "status": "FIT",
+            "note": "option on the right"
+          },
+          {
+            "name": "Macaulay Zepa",
+            "status": "FIT",
+            "note": "under-21 option on the right"
+          },
+          {
+            "name": "Joshy King",
+            "status": "FIT",
+            "note": "option on the right; played there recently"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Oscar Bobb"
+          },
+          {
+            "name": "Emile Smith Rowe"
+          },
+          {
+            "name": "Joachim Andersen"
+          },
+          {
+            "name": "Benjamin Lecomte"
+          }
+        ],
+        "quote": {
+          "text": "He will have the surgery today, so we will see how long it will be, the recovery, but I think he won’t be available this year, so we will have to wait until January or February.",
+          "said": "Alvaro Arbeloa"
+        },
+        "fixture": {
+          "opponent": "Everton",
+          "home": false,
+          "kickoff": "2026-12-06T14:00:00Z"
+        }
+      }
+    ]
+  }
+}
