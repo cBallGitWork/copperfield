@@ -1,0 +1,447 @@
+{
+  "slug": "gw13-prem-report-2026-12-03",
+  "kind": "match-report",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 13,
+  "gameweek": 13,
+  "filedAt": "2026-12-04T06:47:14.829Z",
+  "expiresAt": null,
+  "edition": "Thursday Prem Report",
+  "byline": "The Back Page",
+  "headline": "Bergvall turns the corner for Spurs",
+  "deck": "Tottenham Hotspur and Fulham drew 1-1",
+  "body": "",
+  "subjects": [
+    "match-report:gw13:2026-12-03"
+  ],
+  "image": null,
+  "face": {
+    "code": 570526,
+    "name": "Bergvall",
+    "clubId": 19,
+    "position": null
+  },
+  "ties": [],
+  "extras": {
+    "reports": [
+      {
+        "fixtureCode": 2645324,
+        "kickoff": "2026-12-03T20:00:00Z",
+        "home": {
+          "code": 6,
+          "score": 1,
+          "goals": [
+            "Bergvall 60"
+          ],
+          "assists": [
+            "Marmoush 60"
+          ],
+          "manager": "Roberto De Zerbi",
+          "lineup": {
+            "formation": "4-3-3",
+            "lines": [
+              [
+                {
+                  "name": "Kinsky",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.8
+                }
+              ],
+              [
+                {
+                  "name": "Gray",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.7
+                },
+                {
+                  "name": "van Hecke",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Senesi",
+                    "minute": "46",
+                    "booked": false,
+                    "mark": 4.5
+                  },
+                  "mark": 2.5
+                },
+                {
+                  "name": "van de Ven",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.1
+                },
+                {
+                  "name": "Udogie",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Robertson",
+                    "minute": "73",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 4.4
+                }
+              ],
+              [
+                {
+                  "name": "Tonali",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.9
+                },
+                {
+                  "name": "Fernandes",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3.7
+                },
+                {
+                  "name": "Gallagher",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Bergvall",
+                    "minute": "46",
+                    "booked": false,
+                    "mark": 7.1
+                  },
+                  "mark": 3.5
+                }
+              ],
+              [
+                {
+                  "name": "Porro",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Kudus",
+                    "minute": "46",
+                    "booked": false,
+                    "mark": 3.2
+                  },
+                  "mark": 3.5
+                },
+                {
+                  "name": "Marmoush",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Kulusevski",
+                    "minute": "84",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 5.9
+                },
+                {
+                  "name": "Williams-Barnett",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.4
+                }
+              ]
+            ],
+            "unused": [
+              "Solanke",
+              "Adarabioyo",
+              "Bentancur",
+              "Dúbravka"
+            ]
+          },
+          "next": "Arsenal (h)"
+        },
+        "away": {
+          "code": 54,
+          "score": 1,
+          "goals": [
+            "Muniz 21"
+          ],
+          "assists": [
+            "Robinson 21"
+          ],
+          "manager": "Álvaro Arbeloa",
+          "lineup": {
+            "formation": "4-2-3-1",
+            "lines": [
+              [
+                {
+                  "name": "Leno",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3.5
+                }
+              ],
+              [
+                {
+                  "name": "Tete",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.4
+                },
+                {
+                  "name": "Affengruber",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3.9
+                },
+                {
+                  "name": "Bassey",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.1
+                },
+                {
+                  "name": "Robinson",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7.4
+                }
+              ],
+              [
+                {
+                  "name": "Berge",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5
+                },
+                {
+                  "name": "Charles",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.6
+                }
+              ],
+              [
+                {
+                  "name": "Sessegnon",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Cairney",
+                    "minute": "84",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 4.4
+                },
+                {
+                  "name": "King",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Larsson",
+                    "minute": "71",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 3.5
+                },
+                {
+                  "name": "Iwobi",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Palacios",
+                    "minute": "64",
+                    "booked": false,
+                    "mark": 3.4
+                  },
+                  "mark": 4.4
+                }
+              ],
+              [
+                {
+                  "name": "Muniz",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "García",
+                    "minute": "72",
+                    "booked": false,
+                    "mark": 3.2
+                  },
+                  "mark": 7.1
+                }
+              ]
+            ],
+            "unused": [
+              "Manuel Ángel",
+              "Castagne",
+              "Zepa",
+              "Kaiser",
+              "Cuenca"
+            ]
+          },
+          "next": "Everton (a)"
+        },
+        "halfTime": {
+          "home": 0,
+          "away": 1
+        },
+        "venue": "Tottenham Hotspur Stadium",
+        "attendance": 60616,
+        "referee": "Paul Tierney",
+        "standfirst": "Fulham's lead from Rodrigo Muniz was cancelled out in a 1-1 draw at Tottenham Hotspur, leaving them five matches without victory.",
+        "account": "Antonee Robinson's pass found Rodrigo Muniz, who put Fulham ahead in the 21st minute with a finish into the middle of the goal, and that lead held to the break. Lucas Bergvall, on for Conor Gallagher at half-time, brought Tottenham level on the hour from Omar Marmoush's pass, low into the corner.",
+        "sections": [
+          {
+            "head": "Muniz goal, Robinson assist",
+            "pitch": "Muniz now has four goals in the league this season. Robinson, whose pass made the opener for his teammate, also earned two defensive points for his shift at full-back.",
+            "stake": "The Truffle Pigs claimed Muniz on Monday, for six points; AtleticoTimHortons have Robinson, for seven points, and lost 34-29 to The Truffle Pigs."
+          },
+          {
+            "head": "Bergvall's equaliser",
+            "pitch": "Bergvall needed only the second half to change the match, his equaliser the only goal Tottenham managed and the one that earned them a point.",
+            "stake": "A free agent, six points."
+          },
+          {
+            "head": "Marmoush's three shots",
+            "pitch": "Marmoush went for goal three times in the match himself, on top of the pass that brought Spurs level against Fulham.",
+            "stake": "A free agent, five points."
+          }
+        ],
+        "keyStats": [
+          {
+            "label": "Points",
+            "value": "Robinson 7 (AtleticoTimHortons), Bergvall 6, Muniz 6 (The Truffle Pigs), Marmoush 5"
+          },
+          {
+            "label": "Shots",
+            "value": "12 (1 on target) v 9 (4)"
+          },
+          {
+            "label": "xG",
+            "value": "Tottenham 0.49, Fulham 0.84"
+          },
+          {
+            "label": "Saves",
+            "value": "Kinsky 3"
+          },
+          {
+            "label": "DefCon",
+            "value": "Gray 2, Robinson 2, Charles 2"
+          },
+          {
+            "label": "Off before the hour",
+            "value": "van Hecke 46, Porro 46, Gallagher 46"
+          },
+          {
+            "label": "Chances created",
+            "value": "Charles 4"
+          }
+        ],
+        "star": {
+          "name": "Robinson",
+          "club": "Fulham",
+          "holder": "AtleticoTimHortons",
+          "mark": 7.4,
+          "did": "1 assist"
+        },
+        "rows": [
+          {
+            "minute": "10",
+            "kind": "Booked",
+            "side": "home",
+            "text": "van Hecke"
+          },
+          {
+            "minute": "21",
+            "kind": "Goal",
+            "side": "away",
+            "text": "Muniz (Robinson)"
+          },
+          {
+            "minute": "32",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Affengruber"
+          },
+          {
+            "minute": "46",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Senesi for van Hecke"
+          },
+          {
+            "minute": "46",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Bergvall for Gallagher"
+          },
+          {
+            "minute": "46",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Kudus for Porro"
+          },
+          {
+            "minute": "60",
+            "kind": "Goal",
+            "side": "home",
+            "text": "Bergvall (Marmoush)"
+          },
+          {
+            "minute": "64",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Palacios for Iwobi"
+          },
+          {
+            "minute": "71",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Larsson for King"
+          },
+          {
+            "minute": "72",
+            "kind": "Sub",
+            "side": "away",
+            "text": "García for Muniz"
+          },
+          {
+            "minute": "73",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Robertson for Udogie"
+          },
+          {
+            "minute": "84",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Kulusevski for Marmoush"
+          },
+          {
+            "minute": "84",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Cairney for Sessegnon"
+          },
+          {
+            "minute": "90+3",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Leno"
+          }
+        ],
+        "video": "DWj6G0JWc_k"
+      }
+    ]
+  }
+}
