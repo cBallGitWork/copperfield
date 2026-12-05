@@ -1,0 +1,41 @@
+{
+  "capturedAt": "2026-12-05T14:13:16.065Z",
+  "leagueId": "w05aib75mtj36y1g",
+  "reads": [
+    {
+      "method": "getLeagueInfo",
+      "ok": true,
+      "bytes": 143287
+    },
+    {
+      "method": "getTeamRosters",
+      "ok": true,
+      "bytes": 30326
+    },
+    {
+      "method": "getStandings",
+      "ok": true,
+      "bytes": 1823
+    },
+    {
+      "method": "getDraftResults",
+      "ok": true,
+      "bytes": 25166
+    },
+    {
+      "method": "getTransactionDetailsHistory-CLAIM_DROP",
+      "ok": true,
+      "bytes": 22711
+    },
+    {
+      "method": "getTransactionDetailsHistory-TRADE",
+      "ok": true,
+      "bytes": 17251
+    },
+    {
+      "method": "getTransactionDetailsHistory-LINEUP_CHANGE",
+      "ok": true,
+      "bytes": 11905
+    }
+  ]
+}
