@@ -4,7 +4,7 @@
   "leagueId": "mqsjd23smsgbiqzr",
   "period": 14,
   "gameweek": 14,
-  "filedAt": "2026-12-04T18:24:47.817Z",
+  "filedAt": "2026-12-05T01:24:20.449Z",
   "expiresAt": "2026-12-05T12:30:00Z",
   "leadsUntil": "2026-12-05T12:15:00.000Z",
   "edition": "The Form Guide",
@@ -13,7 +13,7 @@
   "deck": "Every club's expected starting eleven for the gameweek.",
   "body": "",
   "subjects": [
-    "predicted-xi:gw14:95e4edb0"
+    "predicted-xi:gw14:aa94d378"
   ],
   "image": null,
   "face": {
@@ -140,11 +140,6 @@
               "xMins": 56
             },
             {
-              "name": "John Egan",
-              "position": "CB",
-              "xMins": 83
-            },
-            {
               "name": "Semi Ajayi",
               "position": "CB",
               "owner": "kpj0z744muh1qwtd",
@@ -155,6 +150,11 @@
               "position": "CB",
               "status": "Doubt",
               "xMins": 77
+            },
+            {
+              "name": "John Egan",
+              "position": "CB",
+              "xMins": 83
             },
             {
               "name": "Ryan Giles",
@@ -169,15 +169,15 @@
               "xMins": 83
             },
             {
+              "name": "Lucas Gourna-Douath",
+              "position": "DM",
+              "xMins": 53
+            },
+            {
               "name": "Regan Slater",
               "position": "CM",
               "owner": "aekx2715mtzgcl3f",
               "xMins": 84
-            },
-            {
-              "name": "Lucas Gourna-Douath",
-              "position": "DM",
-              "xMins": 53
             },
             {
               "name": "Sorba Thomas",
@@ -380,11 +380,9 @@
               "xMins": 89
             },
             {
-              "name": "Tyrick Mitchell",
+              "name": "Ben Chilwell",
               "position": "LWB",
-              "owner": "qgucu9dgmufwva1x",
-              "status": "Doubt",
-              "xMins": 90
+              "xMins": 1
             },
             {
               "name": "Daichi Kamada",
@@ -404,6 +402,11 @@
             }
           ],
           "news": [
+            {
+              "name": "Tyrick Mitchell",
+              "owner": "qgucu9dgmufwva1x",
+              "status": "Doubt"
+            },
             {
               "name": "Evann Guessand",
               "status": "OUT",
@@ -469,9 +472,10 @@
               "xMins": 28
             },
             {
-              "name": "Jaidon Anthony",
+              "name": "Dango Ouattara",
               "position": "RW",
-              "xMins": 53
+              "owner": "0g0j5mkomuqqwsbu",
+              "xMins": 60
             },
             {
               "name": "Mathias Jensen",
@@ -485,19 +489,13 @@
               "xMins": 39
             },
             {
-              "name": "Dango Ouattara",
-              "position": "RW",
-              "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 60
+              "name": "Igor Thiago",
+              "position": "ST",
+              "owner": "aekx2715mtzgcl3f",
+              "xMins": 81
             }
           ],
           "news": [
-            {
-              "name": "Igor Thiago",
-              "owner": "aekx2715mtzgcl3f",
-              "status": "OUT",
-              "note": "Suspended"
-            },
             {
               "name": "Aaron Hickey",
               "status": "OUT",
@@ -664,6 +662,11 @@
               "xMins": 32
             },
             {
+              "name": "Estêvão",
+              "position": "RW",
+              "xMins": 5
+            },
+            {
               "name": "Cole Palmer",
               "position": "AM",
               "owner": "l5kunst8msgbirdf",
@@ -674,12 +677,6 @@
               "position": "AM",
               "owner": "7to6xosimu8hyyw5",
               "xMins": 87
-            },
-            {
-              "name": "Pedro Neto",
-              "position": "RWB",
-              "owner": "kpj0z744muh1qwtd",
-              "xMins": 74
             },
             {
               "name": "Emmanuel Emegha",
@@ -852,14 +849,14 @@
               "xMins": 79
             },
             {
-              "name": "James Garner",
-              "position": "DM",
-              "xMins": 87
-            },
-            {
               "name": "Harrison Armstrong",
               "position": "DM",
               "xMins": 65
+            },
+            {
+              "name": "James Garner",
+              "position": "DM",
+              "xMins": 87
             },
             {
               "name": "Tyler Dibling",
@@ -919,14 +916,14 @@
               "xMins": 34
             },
             {
-              "name": "Calvin Bassey",
-              "position": "CB",
-              "xMins": 81
-            },
-            {
               "name": "David Affengruber",
               "position": "CB",
               "xMins": 89
+            },
+            {
+              "name": "Calvin Bassey",
+              "position": "CB",
+              "xMins": 81
             },
             {
               "name": "Antonee Robinson",
@@ -935,14 +932,14 @@
               "xMins": 65
             },
             {
-              "name": "Shea Charles",
-              "position": "DM",
-              "xMins": 83
-            },
-            {
               "name": "Sander Berge",
               "position": "DM",
               "xMins": 88
+            },
+            {
+              "name": "Shea Charles",
+              "position": "DM",
+              "xMins": 83
             },
             {
               "name": "Josh King",
@@ -1001,14 +998,14 @@
               "xMins": 90
             },
             {
-              "name": "Nico Elvedi",
-              "position": "CB",
-              "xMins": 88
-            },
-            {
               "name": "James Justin",
               "position": "CB",
               "owner": "ipnp5y4mmu9j7kop",
+              "xMins": 88
+            },
+            {
+              "name": "Nico Elvedi",
+              "position": "CB",
               "xMins": 88
             },
             {
@@ -1024,15 +1021,15 @@
               "xMins": 59
             },
             {
-              "name": "Anton Stach",
-              "position": "CM",
-              "xMins": 56
-            },
-            {
               "name": "Ethan Ampadu",
               "position": "DM",
               "owner": "syjkob6cmuobagfu",
               "xMins": 81
+            },
+            {
+              "name": "Anton Stach",
+              "position": "CM",
+              "xMins": 56
             },
             {
               "name": "Gabriel Gudmundsson",
@@ -1102,14 +1099,14 @@
               "xMins": 89
             },
             {
-              "name": "Florentino",
-              "position": "DM",
-              "xMins": 25
-            },
-            {
               "name": "Saša Lukić",
               "position": "DM",
               "xMins": 81
+            },
+            {
+              "name": "Florentino",
+              "position": "DM",
+              "xMins": 25
             },
             {
               "name": "Abdoul Ouattara",
@@ -1191,9 +1188,9 @@
               "xMins": 54
             },
             {
-              "name": "Amad",
+              "name": "Shea Lacey",
               "position": "RW",
-              "xMins": 74
+              "xMins": 10
             },
             {
               "name": "Bruno Fernandes",
@@ -1235,10 +1232,6 @@
               "note": "Calf"
             },
             {
-              "name": "Shea Lacey",
-              "status": "Doubt"
-            },
-            {
               "name": "Manuel Ugarte",
               "status": "OUT",
               "note": "Knee"
@@ -1276,14 +1269,14 @@
               "xMins": 90
             },
             {
-              "name": "Victor Torp",
-              "position": "DM",
-              "xMins": 52
-            },
-            {
               "name": "Matt Grimes",
               "position": "DM",
               "xMins": 47
+            },
+            {
+              "name": "Victor Torp",
+              "position": "DM",
+              "xMins": 52
             },
             {
               "name": "Jay Dasilva",
@@ -1291,16 +1284,16 @@
               "xMins": 90
             },
             {
-              "name": "Tatsuhiro Sakamoto",
-              "position": "RW",
-              "owner": "7to6xosimu8hyyw5",
-              "xMins": 69
-            },
-            {
               "name": "Jack Rudoni",
               "position": "AM",
               "owner": "0g0j5mkomuqqwsbu",
               "xMins": 82
+            },
+            {
+              "name": "Tatsuhiro Sakamoto",
+              "position": "RW",
+              "owner": "7to6xosimu8hyyw5",
+              "xMins": 69
             },
             {
               "name": "Brandon Thomas-Asante",
@@ -1572,15 +1565,15 @@
               "xMins": 83
             },
             {
-              "name": "Ryan Yates",
-              "position": "DM",
-              "xMins": 6
-            },
-            {
               "name": "Xaver Schlager",
               "position": "DM",
               "owner": "ipnp5y4mmu9j7kop",
               "xMins": 80
+            },
+            {
+              "name": "Ryan Yates",
+              "position": "DM",
+              "xMins": 6
             },
             {
               "name": "Neco Williams",
