@@ -2,7 +2,7 @@
   "manifest": {
     "season": "26-27",
     "gameweek": 15,
-    "exportedAt": "2026-12-07T20:10:11.715Z",
+    "exportedAt": "2026-12-08T19:00:33.882Z",
     "rows": 20,
     "sources": [
       {
@@ -11,7 +11,7 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-07T20:10:11.715Z",
+  "fetchedAt": "2026-12-08T19:00:33.882Z",
   "source": "rotowire",
   "clubs": {
     "LIV": {
@@ -72,7 +72,7 @@
       "lineup": "predicted",
       "absent": [
         {
-          "code": 216094,
+          "code": 243298,
           "status": "QUES"
         },
         {
@@ -89,10 +89,6 @@
         },
         {
           "code": 510663,
-          "status": "OUT"
-        },
-        {
-          "code": 243298,
           "status": "OUT"
         },
         {
@@ -546,12 +542,8 @@
       "lineup": "predicted",
       "absent": [
         {
-          "code": 466052,
-          "status": "QUES"
-        },
-        {
           "code": 91651,
-          "status": "QUES"
+          "status": "OUT"
         }
       ]
     },
@@ -1008,11 +1000,11 @@
       "lineup": "predicted",
       "absent": [
         {
-          "code": 481655,
-          "status": "QUES"
+          "code": 223340,
+          "status": "OUT"
         },
         {
-          "code": 223340,
+          "code": 481655,
           "status": "OUT"
         }
       ]
