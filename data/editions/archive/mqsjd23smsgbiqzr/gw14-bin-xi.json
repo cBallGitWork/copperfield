@@ -1,0 +1,135 @@
+{
+  "slug": "gw14-bin-xi",
+  "kind": "bin-xi",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 14,
+  "gameweek": 14,
+  "filedAt": "2026-12-08T05:34:38.820Z",
+  "expiresAt": null,
+  "edition": "Bins Out",
+  "byline": "Top Bins",
+  "headline": "Past their Sels-by date, still clean",
+  "deck": "Trai Hume's 12 points led a Bin XI that scored 85, more than any side in the league.",
+  "body": "Trai Hume scored the only goal as Sunderland beat Newcastle United away, and kept a clean sheet to go with it. A defender in this side, he also created two chances and won two tackles.\n\nBehind and beside him, the goalless draw between Nottingham Forest and Brighton & Hove Albion supplies most of the defence: Matz Sels in goal, Murillo and Ousmane Diomande for Forest, Costinha from the other side. John Egan kept a clean sheet as Hull City won away to AFC Bournemouth. In midfield, Yeremy Pino scored and assisted in Crystal Palace's 3-3 with Aston Villa, Nico O'Reilly made the assist in Manchester City's draw with Brentford and Florentino scored in Ipswich Town's defeat to Leeds United, with Luke O'Nien's clean sheet from the Sunderland win completing the four. Jaidon Anthony leads the line alone: two shots, both on target, no return.",
+  "subjects": [
+    "bin-xi:gw14"
+  ],
+  "image": null,
+  "face": {
+    "code": 487676,
+    "name": "Trai Hume",
+    "clubId": 20,
+    "position": "D"
+  },
+  "ties": [],
+  "extras": {
+    "bin": {
+      "shape": "5-4-1",
+      "total": 85,
+      "xi": [
+        {
+          "name": "Matz Sels",
+          "code": 85633,
+          "slot": "G",
+          "club": "NFO",
+          "points": 6,
+          "minutes": 90
+        },
+        {
+          "name": "Trai Hume",
+          "code": 487676,
+          "slot": "D",
+          "club": "SUN",
+          "points": 12,
+          "minutes": 90
+        },
+        {
+          "name": "Murillo",
+          "code": 575476,
+          "slot": "D",
+          "club": "NFO",
+          "points": 8,
+          "minutes": 90
+        },
+        {
+          "name": "John Egan",
+          "code": 108416,
+          "slot": "D",
+          "club": "HUL",
+          "points": 8,
+          "minutes": 90
+        },
+        {
+          "name": "Ousmane Diomande",
+          "code": 568420,
+          "slot": "D",
+          "club": "NFO",
+          "points": 7,
+          "minutes": 90
+        },
+        {
+          "name": "Costinha",
+          "code": 451490,
+          "slot": "D",
+          "club": "BHA",
+          "points": 7,
+          "minutes": 90
+        },
+        {
+          "name": "Nico O'Reilly",
+          "code": 472769,
+          "slot": "M",
+          "club": "MCI",
+          "points": 9,
+          "minutes": 76
+        },
+        {
+          "name": "Yeremy Pino",
+          "code": 488024,
+          "slot": "M",
+          "club": "CRY",
+          "points": 11,
+          "minutes": 76
+        },
+        {
+          "name": "Florentino",
+          "code": 216055,
+          "slot": "M",
+          "club": "IPS",
+          "points": 8,
+          "minutes": 90
+        },
+        {
+          "name": "Luke O'Nien",
+          "code": 167512,
+          "slot": "M",
+          "club": "SUN",
+          "points": 6,
+          "minutes": 90
+        },
+        {
+          "name": "Jaidon Anthony",
+          "code": 444180,
+          "slot": "F",
+          "club": "BRE",
+          "points": 3,
+          "minutes": 66
+        }
+      ],
+      "keyStats": [
+        {
+          "label": "Most shots",
+          "value": "Anthony 2 (2 on target)"
+        },
+        {
+          "label": "Chances created",
+          "value": "Hume 2"
+        },
+        {
+          "label": "Top xG",
+          "value": "Hume 0.79, Anthony 0.37"
+        }
+      ]
+    }
+  }
+}
