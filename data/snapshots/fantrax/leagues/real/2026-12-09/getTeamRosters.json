@@ -35,11 +35,6 @@
           "status": "ACTIVE"
         },
         {
-          "id": "02lz0",
-          "position": "G",
-          "status": "RESERVE"
-        },
-        {
           "id": "0477b",
           "position": "F",
           "status": "RESERVE"
@@ -68,6 +63,11 @@
           "id": "04e1c",
           "position": "D",
           "status": "ACTIVE"
+        },
+        {
+          "id": "06jgs",
+          "position": "M",
+          "status": "RESERVE"
         },
         {
           "id": "067yz",
@@ -116,6 +116,11 @@
           "status": "ACTIVE"
         },
         {
+          "id": "061vk",
+          "position": "F",
+          "status": "RESERVE"
+        },
+        {
           "id": "06cm1",
           "position": "F",
           "status": "ACTIVE"
@@ -126,19 +131,14 @@
           "status": "ACTIVE"
         },
         {
+          "id": "06yxe",
+          "position": "F",
+          "status": "RESERVE"
+        },
+        {
           "id": "05gcr",
           "position": "M",
           "status": "ACTIVE"
-        },
-        {
-          "id": "06pe1",
-          "position": "M",
-          "status": "RESERVE"
-        },
-        {
-          "id": "076qg",
-          "position": "M",
-          "status": "RESERVE"
         },
         {
           "id": "06fv8",
@@ -268,7 +268,7 @@
           "status": "RESERVE"
         },
         {
-          "id": "078wo",
+          "id": "05n07",
           "position": "D",
           "status": "ACTIVE"
         },
@@ -308,11 +308,6 @@
     "ipnp5y4mmu9j7kop": {
       "teamName": "Hazza Maguazza's Redempshazza",
       "rosterItems": [
-        {
-          "id": "06mve",
-          "position": "F",
-          "status": "ACTIVE"
-        },
         {
           "id": "076db",
           "position": "F",
@@ -359,6 +354,11 @@
           "status": "ACTIVE"
         },
         {
+          "id": "070f9",
+          "position": "M",
+          "status": "ACTIVE"
+        },
+        {
           "id": "05tre",
           "position": "M",
           "status": "ACTIVE"
@@ -369,14 +369,14 @@
           "status": "ACTIVE"
         },
         {
-          "id": "032f9",
-          "position": "G",
-          "status": "ACTIVE"
-        },
-        {
           "id": "04y92",
           "position": "M",
           "status": "RESERVE"
+        },
+        {
+          "id": "06r6s",
+          "position": "G",
+          "status": "ACTIVE"
         }
       ],
       "salaryCap": 200
@@ -463,7 +463,7 @@
         {
           "id": "05ogb",
           "position": "M",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "06do9",
@@ -483,10 +483,15 @@
         {
           "id": "062p5",
           "position": "D",
+          "status": "RESERVE"
+        },
+        {
+          "id": "05nt6",
+          "position": "M",
           "status": "ACTIVE"
         },
         {
-          "id": "06fuw",
+          "id": "062ct",
           "position": "G",
           "status": "ACTIVE"
         },
@@ -503,12 +508,7 @@
         {
           "id": "067ys",
           "position": "M",
-          "status": "RESERVE"
-        },
-        {
-          "id": "03yqz",
-          "position": "D",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "063zi",
@@ -518,7 +518,7 @@
         {
           "id": "06f8y",
           "position": "M",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "05l8q",
@@ -528,7 +528,7 @@
         {
           "id": "05rb8",
           "position": "M",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         }
       ],
       "salaryCap": 200
@@ -653,6 +653,11 @@
           "status": "ACTIVE"
         },
         {
+          "id": "06yb9",
+          "position": "D",
+          "status": "RESERVE"
+        },
+        {
           "id": "0558w",
           "position": "D",
           "status": "RESERVE"
@@ -676,11 +681,6 @@
           "id": "04qr9",
           "position": "M",
           "status": "ACTIVE"
-        },
-        {
-          "id": "06mow",
-          "position": "F",
-          "status": "RESERVE"
         }
       ],
       "salaryCap": 200
