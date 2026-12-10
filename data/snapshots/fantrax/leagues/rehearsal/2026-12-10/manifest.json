@@ -1,0 +1,42 @@
+{
+  "capturedAt": "2026-12-10T06:47:07.982Z",
+  "leagueId": "zbn1z3ukmsgb36sz",
+  "reads": [
+    {
+      "method": "getLeagueInfo",
+      "ok": true,
+      "bytes": 99553
+    },
+    {
+      "method": "getTeamRosters",
+      "ok": true,
+      "bytes": 16528
+    },
+    {
+      "method": "getStandings",
+      "ok": true,
+      "bytes": 1778
+    },
+    {
+      "method": "getDraftResults",
+      "ok": false,
+      "code": "RATE_LIMITED",
+      "message": "Fantrax getDraftResults: RATE_LIMITED — Too many requests - getDraftResults may be called at most once every 5 seconds per IP address."
+    },
+    {
+      "method": "getTransactionDetailsHistory-CLAIM_DROP",
+      "ok": true,
+      "bytes": 9619
+    },
+    {
+      "method": "getTransactionDetailsHistory-TRADE",
+      "ok": true,
+      "bytes": 5673
+    },
+    {
+      "method": "getTransactionDetailsHistory-LINEUP_CHANGE",
+      "ok": true,
+      "bytes": 13715
+    }
+  ]
+}
