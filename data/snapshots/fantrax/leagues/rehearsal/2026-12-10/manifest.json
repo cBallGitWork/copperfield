@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-10T06:47:07.982Z",
+  "capturedAt": "2026-12-10T20:46:48.669Z",
   "leagueId": "zbn1z3ukmsgb36sz",
   "reads": [
     {
@@ -19,14 +19,13 @@
     },
     {
       "method": "getDraftResults",
-      "ok": false,
-      "code": "RATE_LIMITED",
-      "message": "Fantrax getDraftResults: RATE_LIMITED — Too many requests - getDraftResults may be called at most once every 5 seconds per IP address."
+      "ok": true,
+      "bytes": 25166
     },
     {
       "method": "getTransactionDetailsHistory-CLAIM_DROP",
       "ok": true,
-      "bytes": 9619
+      "bytes": 9638
     },
     {
       "method": "getTransactionDetailsHistory-TRADE",

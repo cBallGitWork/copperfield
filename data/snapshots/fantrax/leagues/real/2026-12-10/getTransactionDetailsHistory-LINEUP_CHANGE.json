@@ -3,7 +3,7 @@
     "totalNumPages": 3,
     "pageNumber": 1,
     "maxResultsPerPage": 100,
-    "totalNumResults": 267
+    "totalNumResults": 269
   },
   "filterSettings": {
     "positionOrGroup": "ALL",
@@ -250,6 +250,263 @@
     "rows": [
       {
         "scorer": {
+          "teamName": "Bournemouth",
+          "urlName": "antonio-joao-pereira-de-albuquerque-tavares-da-silva",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
+          "scorerId": "0787y",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Nov 29, 2:57 PM: Silva recorded one shot (one on goal)...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110034",
+          "name": "Antonio Silva",
+          "teamShortName": "BOU",
+          "shortName": "Antonio Silva"
+        },
+        "executed": true,
+        "numInGroup": 2,
+        "txSetId": "lm9lck6wmxhy730i",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Thu Dec 10, 2026, 2:26PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "15",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Leeds United",
+          "urlName": "gabriel-gudmundsson",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
+          "scorerId": "06yb7",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 6, 3:41 AM: Gudmundsson registered one shot (zero...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110261",
+          "name": "Gabriel Gudmundsson",
+          "teamShortName": "LEE",
+          "shortName": "G. Gudmundsson"
+        },
+        "executed": true,
+        "txSetId": "lm9lck6wmxhy730i",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "15",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Arsenal",
+          "urlName": "bruno-guimaraes-rodriguez-moura",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
+          "scorerId": "05ylj",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 3, 2:55 AM: Guimaraes generated one shot (zero on...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110000",
+          "name": "Bruno Guimaraes",
+          "teamShortName": "ARS",
+          "shortName": "Bruno Guimaraes"
+        },
+        "executed": true,
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "5aikahehmxhy69p9",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Thu Dec 10, 2026, 2:25PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "15",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Bournemouth",
+          "urlName": "eli-kroupi",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
+          "scorerId": "06xza",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 3, 7:19 AM: Kroupi continues to build his fitness...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110034",
+          "name": "Eli Kroupi",
+          "teamShortName": "BOU",
+          "shortName": "E. Kroupi"
+        },
+        "executed": true,
+        "disabled": true,
+        "txSetId": "5aikahehmxhy69p9",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "content": "15",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
           "teamName": "Leeds United",
           "urlName": "james-justin",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
@@ -398,7 +655,7 @@
             },
             {
               "tooltip": "Dec 3, 7:22 AM: Scott sustained a dead leg during...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -467,7 +724,7 @@
             },
             {
               "tooltip": "Dec 3, 9:41 AM: Hinshelwood had two shots (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -529,7 +786,7 @@
             },
             {
               "tooltip": "Dec 3, 2:53 AM: Eze scored one goal to go with five...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -1682,7 +1939,7 @@
             },
             {
               "tooltip": "Dec 3, 2:59 AM: Konsa recorded no stats in Wednesday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -1805,7 +2062,7 @@
             },
             {
               "tooltip": "Dec 9, 2:56 AM: Suzuki recorded no saves and allowed...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2266,8 +2523,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 4, 8:43 AM: Tonali had three shots (zero on goal)...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:13 AM: Tonali sat out Thursday's team training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -2395,8 +2652,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 4, 8:43 AM: Tonali had three shots (zero on goal)...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:13 AM: Tonali sat out Thursday's team training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -2466,7 +2723,7 @@
             },
             {
               "tooltip": "Dec 9, 3:45 PM: Semenyo had three crosses (one...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2594,7 +2851,7 @@
             },
             {
               "tooltip": "Dec 3, 12:52 PM: Gomes scored one goal to go with three...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -2659,7 +2916,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 7:19 AM: Kroupi continues to build his fitness...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -2723,7 +2980,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 3:27 PM: Cherki registered two shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2792,7 +3049,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Guimaraes generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -2924,7 +3181,7 @@
             },
             {
               "tooltip": "Dec 3, 7:22 AM: Scott sustained a dead leg during...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -3502,8 +3759,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Nov 23, 2:19 PM: Solanke scored one goal to go with five...",
-              "typeId": "8"
+              "tooltip": "Dec 10, 9:36 AM: Solanke has struggled with injuries and...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -3565,7 +3822,7 @@
             },
             {
               "tooltip": "Dec 3, 2:58 AM: Calafiori recorded no stats in...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -3697,7 +3954,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Guimaraes generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -3764,7 +4021,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 3:27 PM: Cherki registered two shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4030,7 +4287,7 @@
             },
             {
               "tooltip": "Dec 3, 2:59 AM: Konsa recorded no stats in Wednesday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -4405,7 +4662,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 1:56 PM: Gakpo (calf) is on the bench for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4608,8 +4865,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 8, 5:06 AM: Rice has signed a new long-term...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:37 AM: Rice assisted once to go with one shot...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -4733,8 +4990,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 7, 10:49 AM: Raya registered three saves and allowed...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:32 AM: Raya recorded one save and allowed four...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -4984,7 +5241,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 3:27 PM: Cherki registered two shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -5046,7 +5303,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Guimaraes generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -5305,8 +5562,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 6, 6:58 PM: Williams-Barnett is not dealing with an...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:11 AM: Williams-Barnett missed Thursday's team...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -5557,8 +5814,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Strain - Out for next game - Expected return Dec 13",
-              "typeId": "30"
+              "tooltip": "Strain - Late fitness test (Game-time decision) - Expected return Dec 13",
+              "typeId": "1"
             },
             {
               "tooltip": "Nov 30, 8:46 AM: Le Fee (undisclosed) is expected to...",
@@ -5692,7 +5949,7 @@
             },
             {
               "tooltip": "Dec 3, 7:22 AM: Scott sustained a dead leg during...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -5752,8 +6009,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 6, 6:58 PM: Williams-Barnett is not dealing with an...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:11 AM: Williams-Barnett missed Thursday's team...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -5957,7 +6214,7 @@
             },
             {
               "tooltip": "Dec 9, 3:36 PM: Doku registered one shot (one on goal),...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6088,7 +6345,7 @@
             },
             {
               "tooltip": "Dec 9, 3:23 PM: Donnarumma had four saves and allowed...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6279,7 +6536,7 @@
             },
             {
               "tooltip": "Dec 3, 7:22 AM: Scott sustained a dead leg during...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -6988,6 +7245,7 @@
           "urlName": "anan-khalaili",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "078qg",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -6996,6 +7254,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 6, 3:55 PM: Khalaili generated two tackles (zero...",
               "typeId": "9"
@@ -7263,8 +7525,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 8, 5:06 AM: Rice has signed a new long-term...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:37 AM: Rice assisted once to go with one shot...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -7715,7 +7977,7 @@
             },
             {
               "tooltip": "Dec 9, 3:36 PM: Doku registered one shot (one on goal),...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7851,7 +8113,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 3:27 PM: Cherki registered two shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7977,7 +8239,7 @@
             },
             {
               "tooltip": "Dec 3, 7:22 AM: Scott sustained a dead leg during...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -8114,7 +8376,7 @@
             },
             {
               "tooltip": "Dec 3, 9:41 AM: Hinshelwood had two shots (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -8181,8 +8443,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 6, 6:58 PM: Williams-Barnett is not dealing with an...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:11 AM: Williams-Barnett missed Thursday's team...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -8308,7 +8570,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 8:33 AM: Diallo had one shot (zero on goal), one...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -8436,7 +8698,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 1:56 PM: Gakpo (calf) is on the bench for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8483,6 +8745,7 @@
           "urlName": "anan-khalaili",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "078qg",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -8491,6 +8754,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 6, 3:55 PM: Khalaili generated two tackles (zero...",
               "typeId": "9"
@@ -8687,7 +8954,7 @@
             },
             {
               "tooltip": "Dec 3, 9:41 AM: Hinshelwood had two shots (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -8812,7 +9079,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 3:27 PM: Cherki registered two shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8934,7 +9201,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 2:58 AM: Tzolis recorded no stats in Wednesday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -9135,7 +9402,7 @@
             },
             {
               "tooltip": "Dec 9, 2:56 AM: Suzuki recorded no saves and allowed...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9386,7 +9653,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 7:19 AM: Kroupi continues to build his fitness...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -9454,8 +9721,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 4, 8:43 AM: Tonali had three shots (zero on goal)...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:13 AM: Tonali sat out Thursday's team training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9515,8 +9782,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 4, 8:43 AM: Tonali had three shots (zero on goal)...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:13 AM: Tonali sat out Thursday's team training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9643,7 +9910,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 8:33 AM: Diallo had one shot (zero on goal), one...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -9715,7 +9982,7 @@
             },
             {
               "tooltip": "Dec 9, 3:29 PM: Fernandez registered one shot (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9833,6 +10100,7 @@
           "urlName": "ben-white",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "04e1e",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -9842,8 +10110,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 3, 2:57 AM: White had one tackle (one won), four...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -9904,8 +10176,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Nov 30, 4:17 PM: van de Ven generated one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Dec 10, 9:06 AM: van de Ven didn't participate in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9976,7 +10248,7 @@
             },
             {
               "tooltip": "Dec 3, 11:18 AM: Kadioglu generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -10424,7 +10696,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 8:33 AM: Diallo had one shot (zero on goal), one...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -10493,7 +10765,7 @@
             },
             {
               "tooltip": "Dec 9, 3:29 PM: Fernandez registered one shot (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -10675,7 +10947,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 3:27 PM: Cherki registered two shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -10805,7 +11077,7 @@
             },
             {
               "tooltip": "Dec 9, 3:32 PM: Ndiaye recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11445,7 +11717,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 8:34 AM: Dorgu recorded one cross (zero...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -11574,8 +11846,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 7, 10:49 AM: Raya registered three saves and allowed...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:32 AM: Raya recorded one save and allowed four...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11763,7 +12035,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 8:33 AM: Diallo had one shot (zero on goal), one...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -11817,6 +12089,7 @@
           "urlName": "ben-white",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "04e1e",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -11826,8 +12099,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 3, 2:57 AM: White had one tackle (one won), four...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -12087,7 +12364,7 @@
             },
             {
               "tooltip": "Dec 3, 11:18 AM: Kadioglu generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -12335,12 +12612,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Thigh - Out for next game - Expected return Dec 13",
-              "typeId": "30"
+              "tooltip": "Thigh - Late fitness test (Game-time decision) - Expected return Dec 13",
+              "typeId": "1"
             },
             {
               "tooltip": "Dec 9, 12:52 PM: Brobbey (thigh) is not an option for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12470,7 +12747,7 @@
             },
             {
               "tooltip": "Dec 3, 9:41 AM: Hinshelwood had two shots (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -12531,7 +12808,7 @@
             },
             {
               "tooltip": "Dec 3, 11:18 AM: Kadioglu generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -13383,7 +13660,7 @@
             },
             {
               "tooltip": "Dec 3, 9:41 AM: Hinshelwood had two shots (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -13507,7 +13784,7 @@
             },
             {
               "tooltip": "Dec 3, 7:22 AM: Scott sustained a dead leg during...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -13634,8 +13911,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Calf - Out for next game - Expected return Dec 13",
-              "typeId": "30"
+              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Dec 13",
+              "typeId": "1"
             },
             {
               "tooltip": "Nov 30, 8:49 AM: Xhaka (calf) is set to undergo an MRI...",
@@ -13757,6 +14034,7 @@
           "urlName": "ben-white",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "04e1e",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -13766,8 +14044,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 3, 2:57 AM: White had one tackle (one won), four...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -14028,8 +14310,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 7, 10:49 AM: Raya registered three saves and allowed...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:32 AM: Raya recorded one save and allowed four...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14543,7 +14825,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 2:58 AM: Tzolis recorded no stats in Wednesday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -14613,7 +14895,7 @@
             },
             {
               "tooltip": "Dec 9, 3:32 PM: Ndiaye recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -14802,7 +15084,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 2:58 AM: Tzolis recorded no stats in Wednesday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -15585,7 +15867,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Madueke recorded one shot (one on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -16089,6 +16371,7 @@
           "urlName": "ben-white",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "04e1e",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -16098,8 +16381,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 3, 2:57 AM: White had one tackle (one won), four...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -16541,8 +16828,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 4, 12:51 PM: Tel (Achilles) returned to team...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:01 AM: Tel (Achilles) has resumed team...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -16854,8 +17141,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Calf - Out for next game - Expected return Dec 13",
-              "typeId": "30"
+              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Dec 13",
+              "typeId": "1"
             },
             {
               "tooltip": "Nov 30, 8:49 AM: Xhaka (calf) is set to undergo an MRI...",
@@ -16922,8 +17209,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 8:36 AM: Wissa had one shot (zero on goal) and...",
-              "typeId": "9"
+              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 12",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 10, 9:46 AM: Wissa (illness) returned to team...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -16981,7 +17272,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 1:56 PM: Gakpo (calf) is on the bench for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17035,6 +17326,7 @@
           "urlName": "ben-white",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "04e1e",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -17044,8 +17336,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 3, 2:57 AM: White had one tackle (one won), four...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -17107,7 +17403,7 @@
             },
             {
               "tooltip": "Dec 9, 3:32 PM: Ndiaye recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17994,7 +18290,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 7:19 AM: Kroupi continues to build his fitness...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -18128,7 +18424,7 @@
             },
             {
               "tooltip": "Dec 9, 3:32 PM: Ndiaye recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -19092,8 +19388,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 4, 12:51 PM: Tel (Achilles) returned to team...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:01 AM: Tel (Achilles) has resumed team...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -19164,8 +19460,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 7, 10:49 AM: Raya registered three saves and allowed...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:32 AM: Raya recorded one save and allowed four...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -19800,7 +20096,7 @@
             },
             {
               "tooltip": "Dec 3, 2:53 AM: Eze scored one goal to go with five...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -19930,7 +20226,7 @@
             },
             {
               "tooltip": "Dec 3, 2:53 AM: Eze scored one goal to go with five...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -19993,7 +20289,7 @@
             },
             {
               "tooltip": "Dec 9, 3:32 PM: Ndiaye recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20058,7 +20354,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 2:58 AM: Tzolis recorded no stats in Wednesday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -20114,12 +20410,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Thigh - Out for next game - Expected return Dec 13",
-              "typeId": "30"
+              "tooltip": "Thigh - Late fitness test (Game-time decision) - Expected return Dec 13",
+              "typeId": "1"
             },
             {
               "tooltip": "Dec 9, 12:52 PM: Brobbey (thigh) is not an option for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20310,7 +20606,7 @@
             },
             {
               "tooltip": "Dec 3, 11:18 AM: Kadioglu generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -20368,7 +20664,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 1:56 PM: Gakpo (calf) is on the bench for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20483,6 +20779,7 @@
           "urlName": "anan-khalaili",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "078qg",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -20491,6 +20788,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 6, 3:55 PM: Khalaili generated two tackles (zero...",
               "typeId": "9"
@@ -21501,8 +21802,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 8:36 AM: Wissa had one shot (zero on goal) and...",
-              "typeId": "9"
+              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 12",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 10, 9:46 AM: Wissa (illness) returned to team...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -21760,7 +22065,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 3:03 AM: Schade registered three shots (two on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -21948,7 +22253,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 1:56 PM: Gakpo (calf) is on the bench for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -22149,7 +22454,7 @@
             },
             {
               "tooltip": "Dec 3, 2:53 AM: Eze scored one goal to go with five...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -22218,7 +22523,7 @@
             },
             {
               "tooltip": "Dec 3, 9:41 AM: Hinshelwood had two shots (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -22535,7 +22840,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 3:27 PM: Cherki registered two shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -22604,7 +22909,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Madueke recorded one shot (one on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -22728,7 +23033,7 @@
             },
             {
               "tooltip": "Dec 9, 3:32 PM: Ndiaye recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -22790,7 +23095,7 @@
             },
             {
               "tooltip": "Dec 3, 9:41 AM: Hinshelwood had two shots (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -23956,7 +24261,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 1:56 PM: Gakpo (calf) is on the bench for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -24156,7 +24461,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 3:27 PM: Cherki registered two shots (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -24283,12 +24588,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Thigh - Out for next game - Expected return Dec 13",
-              "typeId": "30"
+              "tooltip": "Thigh - Late fitness test (Game-time decision) - Expected return Dec 13",
+              "typeId": "1"
             },
             {
               "tooltip": "Dec 9, 12:52 PM: Brobbey (thigh) is not an option for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -24345,7 +24650,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 7:19 AM: Kroupi continues to build his fitness...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -24477,7 +24782,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 7:19 AM: Kroupi continues to build his fitness...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -24547,7 +24852,7 @@
             },
             {
               "tooltip": "Dec 9, 3:45 PM: Semenyo had three crosses (one...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -24971,6 +25276,7 @@
           "urlName": "anan-khalaili",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "078qg",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -24979,6 +25285,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 6, 3:55 PM: Khalaili generated two tackles (zero...",
               "typeId": "9"
@@ -25233,8 +25543,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Nov 23, 2:19 PM: Solanke scored one goal to go with five...",
-              "typeId": "8"
+              "tooltip": "Dec 10, 9:36 AM: Solanke has struggled with injuries and...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -25619,8 +25929,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Nov 23, 2:19 PM: Solanke scored one goal to go with five...",
-              "typeId": "8"
+              "tooltip": "Dec 10, 9:36 AM: Solanke has struggled with injuries and...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -25919,12 +26229,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Thigh - Out for next game - Expected return Dec 13",
-              "typeId": "30"
+              "tooltip": "Thigh - Late fitness test (Game-time decision) - Expected return Dec 13",
+              "typeId": "1"
             },
             {
               "tooltip": "Dec 9, 12:52 PM: Brobbey (thigh) is not an option for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -25981,7 +26291,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 3:03 AM: Schade registered three shots (two on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -26761,8 +27071,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 4, 8:43 AM: Tonali had three shots (zero on goal)...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:13 AM: Tonali sat out Thursday's team training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -29062,7 +29372,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 3:06 AM: Diouf generated two clearances in...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -29132,7 +29442,7 @@
             },
             {
               "tooltip": "Dec 9, 3:36 PM: Doku registered one shot (one on goal),...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -29267,7 +29577,7 @@
             },
             {
               "tooltip": "Dec 9, 3:32 PM: Ndiaye recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -29337,7 +29647,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Guimaraes generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -29399,8 +29709,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 7, 1:50 AM: Fernandez-Pardo registered one tackle...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:56 AM: Fernandez-Pardo is available for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -29462,7 +29772,7 @@
             },
             {
               "tooltip": "Dec 9, 3:32 PM: Ndiaye recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -29766,8 +30076,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Calf - Out for next game - Expected return Dec 13",
-              "typeId": "30"
+              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Dec 13",
+              "typeId": "1"
             },
             {
               "tooltip": "Nov 30, 8:49 AM: Xhaka (calf) is set to undergo an MRI...",
@@ -30284,8 +30594,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Nov 23, 2:19 PM: Solanke scored one goal to go with five...",
-              "typeId": "8"
+              "tooltip": "Dec 10, 9:36 AM: Solanke has struggled with injuries and...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -30531,7 +30841,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 8:33 AM: Diallo had one shot (zero on goal), one...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -30664,7 +30974,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 8:33 AM: Diallo had one shot (zero on goal), one...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -30722,7 +31032,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 1:56 PM: Gakpo (calf) is on the bench for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -30853,7 +31163,7 @@
             },
             {
               "tooltip": "Dec 9, 2:56 AM: Suzuki recorded no saves and allowed...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -31184,7 +31494,7 @@
             },
             {
               "tooltip": "Dec 9, 3:36 PM: Doku registered one shot (one on goal),...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -31240,8 +31550,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Calf - Out for next game - Expected return Dec 13",
-              "typeId": "30"
+              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Dec 13",
+              "typeId": "1"
             },
             {
               "tooltip": "Nov 30, 8:49 AM: Xhaka (calf) is set to undergo an MRI...",
@@ -31302,6 +31612,7 @@
           "urlName": "anan-khalaili",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "078qg",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -31310,6 +31621,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 6, 3:55 PM: Khalaili generated two tackles (zero...",
               "typeId": "9"
@@ -31435,8 +31750,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 7, 1:50 AM: Fernandez-Pardo registered one tackle...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:56 AM: Fernandez-Pardo is available for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -31506,7 +31821,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Madueke recorded one shot (one on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -31569,7 +31884,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Guimaraes generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -31632,7 +31947,7 @@
             },
             {
               "tooltip": "Dec 9, 3:32 PM: Ndiaye recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -31689,8 +32004,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 2:57 AM: Lewis-Skelly recorded no stats in...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:39 AM: Lewis-Skelly assisted once to go with...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -31819,7 +32134,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Guimaraes generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -31881,7 +32196,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Madueke recorded one shot (one on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -31937,8 +32252,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 7, 1:50 AM: Fernandez-Pardo registered one tackle...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:56 AM: Fernandez-Pardo is available for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -32000,7 +32315,7 @@
             },
             {
               "tooltip": "Dec 9, 3:32 PM: Ndiaye recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -32192,8 +32507,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 7, 5:14 AM: Pino will be suspended for Thursday's...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 2:39 PM: Pino is available to return in the...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -32776,7 +33091,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 8:33 AM: Diallo had one shot (zero on goal), one...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -32832,8 +33147,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 2:54 AM: Gyokeres had two shots (one on goal)...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:34 AM: Gyokeres scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -33166,7 +33481,7 @@
             },
             {
               "tooltip": "Dec 3, 2:58 AM: Havertz recorded no stats in...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -33227,7 +33542,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Guimaraes generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -33488,7 +33803,7 @@
             },
             {
               "tooltip": "Dec 3, 2:55 AM: Madueke recorded one shot (one on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -33756,7 +34071,7 @@
             },
             {
               "tooltip": "Dec 3, 2:59 AM: Konsa recorded no stats in Wednesday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -34205,7 +34520,7 @@
           "icons": [
             {
               "tooltip": "Dec 3, 8:33 AM: Diallo had one shot (zero on goal), one...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -34402,7 +34717,7 @@
           "icons": [
             {
               "tooltip": "Dec 9, 1:56 PM: Gakpo (calf) is on the bench for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -34449,6 +34764,7 @@
           "urlName": "ben-white",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "04e1e",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -34458,8 +34774,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 3, 2:57 AM: White had one tackle (one won), four...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -34896,7 +35216,7 @@
             },
             {
               "tooltip": "Dec 3, 2:58 AM: Havertz recorded no stats in...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -35201,8 +35521,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 7, 1:50 AM: Fernandez-Pardo registered one tackle...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:56 AM: Fernandez-Pardo is available for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -35271,7 +35591,7 @@
             },
             {
               "tooltip": "Dec 3, 2:53 AM: Eze scored one goal to go with five...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -35519,7 +35839,7 @@
             },
             {
               "tooltip": "Dec 9, 3:32 PM: Ndiaye recorded one shot (zero on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -35789,7 +36109,7 @@
             },
             {
               "tooltip": "Dec 3, 9:41 AM: Hinshelwood had two shots (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -36109,8 +36429,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 8, 5:06 AM: Rice has signed a new long-term...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:37 AM: Rice assisted once to go with one shot...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -36171,8 +36491,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 8, 5:06 AM: Rice has signed a new long-term...",
-              "typeId": "9"
+              "tooltip": "Dec 10, 9:37 AM: Rice assisted once to go with one shot...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -36240,7 +36560,7 @@
             },
             {
               "tooltip": "Dec 3, 11:18 AM: Kadioglu generated one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -36556,7 +36876,7 @@
             },
             {
               "tooltip": "Dec 3, 9:41 AM: Hinshelwood had two shots (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -36821,7 +37141,7 @@
             },
             {
               "tooltip": "Dec 9, 3:45 PM: Semenyo had three crosses (one...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -37190,6 +37510,7 @@
           "urlName": "william-saliba",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "0558w",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -37198,6 +37519,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 4, 9:35 AM: Saliba has come through his return to...",
               "typeId": "9"
@@ -37369,12 +37694,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Thigh - Out for next game - Expected return Dec 13",
-              "typeId": "30"
+              "tooltip": "Thigh - Late fitness test (Game-time decision) - Expected return Dec 13",
+              "typeId": "1"
             },
             {
               "tooltip": "Dec 9, 12:52 PM: Brobbey (thigh) is not an option for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
