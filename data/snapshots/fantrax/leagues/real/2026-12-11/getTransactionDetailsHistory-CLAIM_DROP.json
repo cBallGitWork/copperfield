@@ -3,7 +3,7 @@
     "totalNumPages": 2,
     "pageNumber": 1,
     "maxResultsPerPage": 100,
-    "totalNumResults": 162
+    "totalNumResults": 164
   },
   "filterSettings": {
     "positionOrGroup": "ALL",
@@ -236,6 +236,248 @@
     "rows": [
       {
         "scorer": {
+          "teamName": "Nottingham Forest",
+          "urlName": "murillo-santiago-costa-dos-santos",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Nottingham_Forest.png",
+          "scorerId": "06fwz",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Nov 28, 3:53 PM: Murillo recorded one shot (one on goal)...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110105",
+          "name": "Murillo",
+          "teamShortName": "NOT",
+          "shortName": "Murillo"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "numInGroup": 2,
+        "txSetId": "edpixfpmmxj4wmuu",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Fri Dec 11, 2026, 10:22AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "15",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Chelsea",
+          "urlName": "levi-colwill",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Chelsea.png",
+          "scorerId": "062p5",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 5, 12:14 PM: Colwill generated one clearance in...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110040",
+          "name": "Levi Colwill",
+          "teamShortName": "CHE",
+          "shortName": "L. Colwill"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "txSetId": "edpixfpmmxj4wmuu",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "15",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Nottingham Forest",
+          "urlName": "liam-delap",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Nottingham_Forest.png",
+          "scorerId": "05oig",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 5, 6:16 PM: Delap is available going forward...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "701"
+          ],
+          "teamId": "110105",
+          "name": "Liam Delap",
+          "teamShortName": "NOT",
+          "shortName": "L. Delap"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "p2pyf4hmmxj4u4vb",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Fri Dec 11, 2026, 10:20AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "15",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Newcastle United",
+          "urlName": "anthony-elanga",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
+          "scorerId": "05ogb",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 7, 1:48 AM: Elanga registered two shots (one on...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110101",
+          "name": "Anthony Elanga",
+          "teamShortName": "NEW",
+          "shortName": "A. Elanga"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "disabled": true,
+        "txSetId": "p2pyf4hmmxj4u4vb",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "15",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
           "teamName": "Sunderland",
           "urlName": "trai-hume",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Sunderland.png",
@@ -438,8 +680,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 5, 12:27 PM: Welbeck generated one shot (one on...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:25 AM: Welbeck (undisclosed) has recovered...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -559,8 +801,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 9, 12:52 PM: Brobbey (thigh) is not an option for...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:22 AM: Brobbey (thigh) has returned to full...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -731,8 +973,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 9, 12:52 PM: Brobbey (thigh) is not an option for...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:22 AM: Brobbey (thigh) has returned to full...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -1271,7 +1513,7 @@
           "icons": [
             {
               "tooltip": "Dec 4, 8:44 AM: Fernandes recorded one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -1563,7 +1805,7 @@
             },
             {
               "tooltip": "Dec 10, 2:39 PM: Pino is available to return in the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -1673,12 +1915,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Hip - Late fitness test (Game-time decision) - Expected return Dec 13",
-              "typeId": "1"
+              "tooltip": "Hip - Out for next game - Expected return Dec 20",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 9, 9:14 AM: Dunk (hip) won't be available for...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 4:27 AM: Dunk (hip) has been ruled out for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -2035,8 +2277,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 5, 12:27 PM: Welbeck generated one shot (one on...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:25 AM: Welbeck (undisclosed) has recovered...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -2459,7 +2701,7 @@
             },
             {
               "tooltip": "Dec 10, 9:11 AM: Williams-Barnett missed Thursday's team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2934,7 +3176,7 @@
             },
             {
               "tooltip": "Dec 10, 9:04 AM: Maddison missed Thursday's team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -3097,8 +3339,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 7:19 AM: Kroupi continues to build his fitness...",
-              "typeId": "8"
+              "tooltip": "Dec 11, 6:44 AM: Kroupi continues to make encouraging...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -3166,7 +3408,7 @@
             },
             {
               "tooltip": "Dec 10, 9:06 AM: van de Ven didn't participate in...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4065,7 +4307,7 @@
             },
             {
               "tooltip": "Dec 10, 9:06 AM: van de Ven didn't participate in...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4259,8 +4501,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 8, 2:04 PM: Mainoo (illness) is out for Tuesday's...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:08 AM: Mainoo (illness) remains doubtful for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -4665,8 +4907,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 7, 4:00 PM: Jesus generated two shots (zero on...",
-              "typeId": "9"
+              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 13",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 11, 8:53 AM: Jesus (illness) missed Thursday's...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -4729,8 +4975,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 7:19 AM: Kroupi continues to build his fitness...",
-              "typeId": "8"
+              "tooltip": "Dec 11, 6:44 AM: Kroupi continues to make encouraging...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -4845,12 +5091,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Hip - Late fitness test (Game-time decision) - Expected return Dec 13",
-              "typeId": "1"
+              "tooltip": "Hip - Out for next game - Expected return Dec 20",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 9, 9:14 AM: Dunk (hip) won't be available for...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 4:27 AM: Dunk (hip) has been ruled out for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -5446,12 +5692,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Dec 12",
-              "typeId": "1"
+              "tooltip": "Groin - Out for next game - Expected return Dec 26",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 6, 3:41 AM: Okafor (calf) had one shot (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 8:04 AM: Okafor (groin) will be sidelined for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -5504,7 +5750,7 @@
             },
             {
               "tooltip": "Dec 10, 9:04 AM: Maddison missed Thursday's team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -5565,8 +5811,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 5, 12:27 PM: Welbeck generated one shot (one on...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:25 AM: Welbeck (undisclosed) has recovered...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -5735,8 +5981,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 5, 12:27 PM: Welbeck generated one shot (one on...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:25 AM: Welbeck (undisclosed) has recovered...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -5972,7 +6218,7 @@
             },
             {
               "tooltip": "Dec 10, 9:11 AM: Williams-Barnett missed Thursday's team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6267,8 +6513,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Nov 27, 7:03 PM: Fofana recorded one tackle (zero won),...",
-              "typeId": "8"
+              "tooltip": "Dec 11, 9:23 AM: Fofana (undisclosed) has overcome a...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -6319,12 +6565,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Dec 12",
-              "typeId": "1"
+              "tooltip": "Groin - Out for next game - Expected return Dec 26",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 6, 3:41 AM: Okafor (calf) had one shot (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 8:04 AM: Okafor (groin) will be sidelined for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -6392,7 +6638,7 @@
             },
             {
               "tooltip": "Dec 10, 9:06 AM: van de Ven didn't participate in...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6512,8 +6758,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 9, 12:52 PM: Brobbey (thigh) is not an option for...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:22 AM: Brobbey (thigh) has returned to full...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -7145,8 +7391,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Nov 27, 7:03 PM: Fofana recorded one tackle (zero won),...",
-              "typeId": "8"
+              "tooltip": "Dec 11, 9:23 AM: Fofana (undisclosed) has overcome a...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -7207,12 +7453,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Dec 13",
-              "typeId": "1"
+              "tooltip": "Calf - Out for next game - Expected return Dec 20",
+              "typeId": "30"
             },
             {
-              "tooltip": "Nov 30, 8:49 AM: Xhaka (calf) is set to undergo an MRI...",
-              "typeId": "8"
+              "tooltip": "Dec 11, 9:26 AM: Xhaka (calf) remains unavailable for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -7267,8 +7513,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 8, 2:04 PM: Mainoo (illness) is out for Tuesday's...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:08 AM: Mainoo (illness) remains doubtful for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -7330,12 +7576,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Ankle - Out for next game - Expected return Jan 6",
+              "tooltip": "Ankle - Out for next game - Expected return Jan 16",
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 7, 2:50 PM: King (ankle) is expected to be out for...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 4:59 AM: King (ankle) is expected to miss four...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -7908,7 +8154,7 @@
             },
             {
               "tooltip": "Dec 10, 9:01 AM: Tel (Achilles) has resumed team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8263,7 +8509,7 @@
             },
             {
               "tooltip": "Dec 10, 9:46 AM: Wissa (illness) returned to team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8379,8 +8625,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 6, 3:42 AM: Stach recorded no stats in Saturday's...",
-              "typeId": "9"
+              "tooltip": "Hip - Late fitness test (Game-time decision) - Expected return Dec 12",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 11, 8:08 AM: Stach has been dealing with hip...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -8498,8 +8748,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 8, 6:56 AM: Lacroix (hamstring) has returned to...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 8:36 AM: Lacroix (hamstring) has recovered from...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -8665,12 +8915,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Ankle - Out for next game - Expected return Jan 6",
+              "tooltip": "Ankle - Out for next game - Expected return Jan 16",
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 7, 2:50 PM: King (ankle) is expected to be out for...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 4:59 AM: King (ankle) is expected to miss four...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10293,12 +10543,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Ankle - Out for next game - Expected return Jan 6",
+              "tooltip": "Ankle - Out for next game - Expected return Jan 16",
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 7, 2:50 PM: King (ankle) is expected to be out for...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 4:59 AM: King (ankle) is expected to miss four...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10655,7 +10905,7 @@
             },
             {
               "tooltip": "Dec 10, 9:04 AM: Maddison missed Thursday's team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11287,7 +11537,7 @@
           "icons": [
             {
               "tooltip": "Dec 4, 8:44 AM: Fernandes recorded one shot (zero on...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -11406,8 +11656,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 9, 12:52 PM: Brobbey (thigh) is not an option for...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:22 AM: Brobbey (thigh) has returned to full...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11526,7 +11776,7 @@
             },
             {
               "tooltip": "Dec 10, 9:01 AM: Tel (Achilles) has resumed team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11883,7 +12133,7 @@
             },
             {
               "tooltip": "Dec 10, 9:06 AM: van de Ven didn't participate in...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12312,8 +12562,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 9, 12:52 PM: Brobbey (thigh) is not an option for...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:22 AM: Brobbey (thigh) has returned to full...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -13147,7 +13397,7 @@
           "icons": [
             {
               "tooltip": "Dec 10, 9:39 AM: Lewis-Skelly assisted once to go with...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13199,7 +13449,7 @@
             },
             {
               "tooltip": "Dec 10, 9:04 AM: Maddison missed Thursday's team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13620,12 +13870,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Dec 12",
-              "typeId": "1"
+              "tooltip": "Groin - Out for next game - Expected return Dec 26",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 6, 3:41 AM: Okafor (calf) had one shot (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 8:04 AM: Okafor (groin) will be sidelined for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -13727,6 +13977,7 @@
           "urlName": "matias-fernandez-pardo",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "07942",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -13736,8 +13987,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 10, 9:56 AM: Fernandez-Pardo is available for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -14029,7 +14284,7 @@
             },
             {
               "tooltip": "Dec 10, 9:13 AM: Tonali sat out Thursday's team training...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -14099,8 +14354,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 8, 2:04 PM: Mainoo (illness) is out for Tuesday's...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:08 AM: Mainoo (illness) remains doubtful for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14456,12 +14711,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Hamstring - Late fitness test (Game-time decision) - Expected return Dec 12",
-              "typeId": "1"
+              "tooltip": "Hamstring - Out for next game - Expected return Feb 6",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 6, 9:19 AM: Sessegnon was forced off in the 13th...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 5:02 AM: Sessegnon (hamstring) is expected to...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14566,6 +14821,7 @@
           "urlName": "harry-wilson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "03rxs",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -14575,6 +14831,10 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 6, 3:40 AM: Wilson had one shot (zero on goal) and...",
               "typeId": "9"
@@ -14814,7 +15074,7 @@
             },
             {
               "tooltip": "Dec 10, 9:13 AM: Tonali sat out Thursday's team training...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -14860,12 +15120,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Hamstring - Late fitness test (Game-time decision) - Expected return Dec 12",
-              "typeId": "1"
+              "tooltip": "Hamstring - Out for next game - Expected return Feb 6",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 6, 9:19 AM: Sessegnon was forced off in the 13th...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 5:02 AM: Sessegnon (hamstring) is expected to...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -15103,12 +15363,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Dec 12",
-              "typeId": "1"
+              "tooltip": "Groin - Out for next game - Expected return Dec 26",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 6, 3:41 AM: Okafor (calf) had one shot (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 8:04 AM: Okafor (groin) will be sidelined for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -15290,7 +15550,7 @@
             },
             {
               "tooltip": "Dec 4, 9:17 AM: Sesko (shin) remains unavailable for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -15460,8 +15720,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 7:19 AM: Kroupi continues to build his fitness...",
-              "typeId": "8"
+              "tooltip": "Dec 11, 6:44 AM: Kroupi continues to make encouraging...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -15636,12 +15896,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Knee - Out for next game - Expected return Dec 21",
+              "tooltip": "Knee - Out for next game - Expected return Dec 30",
               "typeId": "30"
             },
             {
-              "tooltip": "Nov 21, 6:12 AM: James (knee) could remain sidelined...",
-              "typeId": "8"
+              "tooltip": "Dec 11, 8:37 AM: James (knee) still requires several...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -15679,6 +15939,7 @@
           "urlName": "harry-wilson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "03rxs",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -15688,6 +15949,10 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 6, 3:40 AM: Wilson had one shot (zero on goal) and...",
               "typeId": "9"
@@ -15880,7 +16145,7 @@
             },
             {
               "tooltip": "Dec 10, 2:39 PM: Pino is available to return in the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17229,7 +17494,7 @@
             },
             {
               "tooltip": "Dec 10, 9:36 AM: Solanke has struggled with injuries and...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17532,8 +17797,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 4, 9:43 AM: Ruggeri (hamstring) remains unavailable...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:42 AM: Ruggeri (hamstring) has recovered from...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -17760,8 +18025,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 8, 2:06 PM: Rashford wasn't in the squad for...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:04 AM: Rashford (hip) will be assessed...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -17809,7 +18074,7 @@
           "icons": [
             {
               "tooltip": "Dec 10, 9:39 AM: Lewis-Skelly assisted once to go with...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -18871,8 +19136,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 4, 9:43 AM: Ruggeri (hamstring) remains unavailable...",
-              "typeId": "9"
+              "tooltip": "Dec 11, 9:42 AM: Ruggeri (hamstring) has recovered from...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
