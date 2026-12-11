@@ -1,0 +1,170 @@
+{
+  "slug": "gw15-presser-2026-12-10",
+  "kind": "presser",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 15,
+  "gameweek": 15,
+  "filedAt": "2026-12-11T18:49:30.398Z",
+  "expiresAt": "2026-12-12T14:45:00.000Z",
+  "edition": "The Team Sheet",
+  "byline": "The Team Sheet",
+  "headline": "Thursday Pressers",
+  "deck": "Oli McBurnie fit again for Hull City, Elliot Stroud out with a calf",
+  "body": "Oli McBurnie is fit again and back in contention for Hull City, Sergej Jakirovic said on Thursday.",
+  "subjects": [
+    "presser:gw15:2026-12-10"
+  ],
+  "image": null,
+  "face": {
+    "code": 169432,
+    "name": "Oli McBurnie",
+    "clubId": 11,
+    "position": null
+  },
+  "ties": [],
+  "extras": {
+    "teamNews": [
+      {
+        "club": "Hull City",
+        "code": 88,
+        "line": "Elliot Stroud is ruled out with a calf, no new injuries came out of the last match, and Joe Gerhardt is expected back in full training at the weekend.",
+        "men": [
+          {
+            "name": "Oli McBurnie",
+            "owner": "its_ohi",
+            "status": "FIT",
+            "note": ""
+          },
+          {
+            "name": "Elliot Stroud",
+            "status": "OUT",
+            "note": "calf"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Tim Iroegbunam"
+          },
+          {
+            "name": "Matt Targett"
+          },
+          {
+            "name": "Eliot Matazo"
+          },
+          {
+            "name": "Hidemasa Morita"
+          }
+        ],
+        "quote": {
+          "text": "No, we don’t have any [new] injured players. We have some problems like always after games, some kicks, but I’m expecting now on Saturday that Joe Gerhardt will join the group in full training.",
+          "said": "Sergej Jakirovic"
+        },
+        "fixture": {
+          "opponent": "Tottenham Hotspur",
+          "home": true,
+          "kickoff": "2026-12-14T20:00:00Z"
+        }
+      },
+      {
+        "club": "Tottenham Hotspur",
+        "code": 6,
+        "line": "Wilson Odobert is targeting the end of January and Xavi Simons one or two months after that, while Van de Ven, Luca Williams-Barnett, Maddison and Tonali are all available despite missing Thursday's training.",
+        "men": [
+          {
+            "name": "Van de Ven",
+            "status": "FIT",
+            "note": "missed Thursday's training; no big problems"
+          },
+          {
+            "name": "Luca Williams-Barnett",
+            "status": "FIT",
+            "note": "missed Thursday's training; no big problems"
+          },
+          {
+            "name": "Maddison",
+            "status": "FIT",
+            "note": "missed Thursday's training; no big problems"
+          },
+          {
+            "name": "Tonali",
+            "status": "FIT",
+            "note": "missed Thursday's training; no big problems"
+          },
+          {
+            "name": "Mathys Tel",
+            "status": "FIT",
+            "note": "working with the squad"
+          },
+          {
+            "name": "Destiny Udogie",
+            "status": "FIT",
+            "note": "working well; no problems so far"
+          },
+          {
+            "name": "Wilson Odobert",
+            "status": "OUT",
+            "note": "end of January; working very hard"
+          },
+          {
+            "name": "Xavi Simons",
+            "status": "OUT",
+            "note": "one or two months after Odobert; working very hard"
+          },
+          {
+            "name": "Dejan Kulusevski",
+            "status": "FIT",
+            "note": "no date for minutes; five games in 15 days at Christmas in view"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Sávio"
+          },
+          {
+            "name": "Mykhailo Mudryk"
+          }
+        ],
+        "quote": {
+          "text": "Van de Ven and Luca Williams-Barnett didn’t train today but no big problems. Same with Maddison and Tonali. They are all available.",
+          "said": "Roberto De Zerbi"
+        },
+        "fixture": {
+          "opponent": "Hull City",
+          "home": false,
+          "kickoff": "2026-12-14T20:00:00Z"
+        }
+      },
+      {
+        "club": "Newcastle United",
+        "code": 4,
+        "line": "Tino Livramento is hoped to be out only briefly after responding well to his setback, and Yoane Wissa has rejoined the group after missing several days' training.",
+        "men": [
+          {
+            "name": "Yoane Wissa",
+            "status": "FIT",
+            "note": "rejoined the group on Thursday after missing training; available"
+          },
+          {
+            "name": "Tino Livramento",
+            "status": "OUT",
+            "note": "setback; responding well, not thought to be too bad"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Ewen Jaouen"
+          }
+        ],
+        "quote": {
+          "text": "He could not train in the last few days, but today he has joined the group, and hopefully he doesn’t get any setbacks now in the next days. So, he’s available.",
+          "said": "Matthias Jaissle"
+        },
+        "fixture": {
+          "opponent": "Ipswich Town",
+          "home": false,
+          "kickoff": "2026-12-12T15:00:00Z"
+        }
+      }
+    ]
+  }
+}

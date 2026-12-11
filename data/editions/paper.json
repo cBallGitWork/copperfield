@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:02:27.285Z",
+  "updatedAt": "2026-12-11T18:49:30.398Z",
   "stories": [
     {
       "slug": "gw5-presser-2026-09-18",
@@ -8849,6 +8849,826 @@
               ]
             },
             "kickoff": "2026-12-13T14:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "gw15-presser-2026-12-11",
+      "kind": "presser",
+      "leagueId": "mqsjd23smsgbiqzr",
+      "period": 15,
+      "gameweek": 15,
+      "filedAt": "2026-12-11T18:49:30.398Z",
+      "expiresAt": "2026-12-12T14:45:00.000Z",
+      "edition": "The Team Sheet",
+      "byline": "The Team Sheet",
+      "headline": "Thursday and Friday Pressers",
+      "deck": "Calvin Bassey suspended for Fulham; Brenden Aaronson out for around three months",
+      "body": "Calvin Bassey is suspended for Fulham, banned rather than injured.",
+      "subjects": [
+        "presser:gw15:2026-12-11"
+      ],
+      "image": null,
+      "face": {
+        "code": 232892,
+        "name": "Calvin Bassey",
+        "clubId": 10,
+        "position": null
+      },
+      "ties": [],
+      "extras": {
+        "teamNews": [
+          {
+            "club": "Aston Villa",
+            "code": 7,
+            "line": "Matteo Ruggeri and Amadou Onana are both available again, recovered from knee and hamstring problems.",
+            "men": [
+              {
+                "name": "Matteo Ruggeri",
+                "status": "FIT",
+                "note": "back from knee injury"
+              },
+              {
+                "name": "Amadou Onana",
+                "status": "FIT",
+                "note": "back from hamstring injury"
+              }
+            ],
+            "fixture": {
+              "opponent": "Coventry City",
+              "home": false,
+              "kickoff": "2026-12-13T16:30:00Z"
+            }
+          },
+          {
+            "club": "Sunderland",
+            "code": 56,
+            "line": "Regis Le Bris lists Noah Sadiki as a doubt with a recurring problem, and Thomas Meunier is banned.",
+            "men": [
+              {
+                "name": "Noah Sadiki",
+                "status": "Doubt",
+                "note": "recurring problem"
+              },
+              {
+                "name": "Thomas Meunier",
+                "status": "Suspended",
+                "note": ""
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Granit Xhaka"
+              },
+              {
+                "name": "Romaine Mundle"
+              },
+              {
+                "name": "Daniel Ballard"
+              },
+              {
+                "name": "Enzo Fée",
+                "owner": "Glengarry"
+              }
+            ],
+            "fixture": {
+              "opponent": "Nottingham Forest",
+              "home": true,
+              "kickoff": "2026-12-13T14:00:00Z"
+            }
+          },
+          {
+            "club": "Ipswich Town",
+            "code": 40,
+            "stillOut": [
+              {
+                "name": "Exequiel Palacios"
+              },
+              {
+                "name": "Darnell Furlong"
+              }
+            ],
+            "fixture": {
+              "opponent": "Newcastle United",
+              "home": true,
+              "kickoff": "2026-12-12T15:00:00Z"
+            }
+          },
+          {
+            "club": "Chelsea",
+            "code": 8,
+            "line": "Maxence Lacroix is back from his hamstring injury and Danny Welbeck and Wesley Fofana return to contention, while Reece James and Jorrel Hato still need a few weeks.",
+            "men": [
+              {
+                "name": "Maxence Lacroix",
+                "status": "FIT",
+                "note": "back from hamstring; in the squad"
+              },
+              {
+                "name": "Danny Welbeck",
+                "owner": "Hazza",
+                "status": "FIT",
+                "note": ""
+              },
+              {
+                "name": "Wesley Fofana",
+                "status": "FIT",
+                "note": ""
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "João Pedro",
+                "owner": "Beef"
+              },
+              {
+                "name": "Jorrel Hato"
+              },
+              {
+                "name": "Aaron Anselmino"
+              },
+              {
+                "name": "Reece James"
+              }
+            ],
+            "quote": {
+              "text": "He’s looking good, he’s looking fit and he’s in the squad for tomorrow.",
+              "said": "Xabi Alonso"
+            },
+            "fixture": {
+              "opponent": "Manchester City",
+              "home": false,
+              "kickoff": "2026-12-12T17:30:00Z"
+            }
+          },
+          {
+            "club": "Arsenal",
+            "code": 3,
+            "line": "Martín Zubimendi is expected to be available after his hamstring problem, Mikel Merino is a doubt and Bukayo Saka is a week or ten days from training with the team.",
+            "men": [
+              {
+                "name": "Martín Zubimendi",
+                "status": "FIT",
+                "note": "back from hamstring; final session to assess"
+              },
+              {
+                "name": "Mikel Merino",
+                "status": "Doubt",
+                "note": ""
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Bukayo Saka",
+                "owner": "Hazza"
+              }
+            ],
+            "quote": {
+              "text": "I think he is going to be available, yes.",
+              "said": "Mikel Arteta"
+            },
+            "fixture": {
+              "opponent": "AFC Bournemouth",
+              "home": true,
+              "kickoff": "2026-12-13T14:00:00Z"
+            }
+          },
+          {
+            "club": "Manchester United",
+            "code": 1,
+            "line": "Lisandro Martínez is ruled out and Youri Tielemans serves a ban, while Marcus Rashford will be assessed for Sunday's game after three weeks working with the group.",
+            "men": [
+              {
+                "name": "Lisandro Martínez",
+                "status": "OUT",
+                "note": "missing alongside Leny Yoro"
+              },
+              {
+                "name": "Youri Tielemans",
+                "status": "Suspended",
+                "note": ""
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Leny Yoro"
+              },
+              {
+                "name": "Carlos Baleba"
+              },
+              {
+                "name": "Manuel Ugarte"
+              },
+              {
+                "name": "Benjamin Sesko"
+              }
+            ],
+            "quote": {
+              "text": "Yes, Lisandro [Martinez] is out and Leny [Yoro], of course, but I think we have enough players to manage and to cope with the amount of competitions.",
+              "said": "Mauricio Pochettino"
+            },
+            "fixture": {
+              "opponent": "Crystal Palace",
+              "home": false,
+              "kickoff": "2026-12-13T19:00:00Z"
+            }
+          },
+          {
+            "club": "Nottingham Forest",
+            "code": 17,
+            "line": "Igor Jesus is the one doubt and Liam Delap is banned, with Nicolò Savona in the final stage of his return.",
+            "men": [
+              {
+                "name": "Igor Jesus",
+                "owner": "Atletico",
+                "status": "Doubt",
+                "note": "missed two sessions; minutes to be assessed"
+              },
+              {
+                "name": "Liam Delap",
+                "status": "Suspended",
+                "note": ""
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "James McAtee"
+              },
+              {
+                "name": "Nicolás Domínguez"
+              },
+              {
+                "name": "Nicolò Savona"
+              }
+            ],
+            "quote": {
+              "text": "He seems to go in the right direction and we are still very hopeful that he can train with us tomorrow.",
+              "said": "Oliver Glasner"
+            },
+            "fixture": {
+              "opponent": "Sunderland",
+              "home": false,
+              "kickoff": "2026-12-13T14:00:00Z"
+            }
+          },
+          {
+            "club": "Everton",
+            "code": 11,
+            "line": "James Tarkowski is suspended, and Christian Nørgaard has had an operation that will probably keep him out for the best part of the season.",
+            "men": [
+              {
+                "name": "James Tarkowski",
+                "owner": "Hazza",
+                "status": "Suspended",
+                "note": ""
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Christian Nørgaard"
+              }
+            ],
+            "quote": {
+              "text": "I think they’re hoping it might be April [when Nørgaard could return], but when you’re getting to those times, it’s getting quite close to the end of the season.",
+              "said": "David Moyes"
+            },
+            "fixture": {
+              "opponent": "Brighton & Hove Albion",
+              "home": false,
+              "kickoff": "2026-12-13T14:00:00Z"
+            }
+          },
+          {
+            "club": "Brentford",
+            "code": 94,
+            "line": "Keith Andrews has Kaye Furo back from a metatarsal injury, but Jannik Schuster misses out after being hurt against Oxford in midweek.",
+            "men": [
+              {
+                "name": "Kaye Furo",
+                "status": "FIT",
+                "note": "back from metatarsal injury"
+              },
+              {
+                "name": "Jannik Schuster",
+                "status": "OUT",
+                "note": "hurt in midweek against Oxford"
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Aaron Hickey"
+              },
+              {
+                "name": "Nathan Collins"
+              },
+              {
+                "name": "Rico Henry"
+              },
+              {
+                "name": "Callum Wilson"
+              },
+              {
+                "name": "Antoni Milambo"
+              }
+            ],
+            "fixture": {
+              "opponent": "Fulham",
+              "home": false,
+              "kickoff": "2026-12-12T15:00:00Z"
+            }
+          },
+          {
+            "club": "Coventry City",
+            "code": 9,
+            "line": "Aurèle Amenda is back from a calf problem and Caleb Yirenkyi returns to contention, while Haji Wright still has no return date.",
+            "men": [
+              {
+                "name": "Aurèle Amenda",
+                "status": "FIT",
+                "note": "back from calf injury"
+              },
+              {
+                "name": "Caleb Yirenkyi",
+                "status": "FIT",
+                "note": ""
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Josh Eccles"
+              },
+              {
+                "name": "Luke Woolfenden"
+              },
+              {
+                "name": "Haji Wright"
+              }
+            ],
+            "quote": {
+              "text": "Not yet [got a return date] but hopefully he’ll start to integrate more into our full training next week.",
+              "said": "Frank Lampard"
+            },
+            "fixture": {
+              "opponent": "Aston Villa",
+              "home": true,
+              "kickoff": "2026-12-13T16:30:00Z"
+            }
+          },
+          {
+            "club": "Leeds United",
+            "code": 2,
+            "line": "Brenden Aaronson needs surgery on a mid-foot fracture and Noah Okafor faces three weeks out with an adductor strain, while Daniel James is due back next week.",
+            "men": [
+              {
+                "name": "Noah Okafor",
+                "status": "OUT",
+                "note": "three weeks; adductor strain, misses next two games"
+              },
+              {
+                "name": "Brenden Aaronson",
+                "status": "OUT",
+                "note": "around three months; mid-foot fracture, needs surgery"
+              },
+              {
+                "name": "Mateo Joseph",
+                "status": "OUT",
+                "note": "knee"
+              },
+              {
+                "name": "Daniel James",
+                "status": "OUT",
+                "note": "hamstring; back next week, outside chance of the squad"
+              },
+              {
+                "name": "Anton Stach",
+                "status": "Doubt",
+                "note": "hip; optimistic of availability"
+              },
+              {
+                "name": "Lukas Nmecha",
+                "status": "Doubt",
+                "note": "illness; optimistic of availability"
+              }
+            ],
+            "quote": {
+              "text": "He needs surgery. He will be out for around three months, more or less.",
+              "said": "Daniel Farke"
+            },
+            "fixture": {
+              "opponent": "Liverpool",
+              "home": false,
+              "kickoff": "2026-12-12T15:00:00Z"
+            }
+          },
+          {
+            "club": "Liverpool",
+            "code": 14,
+            "line": "Virgil van Dijk is being managed day to day with discomfort in his knee.",
+            "stillOut": [
+              {
+                "name": "Ryan Gravenberch"
+              },
+              {
+                "name": "Conor Bradley"
+              },
+              {
+                "name": "Giovanni Leoni"
+              },
+              {
+                "name": "Hugo Ekitiké"
+              }
+            ],
+            "quote": {
+              "text": "He didn’t train yesterday. We are going day to day, honestly. He has some discomfort on the knee.",
+              "said": "Andoni Iraola"
+            },
+            "fixture": {
+              "opponent": "Leeds United",
+              "home": true,
+              "kickoff": "2026-12-12T15:00:00Z"
+            }
+          },
+          {
+            "club": "Fulham",
+            "code": 54,
+            "line": "Josh King and Ryan Sessegnon face weeks out with ankle and thigh injuries, while Joachim Andersen returns to contention.",
+            "men": [
+              {
+                "name": "Josh King",
+                "status": "OUT",
+                "note": "six weeks; ankle"
+              },
+              {
+                "name": "Ryan Sessegnon",
+                "status": "OUT",
+                "note": "around eight weeks; thigh"
+              },
+              {
+                "name": "Joachim Andersen",
+                "status": "FIT",
+                "note": ""
+              },
+              {
+                "name": "Calvin Bassey",
+                "status": "Suspended",
+                "note": ""
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Oscar Bobb"
+              },
+              {
+                "name": "Emile Smith Rowe"
+              }
+            ],
+            "quote": {
+              "text": "Josh will be out for six weeks and Ryan around eight weeks.",
+              "said": "Alvaro Arbeloa"
+            },
+            "fixture": {
+              "opponent": "Brentford",
+              "home": true,
+              "kickoff": "2026-12-12T15:00:00Z"
+            }
+          },
+          {
+            "club": "AFC Bournemouth",
+            "code": 91,
+            "line": "No new injuries are reported, Brooks having suffered only cramp.",
+            "stillOut": [
+              {
+                "name": "Alex Tóth"
+              },
+              {
+                "name": "Juanlu Sánchez"
+              },
+              {
+                "name": "Julián Araujo"
+              }
+            ],
+            "quote": {
+              "text": "[No new injuries], not yet. I think Brooksy cramped but nothing special.",
+              "said": "Marco Rose"
+            },
+            "fixture": {
+              "opponent": "Arsenal",
+              "home": false,
+              "kickoff": "2026-12-13T14:00:00Z"
+            }
+          },
+          {
+            "club": "Brighton & Hove Albion",
+            "code": 36,
+            "line": "José Andrés is suspended, and Lewis Dunk is closer to a return but not ready for Everton.",
+            "men": [
+              {
+                "name": "José Andrés",
+                "status": "Suspended",
+                "note": ""
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Lewis Dunk",
+                "owner": "its_ohi"
+              },
+              {
+                "name": "Mitoma"
+              },
+              {
+                "name": "Malick Yalcouyé"
+              },
+              {
+                "name": "Evan Ferguson"
+              },
+              {
+                "name": "Zadok Yohanna"
+              }
+            ],
+            "quote": {
+              "text": "Getting closer but not ready for Everton.",
+              "said": "Fabian Hurzeler"
+            },
+            "fixture": {
+              "opponent": "Everton",
+              "home": true,
+              "kickoff": "2026-12-13T14:00:00Z"
+            }
+          },
+          {
+            "club": "Tottenham Hotspur",
+            "code": 6,
+            "line": "Van de Ven, Luca Williams-Barnett, Maddison and Tonali missed Thursday's training but are all available, as is Mathys Tel, with Wilson Odobert expected at the end of January.",
+            "stillOut": [
+              {
+                "name": "Sávio"
+              },
+              {
+                "name": "Mykhailo Mudryk"
+              }
+            ],
+            "quote": {
+              "text": "Van de Ven and Luca Williams-Barnett didn’t train today but no big problems. Same with Maddison and Tonali. They are all available.",
+              "said": "Roberto De Zerbi"
+            },
+            "fixture": {
+              "opponent": "Hull City",
+              "home": false,
+              "kickoff": "2026-12-14T20:00:00Z"
+            }
+          },
+          {
+            "club": "Newcastle United",
+            "code": 4,
+            "line": "Yoane Wissa rejoined the group on Thursday after missing several days of training, and Tino Livramento has responded well to his setback.",
+            "men": [
+              {
+                "name": "Yoane Wissa",
+                "status": "OUT",
+                "note": "missed training; rejoined group Thursday"
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Ewen Jaouen"
+              }
+            ],
+            "quote": {
+              "text": "He responded well from his setback. We really hope he is not out too long.",
+              "said": "Matthias Jaissle"
+            },
+            "fixture": {
+              "opponent": "Ipswich Town",
+              "home": false,
+              "kickoff": "2026-12-12T15:00:00Z"
+            }
+          },
+          {
+            "club": "Hull City",
+            "code": 88,
+            "line": "Elliot Stroud is out with a calf problem and Oli McBurnie is back in contention, with Joe Gerhardt expected in full training on Saturday.",
+            "men": [
+              {
+                "name": "Elliot Stroud",
+                "status": "OUT",
+                "note": "calf"
+              },
+              {
+                "name": "Oli McBurnie",
+                "owner": "its_ohi",
+                "status": "FIT",
+                "note": ""
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Tim Iroegbunam"
+              },
+              {
+                "name": "Matt Targett"
+              },
+              {
+                "name": "Eliot Matazo"
+              },
+              {
+                "name": "Hidemasa Morita"
+              }
+            ],
+            "quote": {
+              "text": "We have some problems like always after games, some kicks, but I’m expecting now on Saturday that Joe Gerhardt will join the group in full training.",
+              "said": "Sergej Jakirovic"
+            },
+            "fixture": {
+              "opponent": "Tottenham Hotspur",
+              "home": true,
+              "kickoff": "2026-12-14T20:00:00Z"
+            }
+          },
+          {
+            "club": "Manchester City",
+            "code": 43,
+            "line": "Speculation around Enzo Fernandez is brushed aside.",
+            "quote": {
+              "text": "So, with the speculation around Enzo or around different players, I don’t pay attention, to be honest.",
+              "said": "Enzo Maresca"
+            },
+            "fixture": {
+              "opponent": "Chelsea",
+              "home": true,
+              "kickoff": "2026-12-12T17:30:00Z"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "slug": "gw15-presser-2026-12-10",
+      "kind": "presser",
+      "leagueId": "mqsjd23smsgbiqzr",
+      "period": 15,
+      "gameweek": 15,
+      "filedAt": "2026-12-11T18:49:30.398Z",
+      "expiresAt": "2026-12-12T14:45:00.000Z",
+      "edition": "The Team Sheet",
+      "byline": "The Team Sheet",
+      "headline": "Thursday Pressers",
+      "deck": "Oli McBurnie fit again for Hull City, Elliot Stroud out with a calf",
+      "body": "Oli McBurnie is fit again and back in contention for Hull City, Sergej Jakirovic said on Thursday.",
+      "subjects": [
+        "presser:gw15:2026-12-10"
+      ],
+      "image": null,
+      "face": {
+        "code": 169432,
+        "name": "Oli McBurnie",
+        "clubId": 11,
+        "position": null
+      },
+      "ties": [],
+      "extras": {
+        "teamNews": [
+          {
+            "club": "Hull City",
+            "code": 88,
+            "line": "Elliot Stroud is ruled out with a calf, no new injuries came out of the last match, and Joe Gerhardt is expected back in full training at the weekend.",
+            "men": [
+              {
+                "name": "Oli McBurnie",
+                "owner": "its_ohi",
+                "status": "FIT",
+                "note": ""
+              },
+              {
+                "name": "Elliot Stroud",
+                "status": "OUT",
+                "note": "calf"
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Tim Iroegbunam"
+              },
+              {
+                "name": "Matt Targett"
+              },
+              {
+                "name": "Eliot Matazo"
+              },
+              {
+                "name": "Hidemasa Morita"
+              }
+            ],
+            "quote": {
+              "text": "No, we don’t have any [new] injured players. We have some problems like always after games, some kicks, but I’m expecting now on Saturday that Joe Gerhardt will join the group in full training.",
+              "said": "Sergej Jakirovic"
+            },
+            "fixture": {
+              "opponent": "Tottenham Hotspur",
+              "home": true,
+              "kickoff": "2026-12-14T20:00:00Z"
+            }
+          },
+          {
+            "club": "Tottenham Hotspur",
+            "code": 6,
+            "line": "Wilson Odobert is targeting the end of January and Xavi Simons one or two months after that, while Van de Ven, Luca Williams-Barnett, Maddison and Tonali are all available despite missing Thursday's training.",
+            "men": [
+              {
+                "name": "Van de Ven",
+                "status": "FIT",
+                "note": "missed Thursday's training; no big problems"
+              },
+              {
+                "name": "Luca Williams-Barnett",
+                "status": "FIT",
+                "note": "missed Thursday's training; no big problems"
+              },
+              {
+                "name": "Maddison",
+                "status": "FIT",
+                "note": "missed Thursday's training; no big problems"
+              },
+              {
+                "name": "Tonali",
+                "status": "FIT",
+                "note": "missed Thursday's training; no big problems"
+              },
+              {
+                "name": "Mathys Tel",
+                "status": "FIT",
+                "note": "working with the squad"
+              },
+              {
+                "name": "Destiny Udogie",
+                "status": "FIT",
+                "note": "working well; no problems so far"
+              },
+              {
+                "name": "Wilson Odobert",
+                "status": "OUT",
+                "note": "end of January; working very hard"
+              },
+              {
+                "name": "Xavi Simons",
+                "status": "OUT",
+                "note": "one or two months after Odobert; working very hard"
+              },
+              {
+                "name": "Dejan Kulusevski",
+                "status": "FIT",
+                "note": "no date for minutes; five games in 15 days at Christmas in view"
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Sávio"
+              },
+              {
+                "name": "Mykhailo Mudryk"
+              }
+            ],
+            "quote": {
+              "text": "Van de Ven and Luca Williams-Barnett didn’t train today but no big problems. Same with Maddison and Tonali. They are all available.",
+              "said": "Roberto De Zerbi"
+            },
+            "fixture": {
+              "opponent": "Hull City",
+              "home": false,
+              "kickoff": "2026-12-14T20:00:00Z"
+            }
+          },
+          {
+            "club": "Newcastle United",
+            "code": 4,
+            "line": "Tino Livramento is hoped to be out only briefly after responding well to his setback, and Yoane Wissa has rejoined the group after missing several days' training.",
+            "men": [
+              {
+                "name": "Yoane Wissa",
+                "status": "FIT",
+                "note": "rejoined the group on Thursday after missing training; available"
+              },
+              {
+                "name": "Tino Livramento",
+                "status": "OUT",
+                "note": "setback; responding well, not thought to be too bad"
+              }
+            ],
+            "stillOut": [
+              {
+                "name": "Ewen Jaouen"
+              }
+            ],
+            "quote": {
+              "text": "He could not train in the last few days, but today he has joined the group, and hopefully he doesn’t get any setbacks now in the next days. So, he’s available.",
+              "said": "Matthias Jaissle"
+            },
+            "fixture": {
+              "opponent": "Ipswich Town",
+              "home": false,
+              "kickoff": "2026-12-12T15:00:00Z"
+            }
           }
         ]
       }
@@ -34601,934 +35421,6 @@
           "teamId": "qgucu9dgmufwva1x",
           "team": "its_ohi"
         }
-      }
-    },
-    {
-      "slug": "gw10-prem-report-2026-11-06",
-      "kind": "match-report",
-      "leagueId": "mqsjd23smsgbiqzr",
-      "period": 10,
-      "gameweek": 10,
-      "filedAt": "2026-11-06T23:32:19.799Z",
-      "expiresAt": null,
-      "edition": "Friday Prem Report",
-      "byline": "The Back Page",
-      "headline": "Barry proves properly barry",
-      "deck": "Everton beat Coventry City 3-1",
-      "body": "",
-      "subjects": [
-        "match-report:gw10:2026-11-06"
-      ],
-      "image": null,
-      "face": {
-        "code": 586309,
-        "name": "Barry",
-        "clubId": 9,
-        "position": null
-      },
-      "ties": [],
-      "extras": {
-        "reports": [
-          {
-            "fixtureCode": 2645288,
-            "kickoff": "2026-11-06T20:00:00Z",
-            "home": {
-              "code": 11,
-              "score": 3,
-              "goals": [
-                "Barry 56",
-                "Barry 61",
-                "Dewsbury-Hall 81"
-              ],
-              "assists": [
-                "Mykolenko 56",
-                "Barry 81"
-              ],
-              "manager": "David Moyes",
-              "lineup": {
-                "formation": "4-2-3-1",
-                "lines": [
-                  [
-                    {
-                      "name": "Pickford",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 5.1
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Röhl",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "O'Brien",
-                        "minute": "73",
-                        "booked": false,
-                        "mark": 3.5
-                      },
-                      "mark": 5.1
-                    },
-                    {
-                      "name": "Tarkowski",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 4.5
-                    },
-                    {
-                      "name": "Branthwaite",
-                      "booked": true,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Keane",
-                        "minute": "89",
-                        "booked": false,
-                        "mark": null
-                      },
-                      "mark": 3.5
-                    },
-                    {
-                      "name": "Mykolenko",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 6.5
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Armstrong",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Hackney",
-                        "minute": "73",
-                        "booked": false,
-                        "mark": 3.5
-                      },
-                      "mark": 5.1
-                    },
-                    {
-                      "name": "Garner",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 5
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Dibling",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Johnson",
-                        "minute": "73",
-                        "booked": false,
-                        "mark": 3.5
-                      },
-                      "mark": 5
-                    },
-                    {
-                      "name": "Dewsbury-Hall",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 6.7
-                    },
-                    {
-                      "name": "George",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Alcaraz",
-                        "minute": "90",
-                        "booked": false,
-                        "mark": null
-                      },
-                      "mark": 5
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Barry",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 8.3
-                    }
-                  ]
-                ],
-                "unused": [
-                  "Graham",
-                  "Nørgaard",
-                  "Maitland-Niles",
-                  "Travers"
-                ]
-              },
-              "next": "Brentford (a)"
-            },
-            "away": {
-              "code": 9,
-              "score": 1,
-              "goals": [
-                "Gboho 52"
-              ],
-              "assists": [],
-              "manager": "Frank Lampard",
-              "lineup": {
-                "formation": "4-2-3-1",
-                "lines": [
-                  [
-                    {
-                      "name": "Rushworth",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 4.5
-                    }
-                  ],
-                  [
-                    {
-                      "name": "van Ewijk",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 5.1
-                    },
-                    {
-                      "name": "Mfuni",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": null
-                    },
-                    {
-                      "name": "Pinnock",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 4.5
-                    },
-                    {
-                      "name": "Dasilva",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 4
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Yirenkyi",
-                      "booked": true,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 4.4
-                    },
-                    {
-                      "name": "Torp",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Grimes",
-                        "minute": "86",
-                        "booked": false,
-                        "mark": null
-                      },
-                      "mark": 5.7
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Sakamoto",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Tchaouna",
-                        "minute": "87",
-                        "booked": false,
-                        "mark": null
-                      },
-                      "mark": 4.5
-                    },
-                    {
-                      "name": "Rudoni",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Hamer",
-                        "minute": "86",
-                        "booked": false,
-                        "mark": null
-                      },
-                      "mark": 5
-                    },
-                    {
-                      "name": "Gboho",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Thomas-Asante",
-                        "minute": "73",
-                        "booked": false,
-                        "mark": 3.4
-                      },
-                      "mark": null
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Awoniyi",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Cherif",
-                        "minute": "87",
-                        "booked": false,
-                        "mark": null
-                      },
-                      "mark": 3.4
-                    }
-                  ]
-                ],
-                "unused": [
-                  "Simms",
-                  "Kesler-Hayden",
-                  "Latibeaudiere",
-                  "Bentley"
-                ]
-              },
-              "next": "Crystal Palace (h)"
-            },
-            "halfTime": {
-              "home": 0,
-              "away": 0
-            },
-            "venue": "Hill Dickinson Stadium",
-            "attendance": 52395,
-            "referee": "Stuart Attwell",
-            "standfirst": "Everton recovered from a goal down to beat Coventry City 3-1.",
-            "account": "Yann Gboho put Coventry City ahead in the 52nd minute with a low right-footed shot from inside the box that went in at the corner. Everton were level four minutes after Gboho's goal, when Vitalii Mykolenko crossed and Thierno Barry headed the ball into the top corner of the Coventry net from within the box. Barry gave Everton the lead after 61 minutes, drilling a left-footed finish from close range into the bottom corner. With nine minutes left, Barry played a through ball to Kiernan Dewsbury-Hall, whose low left-footed shot from a tight angle found the corner.",
-            "sections": [
-              {
-                "head": "Barry double, Mykolenko assist",
-                "pitch": "Thierno Barry had six shots, and his pair took him to six league goals for the campaign, alongside the pass that set up Dewsbury-Hall. Vitalii Mykolenko earned a defensive point to go with the cross for the leveller.",
-                "stake": "The Raccoons has Barry, for 13 points; AtleticoTimHortons has Mykolenko, for six points against The Raccoons."
-              },
-              {
-                "head": "Dewsbury-Hall's third goal",
-                "pitch": "Kiernan Dewsbury-Hall had three shots in all, and his late goal lifted his Premier League total for the season to three.",
-                "stake": "The Raccoons has him, for seven points."
-              }
-            ],
-            "keyStats": [
-              {
-                "label": "Points",
-                "value": "Barry 13 (The Raccoons), Dewsbury-Hall 7 (The Raccoons), Mykolenko 6 (AtleticoTimHortons), Torp 4"
-              },
-              {
-                "label": "Shots",
-                "value": "16 (7 on target) v 15 (4)"
-              },
-              {
-                "label": "xG",
-                "value": "Everton 2.28, Coventry 1.39"
-              },
-              {
-                "label": "Saves",
-                "value": "Pickford 3, Rushworth 4"
-              },
-              {
-                "label": "DefCon",
-                "value": "van Ewijk 2, Torp 2, Dibling 1"
-              },
-              {
-                "label": "Most shots",
-                "value": "Barry 6 (2 on target, 2 goals)"
-              },
-              {
-                "label": "Chances created",
-                "value": "Rudoni 3"
-              },
-              {
-                "label": "Top xG",
-                "value": "Barry 1.66"
-              },
-              {
-                "label": "Top xA",
-                "value": "George 0.44, Rudoni 0.42"
-              }
-            ],
-            "star": {
-              "name": "Barry",
-              "club": "Everton",
-              "holder": "The Raccoons",
-              "mark": 8.3,
-              "did": "2 goals, 1 assist"
-            },
-            "rows": [
-              {
-                "minute": "52",
-                "kind": "Goal",
-                "side": "away",
-                "text": "Gboho"
-              },
-              {
-                "minute": "56",
-                "kind": "Goal",
-                "side": "home",
-                "text": "Barry (Mykolenko)"
-              },
-              {
-                "minute": "61",
-                "kind": "Goal",
-                "side": "home",
-                "text": "Barry"
-              },
-              {
-                "minute": "73",
-                "kind": "Sub",
-                "side": "home",
-                "text": "O'Brien for Röhl"
-              },
-              {
-                "minute": "73",
-                "kind": "Sub",
-                "side": "home",
-                "text": "Hackney for Armstrong"
-              },
-              {
-                "minute": "73",
-                "kind": "Sub",
-                "side": "home",
-                "text": "Johnson for Dibling"
-              },
-              {
-                "minute": "73",
-                "kind": "Sub",
-                "side": "away",
-                "text": "Thomas-Asante for Gboho"
-              },
-              {
-                "minute": "81",
-                "kind": "Goal",
-                "side": "home",
-                "text": "Dewsbury-Hall (Barry)"
-              },
-              {
-                "minute": "86",
-                "kind": "Sub",
-                "side": "away",
-                "text": "Grimes for Torp"
-              },
-              {
-                "minute": "86",
-                "kind": "Sub",
-                "side": "away",
-                "text": "Hamer for Rudoni"
-              },
-              {
-                "minute": "87",
-                "kind": "Sub",
-                "side": "away",
-                "text": "Tchaouna for Sakamoto"
-              },
-              {
-                "minute": "87",
-                "kind": "Sub",
-                "side": "away",
-                "text": "Cherif for Awoniyi"
-              },
-              {
-                "minute": "88",
-                "kind": "Booked",
-                "side": "home",
-                "text": "Branthwaite"
-              },
-              {
-                "minute": "88",
-                "kind": "Booked",
-                "side": "away",
-                "text": "Yirenkyi"
-              },
-              {
-                "minute": "89",
-                "kind": "Sub",
-                "side": "home",
-                "text": "Keane for Branthwaite"
-              },
-              {
-                "minute": "90",
-                "kind": "Sub",
-                "side": "home",
-                "text": "Alcaraz for George"
-              }
-            ],
-            "video": null
-          }
-        ]
-      }
-    },
-    {
-      "slug": "gw9-prem-report-2026-11-02",
-      "kind": "match-report",
-      "leagueId": "mqsjd23smsgbiqzr",
-      "period": 9,
-      "gameweek": 9,
-      "filedAt": "2026-11-04T17:34:25.865Z",
-      "expiresAt": null,
-      "edition": "Monday Prem Report",
-      "byline": "The Back Page",
-      "headline": "Barry buries a set piece",
-      "deck": "Everton won 1-0 at Newcastle United",
-      "body": "",
-      "subjects": [
-        "match-report:gw9:2026-11-02"
-      ],
-      "image": null,
-      "face": {
-        "code": 586309,
-        "name": "Barry",
-        "clubId": 9,
-        "position": null
-      },
-      "ties": [],
-      "extras": {
-        "reports": [
-          {
-            "fixtureCode": 2645283,
-            "kickoff": "2026-11-02T20:00:00Z",
-            "home": {
-              "code": 4,
-              "score": 0,
-              "goals": [],
-              "assists": [],
-              "manager": "Matthias Jaissle",
-              "lineup": {
-                "formation": "4-2-3-1",
-                "lines": [
-                  [
-                    {
-                      "name": "Hornícek",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 4.5
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Dedic",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Touré",
-                        "minute": "87",
-                        "booked": false,
-                        "mark": null
-                      },
-                      "mark": 4.4
-                    },
-                    {
-                      "name": "Schär",
-                      "booked": true,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 3.5
-                    },
-                    {
-                      "name": "Burn",
-                      "booked": true,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 3.5
-                    },
-                    {
-                      "name": "Hall",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 4.5
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Joelinton",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Ramsey",
-                        "minute": "75",
-                        "booked": true,
-                        "mark": 1.8
-                      },
-                      "mark": 4.5
-                    },
-                    {
-                      "name": "González",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Steur",
-                        "minute": "64",
-                        "booked": false,
-                        "mark": 3.5
-                      },
-                      "mark": 4.5
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Elanga",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Murphy",
-                        "minute": "76",
-                        "booked": false,
-                        "mark": 3.4
-                      },
-                      "mark": 3.4
-                    },
-                    {
-                      "name": "Willock",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Wissa",
-                        "minute": "64",
-                        "booked": false,
-                        "mark": 2.4
-                      },
-                      "mark": 4.5
-                    },
-                    {
-                      "name": "Barnes",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 3.6
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Osula",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 4.4
-                    }
-                  ]
-                ],
-                "unused": [
-                  "Bamba",
-                  "Botman",
-                  "Thiaw",
-                  "Pope"
-                ]
-              },
-              "next": "Fulham (a)"
-            },
-            "away": {
-              "code": 11,
-              "score": 1,
-              "goals": [
-                "Barry 49"
-              ],
-              "assists": [],
-              "manager": "David Moyes",
-              "lineup": {
-                "formation": "4-2-3-1",
-                "lines": [
-                  [
-                    {
-                      "name": "Pickford",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 7.1
-                    }
-                  ],
-                  [
-                    {
-                      "name": "O'Brien",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 6.1
-                    },
-                    {
-                      "name": "Tarkowski",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 6.7
-                    },
-                    {
-                      "name": "Branthwaite",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Keane",
-                        "minute": "82",
-                        "booked": false,
-                        "mark": null
-                      },
-                      "mark": 7.1
-                    },
-                    {
-                      "name": "Mykolenko",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 6.7
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Armstrong",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 5.1
-                    },
-                    {
-                      "name": "Garner",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 5.6
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Röhl",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 5
-                    },
-                    {
-                      "name": "Dewsbury-Hall",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": null,
-                      "mark": 4.8
-                    },
-                    {
-                      "name": "George",
-                      "booked": true,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Hackney",
-                        "minute": "90+2",
-                        "booked": false,
-                        "mark": null
-                      },
-                      "mark": 5.4
-                    }
-                  ],
-                  [
-                    {
-                      "name": "Barry",
-                      "booked": false,
-                      "sentOff": false,
-                      "replacedBy": {
-                        "name": "Johnson",
-                        "minute": "80",
-                        "booked": true,
-                        "mark": 2.5
-                      },
-                      "mark": 5.9
-                    }
-                  ]
-                ],
-                "unused": [
-                  "Dibling",
-                  "Graham",
-                  "Alcaraz",
-                  "Maitland-Niles",
-                  "Travers",
-                  "Nørgaard"
-                ]
-              },
-              "next": "Coventry City (h)"
-            },
-            "halfTime": {
-              "home": 0,
-              "away": 0
-            },
-            "venue": "St. James' Park",
-            "attendance": 52279,
-            "referee": "John Brooks",
-            "standfirst": "Everton beat Newcastle United 1-0 for their first away win of the season.",
-            "account": "Jake O'Brien headed wide from inside the six-yard box just before the interval, meeting a cross from Kiernan Dewsbury-Hall. Thierno Barry gave Everton the lead just after half-time, his right-footed finish from close range going into the middle of the goal after a set piece. Jacob Ramsey was sent off for a second booking deep into stoppage time, leaving Newcastle with ten men.",
-            "sections": [
-              {
-                "head": "Tarkowski concedes nothing",
-                "pitch": "James Tarkowski was on the pitch from kick-off to the final whistle, and Everton conceded nothing in that time, their defence leaving Newcastle without a goal.",
-                "stake": "Hazza Maguazza's Redempshazza has him on the bench, for six points, and beat Cowthenbeef 42-36."
-              },
-              {
-                "head": "Pickford keeps Newcastle out",
-                "pitch": "Jordan Pickford was in goal for every minute and ended the match with a clean sheet, the one goal of the match arriving at the other end.",
-                "stake": "Hazza Maguazza's Redempshazza has him, for seven points."
-              },
-              {
-                "head": "Barry's fourth league goal",
-                "pitch": "Thierno Barry took three shots in the match, and his goal took his league total for this season to four.",
-                "stake": "The Raccoons has him, for six points, and beat Bayern Bru 51-29."
-              }
-            ],
-            "keyStats": [
-              {
-                "label": "Points",
-                "value": "Pickford 7 (Hazza Maguazza's Redempshazza), Branthwaite 7 (AtleticoTimHortons), O'Brien 6, Mykolenko 6 (AtleticoTimHortons)"
-              },
-              {
-                "label": "Shots",
-                "value": "17 (2 on target) v 16 (5)"
-              },
-              {
-                "label": "xG",
-                "value": "Newcastle 1.30, Everton 2.44"
-              },
-              {
-                "label": "Saves",
-                "value": "Hornícek 4"
-              },
-              {
-                "label": "DefCon",
-                "value": "Branthwaite 1, Garner 1, George 1"
-              },
-              {
-                "label": "Clean sheet, full match",
-                "value": "Pickford, O'Brien, Mykolenko, Tarkowski"
-              },
-              {
-                "label": "Most shots",
-                "value": "Schär 4 (0 on target)"
-              },
-              {
-                "label": "Chances created",
-                "value": "Dewsbury-Hall 3"
-              },
-              {
-                "label": "Top xG",
-                "value": "Barry 1.29, Wissa 0.40, Elanga 0.35"
-              }
-            ],
-            "star": {
-              "name": "Pickford",
-              "club": "Everton",
-              "holder": "Hazza Maguazza's Redempshazza",
-              "mark": 7.1,
-              "did": ""
-            },
-            "rows": [
-              {
-                "minute": "32",
-                "kind": "Booked",
-                "side": "home",
-                "text": "Burn"
-              },
-              {
-                "minute": "49",
-                "kind": "Goal",
-                "side": "away",
-                "text": "Barry"
-              },
-              {
-                "minute": "52",
-                "kind": "Booked",
-                "side": "away",
-                "text": "George"
-              },
-              {
-                "minute": "64",
-                "kind": "Sub",
-                "side": "home",
-                "text": "Wissa for Willock"
-              },
-              {
-                "minute": "64",
-                "kind": "Sub",
-                "side": "home",
-                "text": "Steur for González"
-              },
-              {
-                "minute": "66",
-                "kind": "Post",
-                "side": "home",
-                "text": "Elanga"
-              },
-              {
-                "minute": "75",
-                "kind": "Sub",
-                "side": "home",
-                "text": "Ramsey for Joelinton"
-              },
-              {
-                "minute": "76",
-                "kind": "Sub",
-                "side": "home",
-                "text": "Murphy for Elanga"
-              },
-              {
-                "minute": "80",
-                "kind": "Sub",
-                "side": "away",
-                "text": "Johnson for Barry"
-              },
-              {
-                "minute": "82",
-                "kind": "Sub",
-                "side": "away",
-                "text": "Keane for Branthwaite"
-              },
-              {
-                "minute": "87",
-                "kind": "Sub",
-                "side": "home",
-                "text": "Touré for Dedic"
-              },
-              {
-                "minute": "90+2",
-                "kind": "Sub",
-                "side": "away",
-                "text": "Hackney for George"
-              },
-              {
-                "minute": "90+6",
-                "kind": "Booked",
-                "side": "home",
-                "text": "Ramsey"
-              },
-              {
-                "minute": "90+8",
-                "kind": "Sent off",
-                "side": "home",
-                "text": "Ramsey, second booking"
-              },
-              {
-                "minute": "90+9",
-                "kind": "Booked",
-                "side": "home",
-                "text": "Schär"
-              },
-              {
-                "minute": "90+9",
-                "kind": "Booked",
-                "side": "away",
-                "text": "Johnson"
-              }
-            ],
-            "video": "PU37pz7aYwI"
-          }
-        ]
       }
     }
   ]
