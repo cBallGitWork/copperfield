@@ -4,7 +4,7 @@
   "leagueId": "mqsjd23smsgbiqzr",
   "period": 15,
   "gameweek": 15,
-  "filedAt": "2026-12-11T18:02:27.285Z",
+  "filedAt": "2026-12-12T02:53:27.698Z",
   "expiresAt": "2026-12-12T15:00:00Z",
   "leadsUntil": "2026-12-12T14:45:00.000Z",
   "edition": "The Form Guide",
@@ -13,10 +13,15 @@
   "deck": "Every club's expected starting eleven for the gameweek.",
   "body": "",
   "subjects": [
-    "predicted-xi:gw15:b9e1d65e"
+    "predicted-xi:gw15:e3a7669d"
   ],
   "image": null,
-  "face": null,
+  "face": {
+    "code": 169432,
+    "name": "Oli McBurnie",
+    "clubId": 11,
+    "position": null
+  },
   "ties": [],
   "extras": {
     "lineups": [
@@ -30,65 +35,65 @@
               "name": "David Raya",
               "position": "GK",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Benjamin White",
               "position": "RB",
-              "xMins": 7
+              "xMins": 43
             },
             {
               "name": "Gabriel",
               "position": "CB",
               "owner": "ipnp5y4mmu9j7kop",
-              "xMins": 90
+              "xMins": 86
             },
             {
               "name": "William Saliba",
-              "position": "RCB",
+              "position": "CB",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 4
+              "xMins": 52
             },
             {
               "name": "Riccardo Calafiori",
               "position": "LB",
               "owner": "uexqrijomu8l5asi",
-              "xMins": 77
+              "xMins": 60
             },
             {
               "name": "Bruno G.",
               "position": "DM",
               "owner": "7z8fy0pnmuogbtdw",
-              "xMins": 63
+              "xMins": 55
             },
             {
               "name": "Declan Rice",
               "position": "DM",
               "owner": "qgucu9dgmufwva1x",
-              "xMins": 51
+              "xMins": 69
             },
             {
               "name": "Noni Madueke",
               "position": "RW",
               "owner": "aekx2715mtzgcl3f",
-              "xMins": 80
+              "xMins": 75
             },
             {
               "name": "Martin Ødegaard",
               "position": "AM",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 83
+              "xMins": 70
             },
             {
               "name": "Eberechi Eze",
               "position": "LW",
-              "xMins": 19
+              "xMins": 54
             },
             {
               "name": "Kai Havertz",
               "position": "ST",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 79
+              "xMins": 61
             }
           ],
           "news": [
@@ -96,12 +101,11 @@
               "name": "Bukayo Saka",
               "owner": "ipnp5y4mmu9j7kop",
               "status": "OUT",
-              "note": "Thigh"
+              "note": "Quad"
             },
             {
-              "name": "Martín Zubimendi",
-              "status": "Doubt",
-              "note": "Hamstring"
+              "name": "Mikel Merino",
+              "status": "Doubt"
             }
           ]
         },
@@ -114,65 +118,65 @@
               "name": "Đorđe Petrović",
               "position": "GK",
               "owner": "l5kunst8msgbirdf",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Adam Smith",
               "position": "RB",
-              "xMins": 73
-            },
-            {
-              "name": "James Hill",
-              "position": "CB",
-              "owner": "syjkob6cmuobagfu",
-              "xMins": 90
+              "xMins": 68
             },
             {
               "name": "António Silva",
               "position": "CB",
               "owner": "7z8fy0pnmuogbtdw",
-              "xMins": 81
+              "xMins": 87
+            },
+            {
+              "name": "James Hill",
+              "position": "CB",
+              "owner": "syjkob6cmuobagfu",
+              "xMins": 86
             },
             {
               "name": "Adrien Truffert",
               "position": "LB",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 87
+              "xMins": 86
             },
             {
               "name": "Alex Scott",
               "position": "DM",
               "owner": "l5kunst8msgbirdf",
-              "xMins": 15
+              "xMins": 78
             },
             {
               "name": "Tyler Adams",
               "position": "DM",
-              "xMins": 77
+              "xMins": 86
             },
             {
               "name": "Rayan",
               "position": "RW",
               "owner": "qgucu9dgmufwva1x",
-              "xMins": 87
+              "xMins": 74
             },
             {
               "name": "Justin Kluivert",
               "position": "AM",
               "owner": "ipnp5y4mmu9j7kop",
-              "xMins": 57
+              "xMins": 61
             },
             {
               "name": "Marcus Tavernier",
               "position": "LW",
               "owner": "uexqrijomu8l5asi",
-              "xMins": 75
+              "xMins": 76
             },
             {
               "name": "Francisco Evanilson",
               "position": "ST",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 85
+              "xMins": 78
             }
           ],
           "news": [
@@ -188,7 +192,7 @@
             },
             {
               "name": "Julián Araujo",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Thigh"
             }
           ]
@@ -205,84 +209,86 @@
               "name": "Bart Verbruggen",
               "position": "GK",
               "owner": "7z8fy0pnmuogbtdw",
-              "xMins": 90
+              "xMins": 89
             },
             {
               "name": "Costinha",
               "position": "RB",
-              "xMins": 73
+              "xMins": 83
             },
             {
               "name": "Luka Vušković",
               "position": "CB",
               "owner": "aekx2715mtzgcl3f",
-              "xMins": 84
+              "xMins": 77
             },
             {
               "name": "Pascal Struijk",
               "position": "CB",
-              "xMins": 36
+              "xMins": 89
             },
             {
               "name": "Ferdi Kadıoğlu",
               "position": "RB",
               "owner": "aekx2715mtzgcl3f",
-              "xMins": 22
+              "xMins": 69
             },
             {
               "name": "Pascal Groß",
               "position": "DM",
               "owner": "uexqrijomu8l5asi",
-              "xMins": 79
+              "xMins": 85
             },
             {
               "name": "Yasin Ayari",
               "position": "AM",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 81
+              "xMins": 85
             },
             {
               "name": "Diego Gómez",
               "position": "RW",
               "owner": "7z8fy0pnmuogbtdw",
-              "xMins": 84
+              "xMins": 63
             },
             {
-              "name": "Jack Hinshelwood",
-              "position": "AM",
-              "owner": "l5kunst8msgbirdf",
-              "xMins": 11
+              "name": "Georginio",
+              "position": "ST",
+              "xMins": 32
             },
             {
               "name": "Maxim De Cuyper",
               "position": "LW",
               "owner": "uexqrijomu8l5asi",
-              "xMins": 81
+              "xMins": 67
             },
             {
-              "name": "Georginio",
+              "name": "Charalampos Kostoulas",
               "position": "ST",
-              "xMins": 23
+              "owner": "aekx2715mtzgcl3f",
+              "xMins": 47
             }
           ],
           "news": [
             {
               "name": "Lewis Dunk",
               "owner": "qgucu9dgmufwva1x",
-              "status": "Doubt"
+              "status": "OUT",
+              "note": "Hip"
             },
             {
               "name": "José Andrés",
               "status": "OUT",
-              "note": "Suspended until 20 Dec"
+              "note": "Suspended"
             },
             {
               "name": "Malick Yalcouyé",
-              "status": "OUT"
+              "status": "OUT",
+              "note": "Knee"
             },
             {
               "name": "Zadok Yohanna",
-              "status": "Doubt"
+              "status": "OUT"
             },
             {
               "name": "Matt O'Riley",
@@ -296,8 +302,8 @@
             },
             {
               "name": "Stefanos Tzimas",
-              "status": "OUT",
-              "note": "Lack of match fitness"
+              "status": "Doubt",
+              "note": "Knee"
             },
             {
               "name": "Evan Ferguson",
@@ -315,30 +321,35 @@
               "name": "Jordan Pickford",
               "position": "GK",
               "owner": "ipnp5y4mmu9j7kop",
-              "xMins": 90
+              "xMins": 87
             },
             {
               "name": "Jake O'Brien",
               "position": "RB",
-              "xMins": 73
+              "xMins": 85
             },
             {
               "name": "James Tarkowski",
               "position": "CB",
               "owner": "ipnp5y4mmu9j7kop",
-              "xMins": 90
+              "xMins": 87
             },
             {
               "name": "Jarrad Branthwaite",
               "position": "CB",
               "owner": "uexqrijomu8l5asi",
-              "xMins": 84
+              "xMins": 87
             },
             {
               "name": "Vitalii Mykolenko",
               "position": "LB",
               "owner": "uexqrijomu8l5asi",
-              "xMins": 79
+              "xMins": 87
+            },
+            {
+              "name": "Hayden Hackney",
+              "position": "DM",
+              "xMins": 71
             },
             {
               "name": "James Garner",
@@ -346,38 +357,32 @@
               "xMins": 87
             },
             {
-              "name": "Hayden Hackney",
-              "position": "DM",
-              "xMins": 29
-            },
-            {
               "name": "Merlin Röhl",
               "position": "RB",
-              "xMins": 51
+              "xMins": 63
             },
             {
               "name": "Kiernan Dewsbury-Hall",
               "position": "AM",
               "owner": "l5kunst8msgbirdf",
-              "xMins": 86
+              "xMins": 87
             },
             {
               "name": "Jack Grealish",
               "position": "LW",
-              "xMins": 37
+              "xMins": 83
             },
             {
               "name": "Thierno Barry",
               "position": "ST",
               "owner": "l5kunst8msgbirdf",
-              "xMins": 85
+              "xMins": 86
             }
           ],
           "news": [
             {
               "name": "Christian Nørgaard",
-              "status": "OUT",
-              "note": "Achilles"
+              "status": "OUT"
             }
           ]
         },
@@ -392,80 +397,71 @@
             {
               "name": "Carl Rushworth",
               "position": "GK",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Milan van Ewijk",
               "position": "RB",
-              "xMins": 90
+              "xMins": 86
             },
             {
               "name": "Bobby Thomas",
               "position": "CB",
-              "xMins": 86
+              "xMins": 85
             },
             {
               "name": "Ethan Pinnock",
               "position": "CB",
-              "xMins": 89
+              "xMins": 85
             },
             {
               "name": "Stephen Mfuni",
               "position": "CB",
-              "xMins": 26
+              "xMins": 83
             },
             {
               "name": "Matt Grimes",
               "position": "DM",
-              "xMins": 46
+              "xMins": 59
             },
             {
               "name": "Victor Torp",
               "position": "DM",
-              "xMins": 52
+              "xMins": 51
             },
             {
               "name": "Tatsuhiro Sakamoto",
               "position": "RW",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 69
+              "xMins": 79
             },
             {
               "name": "Jack Rudoni",
               "position": "AM",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 82
+              "xMins": 83
             },
             {
               "name": "Yann Gboho",
               "position": "LW",
-              "xMins": 51
+              "xMins": 30
             },
             {
               "name": "Brandon Thomas-Asante",
               "position": "LW",
               "owner": "ipnp5y4mmu9j7kop",
-              "xMins": 28
+              "xMins": 58
             }
           ],
           "news": [
-            {
-              "name": "Caleb Yirenkyi",
-              "status": "Doubt"
-            },
             {
               "name": "Taiwo Awoniyi",
               "status": "OUT",
               "note": "Ankle"
             },
             {
-              "name": "Aurèle Amenda",
-              "status": "OUT",
-              "note": "Calf"
-            },
-            {
               "name": "Luke Woolfenden",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Knee"
             },
             {
@@ -476,7 +472,7 @@
             {
               "name": "Haji Wright",
               "status": "OUT",
-              "note": "Lack of match fitness"
+              "note": "Quad"
             }
           ]
         },
@@ -489,76 +485,65 @@
               "name": "Zion Suzuki",
               "position": "GK",
               "owner": "qgucu9dgmufwva1x",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Matty Cash",
               "position": "RB",
-              "xMins": 82
-            },
-            {
-              "name": "Pau",
-              "position": "CB",
-              "xMins": 76
+              "xMins": 77
             },
             {
               "name": "Victor Lindelöf",
               "position": "CB",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 90
+              "xMins": 84
+            },
+            {
+              "name": "Pau",
+              "position": "CB",
+              "xMins": 84
             },
             {
               "name": "Ian Maatsen",
               "position": "LB",
               "owner": "uexqrijomu8l5asi",
-              "xMins": 87
-            },
-            {
-              "name": "Joao Gomes",
-              "position": "DM",
-              "owner": "uexqrijomu8l5asi",
-              "xMins": 57
+              "xMins": 85
             },
             {
               "name": "Boubacar Kamara",
               "position": "DM",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 88
+              "xMins": 78
+            },
+            {
+              "name": "Joao Gomes",
+              "position": "DM",
+              "owner": "uexqrijomu8l5asi",
+              "xMins": 56
             },
             {
               "name": "Alysson",
               "position": "RW",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 61
+              "xMins": 37
             },
             {
               "name": "Emiliano Buendía",
               "position": "AM",
               "owner": "qgucu9dgmufwva1x",
-              "xMins": 7
+              "xMins": 63
             },
             {
               "name": "Johan Manzambi",
               "position": "LW",
               "owner": "7z8fy0pnmuogbtdw",
-              "xMins": 73
+              "xMins": 59
             },
             {
               "name": "Nicolas Jackson",
               "position": "ST",
               "owner": "aekx2715mtzgcl3f",
-              "xMins": 84
-            }
-          ],
-          "news": [
-            {
-              "name": "Matteo Ruggeri",
-              "status": "Doubt"
-            },
-            {
-              "name": "Amadou Onana",
-              "status": "OUT",
-              "note": "Knee"
+              "xMins": 69
             }
           ]
         },
@@ -573,17 +558,17 @@
             {
               "name": "Dean Henderson",
               "position": "GK",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Jaydee Canvot",
               "position": "CB",
-              "xMins": 50
+              "xMins": 88
             },
             {
               "name": "Chris Richards",
               "position": "CB",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Axel Disasi",
@@ -593,40 +578,40 @@
             {
               "name": "Oscar Mingueza",
               "position": "RW",
-              "xMins": 27
-            },
-            {
-              "name": "Adam Wharton",
-              "position": "DM",
-              "xMins": 89
+              "xMins": 42
             },
             {
               "name": "Daichi Kamada",
               "position": "AM",
               "owner": "qgucu9dgmufwva1x",
-              "xMins": 86
+              "xMins": 87
+            },
+            {
+              "name": "Adam Wharton",
+              "position": "DM",
+              "xMins": 88
             },
             {
               "name": "Ben Chilwell",
-              "position": "LWB",
+              "position": "CM",
               "status": "Doubt",
-              "xMins": 1
-            },
-            {
-              "name": "Yeremy",
-              "position": "AM",
-              "xMins": 69
+              "xMins": 49
             },
             {
               "name": "Dwight McNeil",
               "position": "AM",
-              "xMins": 14
+              "xMins": 40
+            },
+            {
+              "name": "Yeremy",
+              "position": "AM",
+              "xMins": 58
             },
             {
               "name": "Jean-Philippe Mateta",
               "position": "CF",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 11
+              "xMins": 57
             }
           ],
           "news": [
@@ -661,64 +646,68 @@
             {
               "name": "Senne Lammens",
               "position": "GK",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Diogo Dalot",
               "position": "RB",
-              "xMins": 86
+              "xMins": 77
             },
             {
               "name": "Matthijs de Ligt",
               "position": "CB",
-              "xMins": 0
+              "xMins": 19
             },
             {
               "name": "Harry Maguire",
               "position": "CB",
-              "xMins": 82
+              "xMins": 88
             },
             {
               "name": "Luke Shaw",
               "position": "LB",
-              "xMins": 77
+              "xMins": 64
+            },
+            {
+              "name": "Andrey Santos",
+              "position": "DM",
+              "xMins": 17
             },
             {
               "name": "Youri Tielemans",
               "position": "DM",
-              "xMins": 54
-            },
-            {
-              "name": "Kobbie Mainoo",
-              "position": "DM",
-              "status": "Doubt",
-              "xMins": 86
+              "xMins": 59
             },
             {
               "name": "Bryan Mbeumo",
               "position": "RW",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 39
+              "xMins": 88
             },
             {
               "name": "Bruno Fernandes",
               "position": "AM",
               "owner": "aekx2715mtzgcl3f",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Mason Mount",
               "position": "LW",
-              "xMins": 14
+              "xMins": 73
             },
             {
               "name": "Matheus Cunha",
               "position": "ST",
               "owner": "qgucu9dgmufwva1x",
-              "xMins": 50
+              "xMins": 64
             }
           ],
           "news": [
+            {
+              "name": "Kobbie Mainoo",
+              "status": "Doubt",
+              "note": "Illness"
+            },
             {
               "name": "Lisandro Martínez",
               "status": "OUT"
@@ -741,7 +730,7 @@
             {
               "name": "Benjamin Sesko",
               "status": "OUT",
-              "note": "Shin"
+              "note": "Calf"
             },
             {
               "name": "Manuel Ugarte",
@@ -761,67 +750,68 @@
             {
               "name": "Bernd Leno",
               "position": "GK",
-              "xMins": 90
+              "xMins": 89
             },
             {
               "name": "Kenny Tete",
               "position": "RB",
-              "xMins": 62
+              "xMins": 56
             },
             {
               "name": "David Affengruber",
               "position": "CB",
-              "xMins": 89
+              "xMins": 87
             },
             {
-              "name": "Jorge Cuenca",
+              "name": "Joachim Andersen",
               "position": "CB",
-              "xMins": 0
+              "status": "Doubt",
+              "xMins": 31
             },
             {
               "name": "Antonee Robinson",
               "position": "LB",
               "owner": "uexqrijomu8l5asi",
-              "xMins": 65
+              "xMins": 89
             },
             {
               "name": "Shea Charles",
               "position": "DM",
-              "xMins": 83
+              "xMins": 87
             },
             {
               "name": "Sander Berge",
               "position": "DM",
-              "xMins": 88
+              "xMins": 87
             },
             {
               "name": "Kevin",
               "position": "LW",
-              "xMins": 1
+              "xMins": 32
             },
             {
               "name": "Alex Iwobi",
               "position": "LW",
               "owner": "syjkob6cmuobagfu",
-              "xMins": 78
+              "xMins": 77
             },
             {
               "name": "César Palacios",
               "position": "LW",
-              "xMins": 18
+              "xMins": 44
             },
             {
               "name": "Rodrigo Muniz",
-              "position": "LW",
+              "position": "CF",
               "owner": "aekx2715mtzgcl3f",
-              "xMins": 45
+              "xMins": 81
             }
           ],
           "news": [
             {
               "name": "Calvin Bassey",
               "status": "OUT",
-              "note": "Suspended until 19 Dec"
+              "note": "Suspended"
             },
             {
               "name": "Josh King",
@@ -835,21 +825,17 @@
             },
             {
               "name": "Ryan Sessegnon",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Thigh"
             },
             {
               "name": "Hugo Larsson",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Muscular"
             },
             {
-              "name": "Joachim Andersen",
-              "status": "Doubt"
-            },
-            {
               "name": "Emile Smith Rowe",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Hip"
             },
             {
@@ -868,7 +854,7 @@
               "name": "Caoimhín Kelleher",
               "position": "GK",
               "owner": "syjkob6cmuobagfu",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Michael Kayode",
@@ -879,52 +865,52 @@
             {
               "name": "Sepp van den Berg",
               "position": "CB",
-              "xMins": 82
+              "xMins": 83
             },
             {
               "name": "Kristoffer Ajer",
               "position": "CB",
               "owner": "qgucu9dgmufwva1x",
-              "xMins": 87
+              "xMins": 89
             },
             {
               "name": "Keane Lewis-Potter",
               "position": "LB",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 76
-            },
-            {
-              "name": "Mamadou Sangaré",
-              "position": "DM",
-              "xMins": 64
+              "xMins": 58
             },
             {
               "name": "Vitaly Janelt",
               "position": "DM",
               "owner": "ipnp5y4mmu9j7kop",
-              "xMins": 80
+              "xMins": 88
+            },
+            {
+              "name": "Mamadou Sangaré",
+              "position": "DM",
+              "xMins": 55
             },
             {
               "name": "Jaidon Anthony",
               "position": "RW",
-              "xMins": 53
+              "xMins": 57
             },
             {
               "name": "Mikkel Damsgaard",
               "position": "AM",
-              "xMins": 47
+              "xMins": 72
             },
             {
               "name": "Dango Ouattara",
               "position": "RW",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 60
+              "xMins": 52
             },
             {
               "name": "Igor Thiago",
               "position": "ST",
               "owner": "aekx2715mtzgcl3f",
-              "xMins": 81
+              "xMins": 90
             }
           ],
           "news": [
@@ -946,21 +932,17 @@
             {
               "name": "Callum Wilson",
               "status": "OUT",
-              "note": "Ankle"
+              "note": "Hamstring"
             },
             {
               "name": "Rico Henry",
-              "status": "Doubt",
-              "note": "Hip"
+              "status": "OUT",
+              "note": "Hip and quad"
             },
             {
               "name": "Antoni Milambo",
               "status": "OUT",
-              "note": "Lack of match fitness"
-            },
-            {
-              "name": "Kaye Furo",
-              "status": "Doubt"
+              "note": "Knee"
             }
           ]
         },
@@ -976,60 +958,60 @@
               "name": "Konstantinos Tzolakis",
               "position": "GK",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Brooke Norton-Cuffy",
               "position": "LB",
-              "xMins": 39
-            },
-            {
-              "name": "Nobel Mendy",
-              "position": "CB",
-              "xMins": 77
+              "xMins": 51
             },
             {
               "name": "Semi Ajayi",
               "position": "CB",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 87
+              "xMins": 85
             },
             {
               "name": "John Egan",
               "position": "CB",
-              "xMins": 83
+              "xMins": 86
+            },
+            {
+              "name": "Nobel Mendy",
+              "position": "CB",
+              "xMins": 81
             },
             {
               "name": "Ryan Giles",
               "position": "LB",
-              "xMins": 51
+              "xMins": 74
             },
             {
               "name": "Mohamed Belloumi",
               "position": "RM",
               "owner": "syjkob6cmuobagfu",
-              "xMins": 83
+              "xMins": 80
             },
             {
-              "name": "Matt Crooks",
-              "position": "CM",
-              "xMins": 33
+              "name": "Lucas Gourna-Douath",
+              "position": "DM",
+              "xMins": 35
             },
             {
               "name": "Regan Slater",
               "position": "CM",
-              "xMins": 84
+              "xMins": 77
             },
             {
               "name": "Sorba Thomas",
               "position": "LM",
-              "xMins": 39
+              "xMins": 55
             },
             {
               "name": "Oli McBurnie",
               "position": "ST",
               "owner": "qgucu9dgmufwva1x",
-              "xMins": 80
+              "xMins": 84
             }
           ],
           "news": [
@@ -1082,62 +1064,62 @@
             {
               "name": "Antonín Kinský",
               "position": "GK",
-              "xMins": 90
+              "xMins": 87
             },
             {
               "name": "Pedro Porro",
               "position": "RB",
-              "xMins": 11
-            },
-            {
-              "name": "Micky van de Ven",
-              "position": "CB",
-              "xMins": 80
+              "xMins": 41
             },
             {
               "name": "Jan van Hecke",
               "position": "CB",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 90
+              "xMins": 81
+            },
+            {
+              "name": "Micky van de Ven",
+              "position": "CB",
+              "xMins": 83
             },
             {
               "name": "Andrew Robertson",
               "position": "LB",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 79
-            },
-            {
-              "name": "Rodrigo Bentancur",
-              "position": "DM",
-              "xMins": 37
+              "xMins": 78
             },
             {
               "name": "Sandro Tonali",
               "position": "DM",
               "owner": "uexqrijomu8l5asi",
-              "xMins": 89
+              "xMins": 77
+            },
+            {
+              "name": "Rodrigo Bentancur",
+              "position": "DM",
+              "xMins": 61
             },
             {
               "name": "Mohammed Kudus",
               "position": "RW",
               "owner": "aekx2715mtzgcl3f",
-              "xMins": 78
+              "xMins": 72
             },
             {
               "name": "James Maddison",
               "position": "AM",
-              "xMins": 40
+              "xMins": 31
             },
             {
               "name": "Luca Williams-Barnett",
               "position": "LW",
-              "xMins": 11
+              "xMins": 33
             },
             {
               "name": "Solanke",
               "position": "ST",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 68
+              "xMins": 76
             }
           ],
           "news": [
@@ -1148,7 +1130,7 @@
             {
               "name": "Sávio",
               "status": "OUT",
-              "note": "Hamstring"
+              "note": "Muscle"
             },
             {
               "name": "Mykhailo Mudryk",
@@ -1178,58 +1160,58 @@
             {
               "name": "Christian Walton",
               "position": "GK",
-              "xMins": 90
+              "xMins": 87
             },
             {
               "name": "Abdoul Ouattara",
               "position": "RB",
-              "xMins": 83
+              "xMins": 84
             },
             {
               "name": "Issa Diop",
               "position": "CB",
-              "xMins": 88
+              "xMins": 85
             },
             {
               "name": "Dara O'Shea",
               "position": "CB",
-              "xMins": 90
+              "xMins": 86
             },
             {
               "name": "Leif Davis",
               "position": "LB",
-              "xMins": 89
+              "xMins": 86
             },
             {
               "name": "Florentino",
               "position": "DM",
-              "xMins": 25
+              "xMins": 58
             },
             {
               "name": "Saša Lukić",
               "position": "DM",
-              "xMins": 81
+              "xMins": 73
             },
             {
               "name": "Abdul Fatawu",
               "position": "RW",
-              "xMins": 60
+              "xMins": 56
             },
             {
               "name": "Julio Enciso",
               "position": "AM",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 81
+              "xMins": 71
             },
             {
               "name": "Jaden Philogene",
               "position": "LW",
-              "xMins": 31
+              "xMins": 30
             },
             {
               "name": "Emersonn",
               "position": "ST",
-              "xMins": 69
+              "xMins": 51
             }
           ],
           "news": [
@@ -1240,7 +1222,7 @@
             },
             {
               "name": "Darnell Furlong",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Knee"
             }
           ]
@@ -1253,62 +1235,62 @@
             {
               "name": "Lukás Hornícek",
               "position": "GK",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Lewis Miley",
               "position": "DM",
-              "xMins": 59
+              "xMins": 72
             },
             {
               "name": "Dan Burn",
               "position": "CB",
               "owner": "l5kunst8msgbirdf",
-              "xMins": 86
+              "xMins": 82
             },
             {
               "name": "Malick Thiaw",
               "position": "CB",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 79
+              "xMins": 83
             },
             {
               "name": "Lewis Hall",
               "position": "LB",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 90
+              "xMins": 85
             },
             {
               "name": "Nico González",
               "position": "DM",
-              "xMins": 33
+              "xMins": 52
             },
             {
               "name": "Jacob Ramsey",
-              "position": "CM",
-              "xMins": 55
+              "position": "DM",
+              "xMins": 68
             },
             {
               "name": "Anthony Elanga",
               "position": "RW",
               "owner": "l5kunst8msgbirdf",
-              "xMins": 60
+              "xMins": 57
             },
             {
               "name": "Joe Willock",
               "position": "AM",
-              "xMins": 69
+              "xMins": 49
             },
             {
               "name": "Harvey Barnes",
               "position": "LW",
               "owner": "syjkob6cmuobagfu",
-              "xMins": 88
+              "xMins": 84
             },
             {
-              "name": "William Osula",
-              "position": "ST",
-              "xMins": 75
+              "name": "Matias Fernandez-Pardo",
+              "position": "AM",
+              "xMins": 16
             }
           ],
           "news": [
@@ -1319,7 +1301,7 @@
             },
             {
               "name": "Yoane Wissa",
-              "status": "Doubt"
+              "status": "OUT"
             },
             {
               "name": "Sean Steur",
@@ -1350,66 +1332,66 @@
               "name": "Alisson Becker",
               "position": "GK",
               "owner": "aekx2715mtzgcl3f",
-              "xMins": 90
+              "xMins": 87
             },
             {
               "name": "Ronald Araujo",
               "position": "RB",
               "owner": "aekx2715mtzgcl3f",
-              "xMins": 46
-            },
-            {
-              "name": "Jeremy Jacquet",
-              "position": "CB",
-              "owner": "aekx2715mtzgcl3f",
-              "xMins": 90
+              "xMins": 79
             },
             {
               "name": "Virgil",
               "position": "CB",
               "owner": "syjkob6cmuobagfu",
               "status": "Doubt",
-              "xMins": 88
+              "xMins": 60
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "position": "CB",
+              "owner": "aekx2715mtzgcl3f",
+              "xMins": 89
             },
             {
               "name": "Milos Kerkez",
               "position": "LB",
               "owner": "l5kunst8msgbirdf",
-              "xMins": 86
-            },
-            {
-              "name": "Trey Nyoni",
-              "position": "CM",
-              "xMins": 20
+              "xMins": 90
             },
             {
               "name": "Dominik Szoboszlai",
               "position": "DM",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 79
+              "xMins": 90
+            },
+            {
+              "name": "Trey Nyoni",
+              "position": "CM",
+              "xMins": 41
             },
             {
               "name": "Victor Munoz",
               "position": "RW",
               "owner": "aekx2715mtzgcl3f",
-              "xMins": 14
+              "xMins": 51
             },
             {
               "name": "Florian Wirtz",
               "position": "AM",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 79
+              "xMins": 86
             },
             {
               "name": "Rio Ngumoha",
               "position": "LW",
-              "xMins": 32
+              "xMins": 43
             },
             {
               "name": "Alexander Isak",
               "position": "ST",
               "owner": "syjkob6cmuobagfu",
-              "xMins": 84
+              "xMins": 76
             }
           ],
           "news": [
@@ -1427,8 +1409,8 @@
             },
             {
               "name": "Ryan Gravenberch",
-              "status": "Doubt",
-              "note": "Foot"
+              "status": "OUT",
+              "note": "Heel"
             },
             {
               "name": "Vitezslav Jaros",
@@ -1447,8 +1429,7 @@
             },
             {
               "name": "Hugo Ekitiké",
-              "status": "OUT",
-              "note": "Achilles"
+              "status": "OUT"
             }
           ]
         },
@@ -1461,78 +1442,82 @@
               "name": "James Trafford",
               "position": "GK",
               "owner": "uexqrijomu8l5asi",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Tarik Muharemović",
               "position": "CB",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 90
+              "xMins": 87
             },
             {
               "name": "James Justin",
               "position": "CB",
               "owner": "ipnp5y4mmu9j7kop",
-              "xMins": 88
+              "xMins": 72
             },
             {
               "name": "Nico Elvedi",
               "position": "CB",
               "owner": "7z8fy0pnmuogbtdw",
-              "xMins": 88
+              "xMins": 87
             },
             {
               "name": "Jayden Bogle",
               "position": "RWB",
               "owner": "ipnp5y4mmu9j7kop",
-              "xMins": 59
-            },
-            {
-              "name": "Tanaka",
-              "position": "CM",
-              "xMins": 75
+              "xMins": 82
             },
             {
               "name": "Ethan Ampadu",
               "position": "DM",
               "owner": "syjkob6cmuobagfu",
-              "xMins": 81
+              "xMins": 87
+            },
+            {
+              "name": "Tanaka",
+              "position": "CM",
+              "xMins": 60
             },
             {
               "name": "Gabriel Gudmundsson",
               "position": "LWB",
               "owner": "7z8fy0pnmuogbtdw",
-              "xMins": 80
+              "xMins": 67
             },
             {
-              "name": "Anton Stach",
-              "position": "CM",
-              "status": "Doubt",
-              "xMins": 56
+              "name": "Sean Longstaff",
+              "position": "AM",
+              "xMins": 52
             },
             {
-              "name": "Noah Okafor",
+              "name": "Lukas Nmecha",
               "position": "AM",
               "status": "Doubt",
-              "xMins": 11
+              "xMins": 18
             },
             {
               "name": "Dominic Calvert-Lewin",
               "position": "CF",
               "owner": "7z8fy0pnmuogbtdw",
-              "xMins": 85
+              "xMins": 86
             }
           ],
           "news": [
             {
+              "name": "Anton Stach",
+              "status": "Doubt",
+              "note": "Hip"
+            },
+            {
+              "name": "Noah Okafor",
+              "status": "OUT",
+              "note": "Adductor"
+            },
+            {
               "name": "Brenden Aaronson",
               "status": "OUT",
               "note": "Foot"
-            },
-            {
-              "name": "Lukas Nmecha",
-              "status": "Doubt",
-              "note": "Illness"
             },
             {
               "name": "Daniel James",
@@ -1558,67 +1543,67 @@
               "name": "Gianluigi Donnarumma",
               "position": "GK",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Matheus N.",
               "position": "RB",
               "owner": "l5kunst8msgbirdf",
-              "xMins": 46
+              "xMins": 83
             },
             {
               "name": "Rúben",
               "position": "CB",
               "owner": "syjkob6cmuobagfu",
-              "xMins": 64
+              "xMins": 89
             },
             {
               "name": "Marc Guéhi",
               "position": "CB",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 79
+              "xMins": 83
             },
             {
               "name": "Joško Gvardiol",
               "position": "LB",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 76
-            },
-            {
-              "name": "Elliot Anderson",
-              "position": "DM",
-              "owner": "syjkob6cmuobagfu",
-              "xMins": 90
+              "xMins": 58
             },
             {
               "name": "Ayyoub Bouaddi",
               "position": "DM",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 60
+              "xMins": 46
+            },
+            {
+              "name": "Elliot Anderson",
+              "position": "DM",
+              "owner": "syjkob6cmuobagfu",
+              "xMins": 85
             },
             {
               "name": "Antoine Semenyo",
               "position": "LW",
               "owner": "uexqrijomu8l5asi",
-              "xMins": 7
+              "xMins": 80
             },
             {
               "name": "Enzo",
               "position": "CM",
               "owner": "ipnp5y4mmu9j7kop",
-              "xMins": 77
+              "xMins": 57
             },
             {
               "name": "Jérémy Doku",
               "position": "LW",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 82
+              "xMins": 55
             },
             {
               "name": "Erling Haaland",
               "position": "ST",
               "owner": "l5kunst8msgbirdf",
-              "xMins": 89
+              "xMins": 84
             }
           ],
           "news": [
@@ -1637,78 +1622,74 @@
               "name": "Emiliano Martínez",
               "position": "GK",
               "owner": "qgucu9dgmufwva1x",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Marco Palestra",
-              "position": "LB",
-              "xMins": 8
-            },
-            {
-              "name": "Josh Acheampong",
-              "position": "CB",
-              "xMins": 83
+              "position": "RB",
+              "xMins": 20
             },
             {
               "name": "Levi Colwill",
               "position": "CB",
               "owner": "l5kunst8msgbirdf",
+              "xMins": 81
+            },
+            {
+              "name": "Josh Acheampong",
+              "position": "CB",
               "xMins": 69
             },
             {
               "name": "Pep Chavarría",
               "position": "LB",
-              "xMins": 79
-            },
-            {
-              "name": "Roméo Lavia",
-              "position": "DM",
-              "xMins": 31
+              "xMins": 76
             },
             {
               "name": "Moisés Caicedo",
               "position": "DM",
               "owner": "l5kunst8msgbirdf",
-              "xMins": 77
+              "xMins": 85
+            },
+            {
+              "name": "Roméo Lavia",
+              "position": "DM",
+              "xMins": 63
             },
             {
               "name": "Cole Palmer",
               "position": "AM",
               "owner": "l5kunst8msgbirdf",
-              "xMins": 89
+              "xMins": 86
             },
             {
               "name": "Morgan Rogers",
               "position": "AM",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 87
+              "xMins": 85
             },
             {
               "name": "Pedro Neto",
               "position": "RWB",
               "owner": "kpj0z744muh1qwtd",
-              "xMins": 74
+              "xMins": 71
             },
             {
               "name": "Emmanuel Emegha",
               "position": "ST",
-              "xMins": 22
+              "xMins": 50
             }
           ],
           "news": [
             {
-              "name": "Maxence Lacroix",
-              "status": "Doubt"
-            },
-            {
               "name": "João Pedro",
               "owner": "7z8fy0pnmuogbtdw",
-              "status": "Doubt",
-              "note": "Thigh"
+              "status": "OUT",
+              "note": "Quad"
             },
             {
               "name": "Jorrel Hato",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Back"
             },
             {
@@ -1735,21 +1716,21 @@
               "name": "Robin Roefs",
               "position": "GK",
               "owner": "0g0j5mkomuqqwsbu",
-              "xMins": 90
+              "xMins": 89
             },
             {
               "name": "Nordi Mukiele",
               "position": "CB",
               "owner": "syjkob6cmuobagfu",
-              "xMins": 85
-            },
-            {
-              "name": "Kevin Danso",
-              "position": "CB",
-              "xMins": 11
+              "xMins": 84
             },
             {
               "name": "Luke O'Nien",
+              "position": "CB",
+              "xMins": 83
+            },
+            {
+              "name": "Kevin Danso",
               "position": "CB",
               "xMins": 87
             },
@@ -1757,61 +1738,65 @@
               "name": "Reinildo",
               "position": "LB",
               "status": "Doubt",
-              "xMins": 88
+              "xMins": 82
             },
             {
               "name": "Jules Ahoka",
               "position": "DM",
-              "xMins": 31
-            },
-            {
-              "name": "Noah Sadiki",
-              "position": "DM",
-              "status": "Doubt",
               "xMins": 84
             },
             {
               "name": "Trai Hume",
               "position": "RW",
-              "xMins": 85
+              "xMins": 84
+            },
+            {
+              "name": "Nilson Angulo",
+              "position": "LW",
+              "xMins": 22
             },
             {
               "name": "Chris Rigg",
-              "position": "RW",
-              "xMins": 17
+              "position": "AM",
+              "xMins": 52
             },
             {
               "name": "Chemsdine Talbi",
               "position": "LW",
-              "xMins": 66
+              "xMins": 49
             },
             {
               "name": "Wilson Isidor",
               "position": "ST",
-              "xMins": 34
+              "xMins": 69
             }
           ],
           "news": [
             {
+              "name": "Noah Sadiki",
+              "status": "Doubt",
+              "note": "Recurring"
+            },
+            {
               "name": "Enzo Fée",
               "owner": "syjkob6cmuobagfu",
-              "status": "Doubt",
-              "note": "Knee"
+              "status": "OUT",
+              "note": "Muscle"
             },
             {
               "name": "Granit Xhaka",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Calf"
             },
             {
               "name": "Thomas Meunier",
               "status": "OUT",
-              "note": "Suspended until 20 Dec"
+              "note": "Suspended"
             },
             {
               "name": "Brian Brobbey",
               "status": "Doubt",
-              "note": "Muscular"
+              "note": "Thigh"
             },
             {
               "name": "Daniel Ballard",
@@ -1820,13 +1805,13 @@
             },
             {
               "name": "Omar Alderete",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Illness"
             },
             {
               "name": "Habib Diarra",
               "status": "Doubt",
-              "note": "Muscular"
+              "note": "Muscle"
             },
             {
               "name": "Romaine Mundle",
@@ -1843,63 +1828,63 @@
             {
               "name": "Matz Sels",
               "position": "GK",
-              "xMins": 90
+              "xMins": 88
             },
             {
               "name": "Jair Cunha",
               "position": "CB",
-              "xMins": 89
+              "xMins": 85
             },
             {
               "name": "Murillo",
               "position": "CB",
-              "xMins": 81
+              "xMins": 87
             },
             {
               "name": "Nikola Milenković",
               "position": "CB",
-              "xMins": 87
+              "xMins": 61
             },
             {
               "name": "Daniel Muñoz",
               "position": "RWB",
               "owner": "7z8fy0pnmuogbtdw",
-              "xMins": 83
+              "xMins": 84
             },
             {
               "name": "Xaver Schlager",
               "position": "DM",
               "owner": "ipnp5y4mmu9j7kop",
-              "xMins": 80
+              "xMins": 85
             },
             {
               "name": "Ryan Yates",
               "position": "DM",
-              "xMins": 6
+              "xMins": 24
             },
             {
               "name": "Neco Williams",
               "position": "LWB",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 87
+              "xMins": 85
             },
             {
               "name": "Morgan Gibbs-White",
               "position": "AM",
               "owner": "7to6xosimu8hyyw5",
-              "xMins": 90
+              "xMins": 86
             },
             {
               "name": "Igor Jesus",
               "position": "CF",
               "owner": "uexqrijomu8l5asi",
               "status": "Doubt",
-              "xMins": 40
+              "xMins": 74
             },
             {
               "name": "Liam Delap",
               "position": "CF",
-              "xMins": 74
+              "xMins": 70
             }
           ],
           "news": [
@@ -1911,11 +1896,11 @@
             {
               "name": "Nicolás Domínguez",
               "status": "OUT",
-              "note": "Muscular"
+              "note": "Muscle"
             },
             {
               "name": "Nicolò Savona",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Knee"
             }
           ]
