@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:36:41.183Z",
+  "updatedAt": "2026-12-13T22:48:56.030Z",
   "stories": [
     {
       "slug": "gw5-presser-2026-09-18",
@@ -6922,6 +6922,2218 @@
               ]
             },
             "kickoff": "2026-10-10T14:00:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "gw15-prem-report-2026-12-13",
+      "kind": "match-report",
+      "leagueId": "mqsjd23smsgbiqzr",
+      "period": 15,
+      "gameweek": 15,
+      "filedAt": "2026-12-13T22:48:56.030Z",
+      "expiresAt": null,
+      "edition": "Sunday Prem Report",
+      "byline": "The Back Page",
+      "headline": "Coventry sent to Coventry",
+      "deck": "Aston Villa won 6-0 at Coventry City",
+      "body": "",
+      "subjects": [
+        "match-report:gw15:2026-12-13"
+      ],
+      "image": null,
+      "face": {
+        "code": 517052,
+        "name": "N.Jackson",
+        "clubId": 2,
+        "position": null
+      },
+      "ties": [],
+      "extras": {
+        "reports": [
+          {
+            "fixtureCode": 2645337,
+            "kickoff": "2026-12-13T16:30:00Z",
+            "home": {
+              "code": 9,
+              "score": 0,
+              "goals": [],
+              "assists": [],
+              "manager": "Frank Lampard",
+              "lineup": {
+                "formation": "3-4-2-1",
+                "lines": [
+                  [
+                    {
+                      "name": "Rushworth",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 2.3
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Thomas",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 3.5
+                    },
+                    {
+                      "name": "Pinnock",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 1.8
+                    },
+                    {
+                      "name": "Mfuni",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": null
+                    }
+                  ],
+                  [
+                    {
+                      "name": "van Ewijk",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 1.8
+                    },
+                    {
+                      "name": "Torp",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Yirenkyi",
+                        "minute": "73",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 5.1
+                    },
+                    {
+                      "name": "Hamer",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.4
+                    },
+                    {
+                      "name": "Dasilva",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Mason-Clark",
+                        "minute": "65",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 3.4
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Sakamoto",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Gboho",
+                        "minute": "73",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 4.1
+                    },
+                    {
+                      "name": "Rudoni",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.4
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Thomas-Asante",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Cherif",
+                        "minute": "73",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 4.5
+                    }
+                  ]
+                ],
+                "unused": [
+                  "Latibeaudiere",
+                  "Amenda",
+                  "Bentley",
+                  "Grimes",
+                  "Onyeka"
+                ]
+              },
+              "next": "AFC Bournemouth (a)"
+            },
+            "away": {
+              "code": 7,
+              "score": 6,
+              "goals": [
+                "Jackson 13",
+                "Manzambi 18",
+                "Jackson 49",
+                "Alysson 78",
+                "Alysson 80",
+                "Jackson 89"
+              ],
+              "assists": [
+                "McGinn 13",
+                "Manzambi 49",
+                "Buendía 89"
+              ],
+              "manager": "Unai Emery",
+              "lineup": {
+                "formation": "4-2-3-1",
+                "lines": [
+                  [
+                    {
+                      "name": "Suzuki",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 6.9
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Harwood-Bellis",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 6.4
+                    },
+                    {
+                      "name": "Lindelöf",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Cash",
+                        "minute": "57",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 2.1
+                    },
+                    {
+                      "name": "Mings",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Torres",
+                        "minute": "75",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 6.2
+                    },
+                    {
+                      "name": "Maatsen",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 7.3
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Kamara",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 6.1
+                    },
+                    {
+                      "name": "Goretzka",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Gomes",
+                        "minute": "07",
+                        "booked": false,
+                        "mark": 6.5
+                      },
+                      "mark": null
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Mbaye",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Alysson",
+                        "minute": "75",
+                        "booked": false,
+                        "mark": 7.1
+                      },
+                      "mark": null
+                    },
+                    {
+                      "name": "McGinn",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 6.9
+                    },
+                    {
+                      "name": "Manzambi",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Buendía",
+                        "minute": "56",
+                        "booked": false,
+                        "mark": 5.3
+                      },
+                      "mark": 7.9
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Jackson",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 9.4
+                    }
+                  ]
+                ],
+                "unused": [
+                  "Barkley",
+                  "Bizot",
+                  "Madjo",
+                  "Wan-Bissaka"
+                ]
+              },
+              "next": "Chelsea (a)"
+            },
+            "halfTime": {
+              "home": 0,
+              "away": 2
+            },
+            "venue": "Coventry Building Society Arena",
+            "attendance": 31572,
+            "referee": "Jarred Gillett",
+            "standfirst": "Aston Villa won 6-0 at Coventry City, two goals in five early minutes setting them on their way.",
+            "account": "Villa lost Leon Goretzka to injury after seven minutes. Nicolas Jackson met John McGinn's through ball to put them ahead after 13 minutes, scoring from outside the box. Johan Manzambi doubled the lead from a corner after 18 minutes. A video review then ruled out a goal by Ibrahim Mbaye after 31 minutes.\nJackson struck again just after half-time, a close-range finish from Manzambi's pass. Victor Lindelöf went off injured after 57 minutes. Alysson, on for Mbaye, scored on the break after 78 minutes.\nAlysson added another with 10 minutes left, this time with his left foot. With one minute left, Jackson completed his hat-trick from close range, the pass coming from Emiliano Buendía, who had replaced Manzambi.",
+            "sections": [
+              {
+                "head": "Jackson's hat-trick",
+                "pitch": "Nicolas Jackson had four shots in all, and his three goals here lift his league count for this season to nine.",
+                "stake": "The Truffle Pigs have him, for 17 points against domeitalycoach."
+              },
+              {
+                "head": "Maatsen points, McGinn chances",
+                "pitch": "Ian Maatsen's clean sheet came with two defensive points. John McGinn laid on four chances for team-mates over the match and picked up one defensive point besides.",
+                "stake": "AtleticoTimHortons have Maatsen on the bench, for eight points; its_ohi have McGinn, for seven points against AtleticoTimHortons."
+              },
+              {
+                "head": "Suzuki unbeaten, Gomes' cameo",
+                "pitch": "Zion Suzuki ended the match with his clean sheet intact. João Gomes came on as one of Unai Emery's substitutes.",
+                "stake": "its_ohi have Suzuki, for seven points; AtleticoTimHortons have Gomes, for six points."
+              }
+            ],
+            "keyStats": [
+              {
+                "label": "Points",
+                "value": "Jackson 17 (The Truffle Pigs), Manzambi 10 (Cowthenbeef), Alysson 9 (Bayern Bru), Maatsen 8 (AtleticoTimHortons)"
+              },
+              {
+                "label": "Shots",
+                "value": "14 (0 on target) v 17 (8)"
+              },
+              {
+                "label": "xG",
+                "value": "Coventry 0.87, Villa 3.30"
+              },
+              {
+                "label": "DefCon",
+                "value": "Thomas 2, Kamara 2, Manzambi 2"
+              },
+              {
+                "label": "Clean sheet, full match",
+                "value": "Suzuki, Harwood-Bellis, Maatsen"
+              },
+              {
+                "label": "Off before the hour",
+                "value": "Goretzka 07 (injured), Manzambi 56, Lindelöf 57 (injured)"
+              },
+              {
+                "label": "Most shots",
+                "value": "Manzambi 5 (1 on target, 1 goal)"
+              },
+              {
+                "label": "Chances created",
+                "value": "Torp 4, McGinn 4 (1 assist)"
+              },
+              {
+                "label": "Top xG",
+                "value": "Jackson 2.24, Alysson 0.49"
+              }
+            ],
+            "star": {
+              "name": "Jackson",
+              "club": "Villa",
+              "holder": "The Truffle Pigs",
+              "mark": 9.4,
+              "did": "3 goals"
+            },
+            "rows": [
+              {
+                "minute": "07",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Gomes for Goretzka, injured"
+              },
+              {
+                "minute": "13",
+                "kind": "Goal",
+                "side": "away",
+                "text": "Jackson (McGinn)"
+              },
+              {
+                "minute": "18",
+                "kind": "Goal",
+                "side": "away",
+                "text": "Manzambi"
+              },
+              {
+                "minute": "31",
+                "kind": "VAR",
+                "side": "away",
+                "text": "Mbaye goal ruled out"
+              },
+              {
+                "minute": "40",
+                "kind": "Booked",
+                "side": "home",
+                "text": "van Ewijk"
+              },
+              {
+                "minute": "49",
+                "kind": "Goal",
+                "side": "away",
+                "text": "Jackson (Manzambi)"
+              },
+              {
+                "minute": "51",
+                "kind": "Booked",
+                "side": "away",
+                "text": "Manzambi"
+              },
+              {
+                "minute": "52",
+                "kind": "Booked",
+                "side": "away",
+                "text": "Lindelöf"
+              },
+              {
+                "minute": "56",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Buendía for Manzambi"
+              },
+              {
+                "minute": "57",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Cash for Lindelöf, injured"
+              },
+              {
+                "minute": "65",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Mason-Clark for Dasilva"
+              },
+              {
+                "minute": "68",
+                "kind": "Booked",
+                "side": "home",
+                "text": "Hamer"
+              },
+              {
+                "minute": "73",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Cherif for Thomas-Asante"
+              },
+              {
+                "minute": "73",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Yirenkyi for Torp"
+              },
+              {
+                "minute": "73",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Gboho for Sakamoto"
+              },
+              {
+                "minute": "75",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Alysson for Mbaye"
+              },
+              {
+                "minute": "75",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Torres for Mings"
+              },
+              {
+                "minute": "78",
+                "kind": "Goal",
+                "side": "away",
+                "text": "Alysson"
+              },
+              {
+                "minute": "80",
+                "kind": "Goal",
+                "side": "away",
+                "text": "Alysson"
+              },
+              {
+                "minute": "89",
+                "kind": "Goal",
+                "side": "away",
+                "text": "Jackson (Buendía)"
+              }
+            ],
+            "video": "ABDt8BrBzow"
+          },
+          {
+            "fixtureCode": 2645335,
+            "kickoff": "2026-12-13T14:00:00Z",
+            "home": {
+              "code": 3,
+              "score": 4,
+              "goals": [
+                "Havertz 09 pen",
+                "Ødegaard 52 pen",
+                "Guimarães 56",
+                "Ødegaard 75"
+              ],
+              "assists": [
+                "Tzolis 75"
+              ],
+              "manager": "Mikel Arteta",
+              "lineup": {
+                "formation": "4-2-3-1",
+                "lines": [
+                  [
+                    {
+                      "name": "Raya",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.1
+                    }
+                  ],
+                  [
+                    {
+                      "name": "White",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.1
+                    },
+                    {
+                      "name": "Saliba",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.4
+                    },
+                    {
+                      "name": "Magalhães",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.1
+                    },
+                    {
+                      "name": "Calafiori",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Hincapié",
+                        "minute": "71",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 6.4
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Rice",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.7
+                    },
+                    {
+                      "name": "Guimarães",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Lewis-Skelly",
+                        "minute": "90",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 7.2
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Madueke",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Dowman",
+                        "minute": "72",
+                        "booked": false,
+                        "mark": 3.4
+                      },
+                      "mark": 4.2
+                    },
+                    {
+                      "name": "Ødegaard",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 8.8
+                    },
+                    {
+                      "name": "Tzolis",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Eze",
+                        "minute": "82",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 7.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Havertz",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Gyökeres",
+                        "minute": "82",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 7
+                    }
+                  ]
+                ],
+                "unused": [
+                  "Arrizabalaga",
+                  "Timber",
+                  "Merino",
+                  "Konsa"
+                ]
+              },
+              "next": "Manchester United (h)"
+            },
+            "away": {
+              "code": 91,
+              "score": 1,
+              "goals": [
+                "Hill 32"
+              ],
+              "assists": [
+                "Kluivert 32"
+              ],
+              "manager": "Marco Rose",
+              "lineup": {
+                "formation": "4-2-3-1",
+                "lines": [
+                  [
+                    {
+                      "name": "Petrovic",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 2.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Smith",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Christie",
+                        "minute": "64",
+                        "booked": true,
+                        "mark": 2.5
+                      },
+                      "mark": 3.5
+                    },
+                    {
+                      "name": "Hill",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 8
+                    },
+                    {
+                      "name": "Silva",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 3.5
+                    },
+                    {
+                      "name": "Truffert",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.4
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Adams",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 3.5
+                    },
+                    {
+                      "name": "Scott",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Rayan",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Gannon-Doak",
+                        "minute": "82",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 4.8
+                    },
+                    {
+                      "name": "Kluivert",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Kroupi",
+                        "minute": "64",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 6.9
+                    },
+                    {
+                      "name": "Tavernier",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Brooks",
+                        "minute": "72",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 4.1
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Evanilson",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Adli",
+                        "minute": "72",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 4.2
+                    }
+                  ]
+                ],
+                "unused": [
+                  "Di Gregorio",
+                  "Diakité",
+                  "Cook",
+                  "Soler"
+                ]
+              },
+              "next": "Coventry City (h)"
+            },
+            "halfTime": {
+              "home": 1,
+              "away": 1
+            },
+            "venue": "Emirates Stadium",
+            "attendance": 60170,
+            "referee": "Andy Madley",
+            "standfirst": "Arsenal beat AFC Bournemouth 4-1, scoring twice in four minutes after the break through Martin Ødegaard and Bruno Guimarães.",
+            "account": "James Hill headed off target from a Justin Kluivert corner after seven minutes. Kai Havertz scored a penalty after nine minutes, low into the corner. Hill levelled with a header from Kluivert's set-piece cross after 32 minutes.\nMartin Ødegaard restored the lead with a left-footed spot-kick in the 52nd minute. Bruno Guimarães followed four minutes after Ødegaard's goal with a short-range finish, with Arsenal grabbing a pair inside four minutes. Christos Tzolis then set up Ødegaard after 75 minutes for his second, a finish from inside the box.",
+            "sections": [
+              {
+                "head": "Tzolis tees up Ødegaard",
+                "pitch": "Christos Tzolis had chances good enough to score among his three shots, and he picked out team-mates for three openings over the match.",
+                "stake": "A free agent, eight points."
+              },
+              {
+                "head": "Kluivert's seven, Guimarães scores",
+                "pitch": "Justin Kluivert supplied seven chances across the match. Bruno Guimarães is up to three goals for the league season.",
+                "stake": "Hazza Maguazza's Redempshazza have Kluivert on the bench, for five points; Cowthenbeef have Guimarães, for seven points against Hazza Maguazza's Redempshazza."
+              }
+            ],
+            "keyStats": [
+              {
+                "label": "Points",
+                "value": "Ødegaard 12 (Bayern Bru), Tzolis 8, Guimarães 7 (Cowthenbeef), Hill 7 (GlengarryHearts)"
+              },
+              {
+                "label": "Shots",
+                "value": "13 (8 on target) v 18 (3)"
+              },
+              {
+                "label": "xG",
+                "value": "Arsenal 3.71, AFC Bournemouth 1.74"
+              },
+              {
+                "label": "Saves",
+                "value": "Petrovic 4"
+              },
+              {
+                "label": "DefCon",
+                "value": "Rice 2, Truffert 2, Adams 2"
+              },
+              {
+                "label": "xG without a goal",
+                "value": "Tzolis 0.63, Gyökeres 0.63"
+              },
+              {
+                "label": "Most shots",
+                "value": "Rayan 4 (1 on target)"
+              },
+              {
+                "label": "Chances created",
+                "value": "Kluivert 7 (1 assist)"
+              }
+            ],
+            "star": {
+              "name": "Ødegaard",
+              "club": "Arsenal",
+              "holder": "Bayern Bru",
+              "mark": 8.8,
+              "did": "2 goals"
+            },
+            "rows": [
+              {
+                "minute": "09",
+                "kind": "Pen",
+                "side": "home",
+                "text": "Havertz"
+              },
+              {
+                "minute": "22",
+                "kind": "Post",
+                "side": "away",
+                "text": "Scott"
+              },
+              {
+                "minute": "32",
+                "kind": "Goal",
+                "side": "away",
+                "text": "Hill (Kluivert)"
+              },
+              {
+                "minute": "52",
+                "kind": "Pen",
+                "side": "home",
+                "text": "Ødegaard"
+              },
+              {
+                "minute": "56",
+                "kind": "Goal",
+                "side": "home",
+                "text": "Guimarães"
+              },
+              {
+                "minute": "64",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Kroupi for Kluivert"
+              },
+              {
+                "minute": "64",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Christie for Smith"
+              },
+              {
+                "minute": "71",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Hincapié for Calafiori"
+              },
+              {
+                "minute": "72",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Dowman for Madueke"
+              },
+              {
+                "minute": "72",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Brooks for Tavernier"
+              },
+              {
+                "minute": "72",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Adli for Evanilson"
+              },
+              {
+                "minute": "75",
+                "kind": "Goal",
+                "side": "home",
+                "text": "Ødegaard (Tzolis)"
+              },
+              {
+                "minute": "82",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Gyökeres for Havertz"
+              },
+              {
+                "minute": "82",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Eze for Tzolis"
+              },
+              {
+                "minute": "82",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Gannon-Doak for Rayan"
+              },
+              {
+                "minute": "90",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Lewis-Skelly for Guimarães"
+              },
+              {
+                "minute": "90+3",
+                "kind": "Booked",
+                "side": "away",
+                "text": "Christie"
+              }
+            ],
+            "video": "33rDDQhGNB8"
+          },
+          {
+            "fixtureCode": 2645336,
+            "kickoff": "2026-12-13T14:00:00Z",
+            "home": {
+              "code": 36,
+              "score": 2,
+              "goals": [
+                "Groß 21",
+                "Kostoulas 61"
+              ],
+              "assists": [
+                "Gómez 21",
+                "Gómez 61"
+              ],
+              "manager": "Fabian Hürzeler",
+              "lineup": {
+                "formation": "4-2-3-1",
+                "lines": [
+                  [
+                    {
+                      "name": "Verbruggen",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.8
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Kadıoğlu",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Costinha",
+                        "minute": "80",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 4.5
+                    },
+                    {
+                      "name": "Vuskovic",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.9
+                    },
+                    {
+                      "name": "Struijk",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.4
+                    },
+                    {
+                      "name": "Boscagli",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Hadjam",
+                        "minute": "81",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 5.1
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Wieffer",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.5
+                    },
+                    {
+                      "name": "Groß",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 7.2
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Gómez",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Svoboda",
+                        "minute": "90+3",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 8.3
+                    },
+                    {
+                      "name": "Hinshelwood",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Ayari",
+                        "minute": "73",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 3.5
+                    },
+                    {
+                      "name": "De Cuyper",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Kostoulas",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Rutter",
+                        "minute": "73",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 6.6
+                    }
+                  ]
+                ],
+                "unused": [
+                  "O'Riley",
+                  "Azeez",
+                  "Steele",
+                  "Minteh"
+                ]
+              },
+              "next": "Ipswich Town (h)"
+            },
+            "away": {
+              "code": 11,
+              "score": 1,
+              "goals": [
+                "Dibling 72"
+              ],
+              "assists": [
+                "Röhl 72"
+              ],
+              "manager": "David Moyes",
+              "lineup": {
+                "formation": "4-2-3-1",
+                "lines": [
+                  [
+                    {
+                      "name": "Pickford",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Röhl",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Johnson",
+                        "minute": "88",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 6.3
+                    },
+                    {
+                      "name": "Tarkowski",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.1
+                    },
+                    {
+                      "name": "Branthwaite",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.5
+                    },
+                    {
+                      "name": "Mykolenko",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 3.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Hackney",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Armstrong",
+                        "minute": "63",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 4.5
+                    },
+                    {
+                      "name": "Garner",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.6
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Dibling",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 7.1
+                    },
+                    {
+                      "name": "Dewsbury-Hall",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.4
+                    },
+                    {
+                      "name": "Grealish",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "George",
+                        "minute": "63",
+                        "booked": false,
+                        "mark": 3.4
+                      },
+                      "mark": 3.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Barry",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Alcaraz",
+                        "minute": "63",
+                        "booked": true,
+                        "mark": 2.1
+                      },
+                      "mark": 4.5
+                    }
+                  ]
+                ],
+                "unused": [
+                  "Maitland-Niles",
+                  "Travers",
+                  "Graham",
+                  "Keane",
+                  "O'Brien"
+                ]
+              },
+              "next": "Nottingham Forest (a)"
+            },
+            "halfTime": {
+              "home": 1,
+              "away": 0
+            },
+            "venue": "American Express Stadium",
+            "attendance": 30943,
+            "referee": "Darren England",
+            "standfirst": "Brighton & Hove Albion beat Everton 2-1, leaving the Toffees without a win in five.",
+            "account": "Jack Hinshelwood scored after 18 minutes, set up by Diego Gómez, but a video review overturned the goal. Gómez then took the set piece from which Pascal Groß headed in after 21 minutes, giving Brighton the lead they carried into half-time.\nGómez made the second as well, sending Charalampos Kostoulas away on the break to score high into the goal after 61 minutes. Tyler Dibling replied for Everton 18 minutes from time, finishing left-footed from Merlin Röhl's pass.",
+            "sections": [
+              {
+                "head": "Kostoulas reaches four goals",
+                "pitch": "Charalampos Kostoulas took four shots against Everton, and Brighton's second goal was his fourth of the Premier League season.",
+                "stake": "The Truffle Pigs have him on the bench, for six points."
+              },
+              {
+                "head": "Dibling's goal, five shots",
+                "pitch": "Tyler Dibling tried five shots for Everton, and his goal was the only one David Moyes' side managed against Brighton.",
+                "stake": "A free agent, six points."
+              }
+            ],
+            "keyStats": [
+              {
+                "label": "Points",
+                "value": "Gómez 10 (Cowthenbeef), Groß 7 (AtleticoTimHortons), Kostoulas 6 (The Truffle Pigs), Dibling 6"
+              },
+              {
+                "label": "Shots",
+                "value": "18 (6 on target) v 13 (3)"
+              },
+              {
+                "label": "xG",
+                "value": "Brighton 2.05, Everton 0.74"
+              },
+              {
+                "label": "Saves",
+                "value": "Pickford 4"
+              },
+              {
+                "label": "DefCon",
+                "value": "Gómez 2, Tarkowski 2, Garner 2"
+              },
+              {
+                "label": "xG without a goal",
+                "value": "Hinshelwood 0.63"
+              },
+              {
+                "label": "Most shots",
+                "value": "Dibling 5 (1 on target, 1 goal)"
+              },
+              {
+                "label": "Chances created",
+                "value": "Gómez 3 (2 assists)"
+              }
+            ],
+            "star": {
+              "name": "Gómez",
+              "club": "Brighton",
+              "holder": "Cowthenbeef",
+              "mark": 8.3,
+              "did": "2 assists"
+            },
+            "rows": [
+              {
+                "minute": "18",
+                "kind": "VAR",
+                "side": "home",
+                "text": "Hinshelwood goal ruled out"
+              },
+              {
+                "minute": "21",
+                "kind": "Goal",
+                "side": "home",
+                "text": "Groß (Gómez)"
+              },
+              {
+                "minute": "39",
+                "kind": "Booked",
+                "side": "home",
+                "text": "Struijk"
+              },
+              {
+                "minute": "40",
+                "kind": "Booked",
+                "side": "away",
+                "text": "Grealish"
+              },
+              {
+                "minute": "59",
+                "kind": "Booked",
+                "side": "home",
+                "text": "Wieffer"
+              },
+              {
+                "minute": "61",
+                "kind": "Goal",
+                "side": "home",
+                "text": "Kostoulas (Gómez)"
+              },
+              {
+                "minute": "63",
+                "kind": "Sub",
+                "side": "away",
+                "text": "George for Grealish"
+              },
+              {
+                "minute": "63",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Armstrong for Hackney"
+              },
+              {
+                "minute": "63",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Alcaraz for Barry"
+              },
+              {
+                "minute": "72",
+                "kind": "Goal",
+                "side": "away",
+                "text": "Dibling (Röhl)"
+              },
+              {
+                "minute": "73",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Rutter for Kostoulas"
+              },
+              {
+                "minute": "73",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Ayari for Hinshelwood"
+              },
+              {
+                "minute": "80",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Costinha for Kadıoğlu"
+              },
+              {
+                "minute": "81",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Hadjam for Boscagli"
+              },
+              {
+                "minute": "88",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Johnson for Röhl"
+              },
+              {
+                "minute": "90+2",
+                "kind": "Booked",
+                "side": "away",
+                "text": "Alcaraz"
+              },
+              {
+                "minute": "90+3",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Svoboda for Gómez"
+              }
+            ],
+            "video": "JfIOeL7mJnc"
+          },
+          {
+            "fixtureCode": 2645344,
+            "kickoff": "2026-12-13T14:00:00Z",
+            "home": {
+              "code": 56,
+              "score": 2,
+              "goals": [
+                "Isidor 04",
+                "O'Nien 61"
+              ],
+              "assists": [
+                "Hume 04",
+                "Mukiele 61"
+              ],
+              "manager": "Régis Le Bris",
+              "lineup": {
+                "formation": "3-4-2-1",
+                "lines": [
+                  [
+                    {
+                      "name": "Roefs",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.1
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Mukiele",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.1
+                    },
+                    {
+                      "name": "Danso",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.5
+                    },
+                    {
+                      "name": "O'Nien",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 7.3
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Hume",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.7
+                    },
+                    {
+                      "name": "Ahoka",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.7
+                    },
+                    {
+                      "name": "Rigg",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.5
+                    },
+                    {
+                      "name": "Mandava",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 3.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Angulo",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Diarra",
+                        "minute": "77",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 5
+                    },
+                    {
+                      "name": "Talbi",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Fofana",
+                        "minute": "40",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 3.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Isidor",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Brobbey",
+                        "minute": "46",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 6.3
+                    }
+                  ]
+                ],
+                "unused": [
+                  "Tutierov",
+                  "Ellborg",
+                  "Proctor",
+                  "Angulo",
+                  "Bi",
+                  "Méthalie"
+                ]
+              },
+              "next": "Crystal Palace (h)"
+            },
+            "away": {
+              "code": 17,
+              "score": 2,
+              "goals": [
+                "Ndoye 45+2",
+                "Delap 52"
+              ],
+              "assists": [
+                "Ndoye 52"
+              ],
+              "manager": null,
+              "lineup": {
+                "formation": "3-4-2-1",
+                "lines": [
+                  [
+                    {
+                      "name": "Sels",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Cunha",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 3.5
+                    },
+                    {
+                      "name": "Diomande",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 2.1
+                    },
+                    {
+                      "name": "Murillo",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 3.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Muñoz",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 3.5
+                    },
+                    {
+                      "name": "Yates",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Sangaré",
+                        "minute": "62",
+                        "booked": true,
+                        "mark": 3.5
+                      },
+                      "mark": 5.1
+                    },
+                    {
+                      "name": "Schlager",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.4
+                    },
+                    {
+                      "name": "Williams",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 3.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Ndoye",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Hudson-Odoi",
+                        "minute": "70",
+                        "booked": false,
+                        "mark": 3.4
+                      },
+                      "mark": 7.7
+                    },
+                    {
+                      "name": "Gibbs-White",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.8
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Delap",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Wood",
+                        "minute": "84",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 7.7
+                    }
+                  ]
+                ],
+                "unused": [
+                  "Aina",
+                  "Netz",
+                  "John Victor",
+                  "McDonnell",
+                  "Milenkovic",
+                  "Kalimuendo"
+                ]
+              },
+              "next": "Everton (h)"
+            },
+            "halfTime": {
+              "home": 1,
+              "away": 1
+            },
+            "venue": "Stadium of Light",
+            "attendance": 44858,
+            "referee": "Robert Jones",
+            "standfirst": "Sunderland drew 2-2 with Nottingham Forest, Luke O'Nien equalising after Liam Delap had put the visitors ahead.",
+            "account": "Wilson Isidor scored after four minutes, into the top corner from Trai Hume's cross on the break. Chemsdine Talbi went off injured just before half-time. Dan Ndoye levelled two minutes into first-half added time from close range.\nDelap converted Ndoye's pass after 52 minutes to put Forest ahead, a right-footed finish. O'Nien equalised nine minutes after Delap's goal, low into a corner from Nordi Mukiele's pass, and Sunderland had come from behind.",
+            "sections": [
+              {
+                "head": "Ndoye, O'Nien, Hume contribute",
+                "pitch": "Dan Ndoye had three shots, and his goal was his third of the league campaign. Luke O'Nien tried three shots and collected a defensive point. Trai Hume ended with an assist to his name.",
+                "stake": "Ndoye, a free agent, nine points; O'Nien, a free agent, seven points; Hume, a free agent since The Truffle Pigs let him go on Saturday, four points."
+              },
+              {
+                "head": "Delap on four",
+                "pitch": "Liam Delap is now on four Premier League goals for Forest this season.",
+                "stake": "The Raccoons claimed him on Friday, for nine points against Bayern Bru."
+              }
+            ],
+            "keyStats": [
+              {
+                "label": "Points",
+                "value": "Delap 9 (The Raccoons), Ndoye 9, O'Nien 7, Isidor 5"
+              },
+              {
+                "label": "Shots",
+                "value": "13 (3 on target) v 13 (5)"
+              },
+              {
+                "label": "xG",
+                "value": "Sunderland 2.26, Forest 2.08"
+              },
+              {
+                "label": "DefCon",
+                "value": "Ahoka 2, Danso 1, O'Nien 1"
+              },
+              {
+                "label": "Off before the hour",
+                "value": "Talbi 40 (injured), Isidor 46"
+              },
+              {
+                "label": "Most shots",
+                "value": "Gibbs-White 5 (1 on target)"
+              },
+              {
+                "label": "Chances created",
+                "value": "Mukiele 2 (1 assist), Delap 2, Ndoye 2 (1 assist), Gibbs-White 2"
+              },
+              {
+                "label": "Top xG",
+                "value": "Delap 1.04, O'Nien 1.00, Isidor 0.91"
+              }
+            ],
+            "star": {
+              "name": "Delap",
+              "club": "Forest",
+              "holder": "The Raccoons",
+              "mark": 7.7,
+              "did": "1 goal"
+            },
+            "rows": [
+              {
+                "minute": "04",
+                "kind": "Goal",
+                "side": "home",
+                "text": "Isidor (Hume)"
+              },
+              {
+                "minute": "40",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Fofana for Talbi, injured"
+              },
+              {
+                "minute": "45+2",
+                "kind": "Goal",
+                "side": "away",
+                "text": "Ndoye"
+              },
+              {
+                "minute": "46",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Brobbey for Isidor"
+              },
+              {
+                "minute": "52",
+                "kind": "Goal",
+                "side": "away",
+                "text": "Delap (Ndoye)"
+              },
+              {
+                "minute": "56",
+                "kind": "Booked",
+                "side": "home",
+                "text": "O'Nien"
+              },
+              {
+                "minute": "61",
+                "kind": "Goal",
+                "side": "home",
+                "text": "O'Nien (Mukiele)"
+              },
+              {
+                "minute": "62",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Sangaré for Yates"
+              },
+              {
+                "minute": "70",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Hudson-Odoi for Ndoye"
+              },
+              {
+                "minute": "71",
+                "kind": "Booked",
+                "side": "away",
+                "text": "Diomande"
+              },
+              {
+                "minute": "77",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Diarra for Angulo"
+              },
+              {
+                "minute": "81",
+                "kind": "Booked",
+                "side": "away",
+                "text": "Murillo"
+              },
+              {
+                "minute": "84",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Wood for Delap"
+              },
+              {
+                "minute": "86",
+                "kind": "Booked",
+                "side": "home",
+                "text": "Mukiele"
+              },
+              {
+                "minute": "90+5",
+                "kind": "Booked",
+                "side": "away",
+                "text": "Sangaré"
+              }
+            ],
+            "video": null
+          },
+          {
+            "fixtureCode": 2645338,
+            "kickoff": "2026-12-13T19:00:00Z",
+            "home": {
+              "code": 31,
+              "score": 2,
+              "goals": [
+                "Mateta 35",
+                "Mateta 59"
+              ],
+              "assists": [
+                "Osorio 35",
+                "Osorio 59"
+              ],
+              "manager": null,
+              "lineup": {
+                "formation": "3-4-2-1",
+                "lines": [
+                  [
+                    {
+                      "name": "Henderson",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.7
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Richards",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.1
+                    },
+                    {
+                      "name": "Disasi",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.1
+                    },
+                    {
+                      "name": "Canvot",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.7
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Mingueza",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Khalaili",
+                        "minute": "72",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 6.8
+                    },
+                    {
+                      "name": "Wharton",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.1
+                    },
+                    {
+                      "name": "Kamada",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.1
+                    },
+                    {
+                      "name": "Chilwell",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Osorio",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Lerma",
+                        "minute": "77",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 7.6
+                    },
+                    {
+                      "name": "Pino",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "McNeil",
+                        "minute": "86",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 4.8
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Mateta",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 6.8
+                    }
+                  ]
+                ],
+                "unused": [
+                  "Matthews",
+                  "Tomiyasu",
+                  "Nketiah",
+                  "Hughes",
+                  "Strand Larsen",
+                  "Timber"
+                ]
+              },
+              "next": "Sunderland (a)"
+            },
+            "away": {
+              "code": 1,
+              "score": 1,
+              "goals": [
+                "Mbeumo 81"
+              ],
+              "assists": [
+                "Rashford 81"
+              ],
+              "manager": "Mauricio Pochettino",
+              "lineup": {
+                "formation": "4-2-3-1",
+                "lines": [
+                  [
+                    {
+                      "name": "Lammens",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 4.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Dalot",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Diallo",
+                        "minute": "87",
+                        "booked": false,
+                        "mark": null
+                      },
+                      "mark": 4.4
+                    },
+                    {
+                      "name": "Maguire",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 2.5
+                    },
+                    {
+                      "name": "Heaven",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Dorgu",
+                        "minute": "63",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 2.1
+                    },
+                    {
+                      "name": "Shaw",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 3.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Tielemans",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Mainoo",
+                        "minute": "63",
+                        "booked": false,
+                        "mark": 3.4
+                      },
+                      "mark": 5.1
+                    },
+                    {
+                      "name": "Santos",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Lacey",
+                        "minute": "72",
+                        "booked": false,
+                        "mark": 3.5
+                      },
+                      "mark": 4.5
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Mbeumo",
+                      "booked": true,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5.3
+                    },
+                    {
+                      "name": "Fernandes",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 5
+                    },
+                    {
+                      "name": "Mount",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": null,
+                      "mark": 3.6
+                    }
+                  ],
+                  [
+                    {
+                      "name": "Zirkzee",
+                      "booked": false,
+                      "sentOff": false,
+                      "replacedBy": {
+                        "name": "Rashford",
+                        "minute": "46",
+                        "booked": false,
+                        "mark": 5.2
+                      },
+                      "mark": 2.4
+                    }
+                  ]
+                ],
+                "unused": [
+                  "Darlow",
+                  "Amass",
+                  "Mazraoui",
+                  "Armer"
+                ]
+              },
+              "next": "Arsenal (a)"
+            },
+            "halfTime": {
+              "home": 1,
+              "away": 0
+            },
+            "venue": "Selhurst Park",
+            "attendance": null,
+            "referee": "Simon Hooper",
+            "standfirst": "Crystal Palace beat Manchester United 2-1 through two goals from Jean-Philippe Mateta.",
+            "account": "Mateta struck first after 35 minutes, from close range after Darío Osorio's pass on the counter. Osorio found him again after 59 minutes, and Mateta's effort went into the centre of the goal. Palace lost Óscar Mingueza to injury after 72 minutes. Bryan Mbeumo pulled one back nine minutes from time with a close-range finish after a pass by Marcus Rashford, a half-time substitute for Joshua Zirkzee.",
+            "sections": [
+              {
+                "head": "Osorio's pair of assists",
+                "pitch": "Darío Osorio set up three chances in total and had one defensive point.",
+                "stake": "A free agent, 10 points."
+              },
+              {
+                "head": "Mateta's brace",
+                "pitch": "Jean-Philippe Mateta had six shots, and he has now scored five times in the league this season.",
+                "stake": "If anyone can, Bannan can have him, for 10 points against GlengarryHearts."
+              }
+            ],
+            "keyStats": [
+              {
+                "label": "Points",
+                "value": "Osorio 10, Mateta 10 (If anyone can, Bannan can), Mingueza 6, Mbeumo 6 (Bayern Bru)"
+              },
+              {
+                "label": "Shots",
+                "value": "9 (4 on target) v 25 (8)"
+              },
+              {
+                "label": "xG",
+                "value": "Palace 1.86, United 3.01"
+              },
+              {
+                "label": "Saves",
+                "value": "Henderson 7"
+              },
+              {
+                "label": "DefCon",
+                "value": "Pino 2, Kamada 2, Canvot 2"
+              },
+              {
+                "label": "Off before the hour",
+                "value": "Zirkzee 46"
+              },
+              {
+                "label": "xG without a goal",
+                "value": "Maguire 0.52"
+              },
+              {
+                "label": "Most shots",
+                "value": "Maguire 7 (1 on target)"
+              }
+            ],
+            "star": {
+              "name": "Osorio",
+              "club": "Palace",
+              "holder": null,
+              "mark": 7.6,
+              "did": "2 assists"
+            },
+            "rows": [
+              {
+                "minute": "14",
+                "kind": "Booked",
+                "side": "home",
+                "text": "Pino"
+              },
+              {
+                "minute": "35",
+                "kind": "Goal",
+                "side": "home",
+                "text": "Mateta (Osorio)"
+              },
+              {
+                "minute": "46",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Rashford for Zirkzee"
+              },
+              {
+                "minute": "59",
+                "kind": "Goal",
+                "side": "home",
+                "text": "Mateta (Osorio)"
+              },
+              {
+                "minute": "61",
+                "kind": "Booked",
+                "side": "away",
+                "text": "Mbeumo"
+              },
+              {
+                "minute": "63",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Mainoo for Tielemans"
+              },
+              {
+                "minute": "63",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Dorgu for Heaven"
+              },
+              {
+                "minute": "72",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Lacey for Santos"
+              },
+              {
+                "minute": "72",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Khalaili for Mingueza, injured"
+              },
+              {
+                "minute": "77",
+                "kind": "Sub",
+                "side": "home",
+                "text": "Lerma for Osorio"
+              },
+              {
+                "minute": "81",
+                "kind": "Goal",
+                "side": "away",
+                "text": "Mbeumo (Rashford)"
+              },
+              {
+                "minute": "86",
+                "kind": "Sub",
+                "side": "home",
+                "text": "McNeil for Pino"
+              },
+              {
+                "minute": "87",
+                "kind": "Sub",
+                "side": "away",
+                "text": "Diallo for Dalot"
+              },
+              {
+                "minute": "90+6",
+                "kind": "Booked",
+                "side": "home",
+                "text": "Kamada"
+              }
+            ],
+            "video": "Vb5cnBk47A4"
           }
         ]
       }
