@@ -254,7 +254,6 @@
           "urlName": "dean-henderson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "03yww",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -264,12 +263,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
               "tooltip": "Dec 6, 3:25 AM: Henderson registered four saves and...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -322,7 +317,6 @@
           "urlName": "merlin-rohl",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Everton.png",
           "scorerId": "070hi",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -331,10 +325,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 7, 10:23 AM: Rohl generated five crosses (zero...",
               "typeId": "9"
@@ -405,7 +395,7 @@
             },
             {
               "tooltip": "Dec 12, 9:04 AM: Elanga (illness) has been ruled out for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
