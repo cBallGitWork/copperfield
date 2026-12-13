@@ -2,7 +2,7 @@
   "manifest": {
     "season": "26-27",
     "gameweek": 15,
-    "exportedAt": "2026-12-12T23:20:42.251Z",
+    "exportedAt": "2026-12-13T05:21:42.855Z",
     "rows": 20,
     "sources": [
       {
@@ -15,7 +15,7 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-12T23:20:42.251Z",
+  "fetchedAt": "2026-12-13T05:21:42.855Z",
   "source": "rotowire+ffscout",
   "clubs": {
     "LIV": {
@@ -154,6 +154,10 @@
       ],
       "lineup": "confirmed",
       "absent": [
+        {
+          "code": 466525,
+          "status": "QUES"
+        },
         {
           "code": 427637,
           "status": "OUT"
