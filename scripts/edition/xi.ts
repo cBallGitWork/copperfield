@@ -14,6 +14,7 @@ import {
   type Fixture,
   type FootballPlayer,
   type IntelSquads,
+  type IntelProjections,
   type IntelXi,
   type LineupStatus,
   type PresserSignal,
@@ -36,11 +37,17 @@ export function readXi(gameweek: number): IntelXi | null {
   return xi?.manifest?.gameweek === gameweek ? xi : null;
 }
 
-/** The Line-Ups' covered-key, one per telling: a changed export spends a new key and refiles under the round's slug.
- *  `fetchedAt` moves only when the elevens do, so elevens that change and change back still refile. */
-export function lineupsSlot(gameweek: number, xi: IntelXi): { key: string; slug: string } {
+/** When the xMins the column prints were exported, off the projections' manifest; null when we hold none. */
+export function minutesAt(): string | null {
+  return readIntel<IntelProjections>("projections")?.manifest?.exportedAt ?? null;
+}
+
+/** The Line-Ups' covered-key, one per telling: changed elevens, or a new xMins export (`minutesAt`), spend a new key
+ *  and refile under the round's slug, so the column's xMins never lag the depth chart's. */
+export function lineupsSlot(gameweek: number, xi: IntelXi, minutesAt: string | null = null): { key: string; slug: string } {
   const slot = roundSlot("predicted-xi", gameweek);
-  const telling = createHash("sha256").update(`${xi.fetchedAt ?? ""}\n${elevensKey(xi.clubs)}`).digest("hex").slice(0, 8);
+  const told = `${xi.fetchedAt ?? ""}\n${elevensKey(xi.clubs)}${minutesAt === null ? "" : `\n${minutesAt}`}`;
+  const telling = createHash("sha256").update(told).digest("hex").slice(0, 8);
   return { key: `${slot.key}:${telling}`, slug: slot.slug };
 }
 

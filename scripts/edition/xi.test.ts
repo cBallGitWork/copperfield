@@ -214,6 +214,12 @@ describe("the Line-Ups refile when the elevens change", () => {
     expect(lineupsSlot(6, benched).slug).toBe("gw6-predicted-xi");
   });
 
+  it("spends a new key when the xMins move under the same elevens", () => {
+    const monday = lineupsSlot(6, filed, "2026-11-30T14:00:00Z");
+    expect(lineupsSlot(6, filed, "2026-11-30T14:00:00Z")).toEqual(monday);
+    expect(lineupsSlot(6, filed, "2026-12-01T14:00:00Z").key).not.toBe(monday.key);
+  });
+
   it("files nothing when the export is unchanged since the last filing", () => {
     expect(due(filed, SATURDAY)).toEqual([]);
   });

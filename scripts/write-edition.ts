@@ -41,7 +41,7 @@ import { draftColumn } from "./edition/draftWriter";
 import { reportsColumn } from "./edition/reportsWriter";
 import { writeTrade } from "./edition/hereWeGoWriter";
 import { presserDesk } from "./edition/presserWeek";
-import { lineupsSlot, readXi } from "./edition/xi";
+import { lineupsSlot, minutesAt, readXi } from "./edition/xi";
 import { deskState, seasonOpening } from "./edition/desk";
 import { deskContext } from "./edition/context";
 import { readLeagueInfo } from "./leagueInfo";
@@ -120,7 +120,7 @@ async function main(): Promise<void> {
       period: round.period,
       finished,
       lines: sheet.lines,
-      lineups: xi === null ? null : lineupsSlot(sheet.gameweek, xi),
+      lineups: xi === null ? null : lineupsSlot(sheet.gameweek, xi, minutesAt()),
       ahead: ahead === undefined ? null : { period: ahead.period, gameweek: sheet.gameweek },
       next: deadline === null || nextRound === undefined ? null : { period: deadline.period, gameweek: nextRound, locksAt: deadline.locksAt },
       season: seasonOpening(info, calendar, kickoffs, facts.pedigree.size > 0),
