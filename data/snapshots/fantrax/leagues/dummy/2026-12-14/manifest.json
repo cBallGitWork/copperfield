@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-14T07:01:30.641Z",
+  "capturedAt": "2026-12-14T22:21:05.060Z",
   "leagueId": "w05aib75mtj36y1g",
   "reads": [
     {
@@ -15,7 +15,7 @@
     {
       "method": "getStandings",
       "ok": true,
-      "bytes": 1825
+      "bytes": 1822
     },
     {
       "method": "getDraftResults",
@@ -25,17 +25,17 @@
     {
       "method": "getTransactionDetailsHistory-CLAIM_DROP",
       "ok": true,
-      "bytes": 21461
+      "bytes": 21092
     },
     {
       "method": "getTransactionDetailsHistory-TRADE",
       "ok": true,
-      "bytes": 16433
+      "bytes": 16441
     },
     {
       "method": "getTransactionDetailsHistory-LINEUP_CHANGE",
       "ok": true,
-      "bytes": 11573
+      "bytes": 11584
     }
   ]
 }
