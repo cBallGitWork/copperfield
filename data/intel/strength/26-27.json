@@ -2,12 +2,12 @@
  "manifest": {
   "season": "26-27",
   "gameweek": null,
-  "exportedAt": "2026-12-02T08:33:27.506305+00:00",
+  "exportedAt": "2026-12-15T09:24:03.952096+00:00",
   "rows": 20,
   "sources": [
    {
     "path": "data/derived/team_strength/season=26-27/team_strength.parquet",
-    "mtime": "2026-12-01T08:00:39.551327+00:00"
+    "mtime": "2026-12-09T09:20:13.455378+00:00"
    }
   ],
   "fpl": "https://fantasy.premierleague.com/api/bootstrap-static/"
@@ -17,15 +17,15 @@
    "code": 3,
    "shortName": "ARS",
    "attack": {
-    "home": 1.2228,
-    "away": 1.2084
+    "home": 1.2303,
+    "away": 1.2129
    },
    "defence": {
-    "home": 1.7366,
-    "away": 1.7006
+    "home": 1.7267,
+    "away": 1.6898
    },
    "games": {
-    "home": 5,
+    "home": 6,
     "away": 6
    }
   },
@@ -33,31 +33,31 @@
    "code": 7,
    "shortName": "AVL",
    "attack": {
-    "home": 0.9611,
-    "away": 0.9658
+    "home": 0.9608,
+    "away": 0.968
    },
    "defence": {
-    "home": 0.9283,
-    "away": 0.9173
+    "home": 0.9335,
+    "away": 0.9242
    },
    "games": {
     "home": 6,
-    "away": 5
+    "away": 6
    }
   },
   {
    "code": 36,
    "shortName": "BHA",
    "attack": {
-    "home": 1.1806,
-    "away": 1.1682
+    "home": 1.1817,
+    "away": 1.1694
    },
    "defence": {
-    "home": 1.0936,
-    "away": 1.086
+    "home": 1.1199,
+    "away": 1.1061
    },
    "games": {
-    "home": 5,
+    "home": 6,
     "away": 6
    }
   },
@@ -65,79 +65,79 @@
    "code": 91,
    "shortName": "BOU",
    "attack": {
-    "home": 1.2358,
-    "away": 1.2209
+    "home": 1.2465,
+    "away": 1.2305
    },
    "defence": {
-    "home": 1.0398,
-    "away": 1.0395
+    "home": 1.0521,
+    "away": 1.053
    },
    "games": {
     "home": 6,
-    "away": 5
+    "away": 6
    }
   },
   {
    "code": 94,
    "shortName": "BRE",
    "attack": {
-    "home": 1.073,
-    "away": 1.0613
+    "home": 1.0912,
+    "away": 1.0813
    },
    "defence": {
-    "home": 1.0702,
-    "away": 1.0498
+    "home": 1.057,
+    "away": 1.032
    },
    "games": {
     "home": 6,
-    "away": 5
+    "away": 6
    }
   },
   {
    "code": 8,
    "shortName": "CHE",
    "attack": {
-    "home": 1.1492,
-    "away": 1.1398
+    "home": 1.1436,
+    "away": 1.1332
    },
    "defence": {
-    "home": 0.9855,
-    "away": 0.9818
+    "home": 1.0057,
+    "away": 1.0052
    },
    "games": {
     "home": 6,
-    "away": 5
+    "away": 6
    }
   },
   {
    "code": 9,
    "shortName": "COV",
    "attack": {
-    "home": 0.7349,
-    "away": 0.7361
+    "home": 0.7324,
+    "away": 0.7325
    },
    "defence": {
-    "home": 0.8493,
-    "away": 0.8485
+    "home": 0.8409,
+    "away": 0.8361
    },
    "games": {
     "home": 6,
-    "away": 5
+    "away": 6
    }
   },
   {
    "code": 31,
    "shortName": "CRY",
    "attack": {
-    "home": 1.0255,
-    "away": 1.0175
+    "home": 1.0051,
+    "away": 0.9981
    },
    "defence": {
-    "home": 0.837,
-    "away": 0.834
+    "home": 0.8428,
+    "away": 0.8375
    },
    "games": {
-    "home": 5,
+    "home": 6,
     "away": 6
    }
   },
@@ -145,15 +145,15 @@
    "code": 11,
    "shortName": "EVE",
    "attack": {
-    "home": 0.9093,
-    "away": 0.9099
+    "home": 0.8894,
+    "away": 0.8915
    },
    "defence": {
-    "home": 0.9024,
-    "away": 0.894
+    "home": 0.9014,
+    "away": 0.8919
    },
    "games": {
-    "home": 5,
+    "home": 6,
     "away": 6
    }
   },
@@ -161,15 +161,15 @@
    "code": 54,
    "shortName": "FUL",
    "attack": {
-    "home": 0.9113,
-    "away": 0.9023
+    "home": 0.8996,
+    "away": 0.8915
    },
    "defence": {
-    "home": 0.998,
-    "away": 0.9987
+    "home": 0.9913,
+    "away": 0.9928
    },
    "games": {
-    "home": 5,
+    "home": 6,
     "away": 6
    }
   },
@@ -177,31 +177,31 @@
    "code": 88,
    "shortName": "HUL",
    "attack": {
-    "home": 0.6085,
-    "away": 0.6044
+    "home": 0.6202,
+    "away": 0.6163
    },
    "defence": {
-    "home": 0.7628,
-    "away": 0.7701
+    "home": 0.7855,
+    "away": 0.7946
    },
    "games": {
     "home": 6,
-    "away": 5
+    "away": 6
    }
   },
   {
    "code": 40,
    "shortName": "IPS",
    "attack": {
-    "home": 0.7228,
-    "away": 0.7308
+    "home": 0.709,
+    "away": 0.7185
    },
    "defence": {
-    "home": 0.7965,
-    "away": 0.788
+    "home": 0.7755,
+    "away": 0.7682
    },
    "games": {
-    "home": 5,
+    "home": 6,
     "away": 6
    }
   },
@@ -209,15 +209,15 @@
    "code": 2,
    "shortName": "LEE",
    "attack": {
-    "home": 0.9964,
-    "away": 0.985
+    "home": 1.0422,
+    "away": 1.0251
    },
    "defence": {
-    "home": 1.0596,
-    "away": 1.0547
+    "home": 1.0897,
+    "away": 1.0825
    },
    "games": {
-    "home": 5,
+    "home": 6,
     "away": 6
    }
   },
@@ -225,47 +225,47 @@
    "code": 14,
    "shortName": "LIV",
    "attack": {
-    "home": 1.227,
-    "away": 1.2227
+    "home": 1.2297,
+    "away": 1.2242
    },
    "defence": {
-    "home": 1.1555,
-    "away": 1.1541
+    "home": 1.1685,
+    "away": 1.1687
    },
    "games": {
     "home": 6,
-    "away": 5
+    "away": 6
    }
   },
   {
    "code": 43,
    "shortName": "MCI",
    "attack": {
-    "home": 1.379,
-    "away": 1.3673
+    "home": 1.368,
+    "away": 1.3531
    },
    "defence": {
-    "home": 1.1398,
-    "away": 1.1587
+    "home": 1.1079,
+    "away": 1.1233
    },
    "games": {
     "home": 6,
-    "away": 5
+    "away": 6
    }
   },
   {
    "code": 1,
    "shortName": "MUN",
    "attack": {
-    "home": 1.1935,
-    "away": 1.1714
+    "home": 1.221,
+    "away": 1.1938
    },
    "defence": {
-    "home": 0.9303,
-    "away": 0.9278
+    "home": 0.9077,
+    "away": 0.9065
    },
    "games": {
-    "home": 5,
+    "home": 6,
     "away": 6
    }
   },
@@ -273,31 +273,31 @@
    "code": 4,
    "shortName": "NEW",
    "attack": {
-    "home": 0.9849,
-    "away": 0.9807
+    "home": 0.9629,
+    "away": 0.9548
    },
    "defence": {
-    "home": 0.9697,
-    "away": 0.9788
+    "home": 0.9698,
+    "away": 0.9798
    },
    "games": {
     "home": 6,
-    "away": 5
+    "away": 6
    }
   },
   {
    "code": 17,
    "shortName": "NFO",
    "attack": {
-    "home": 0.9473,
-    "away": 0.9648
+    "home": 0.9173,
+    "away": 0.9394
    },
    "defence": {
-    "home": 0.9909,
-    "away": 0.9844
+    "home": 1.0021,
+    "away": 0.995
    },
    "games": {
-    "home": 5,
+    "home": 6,
     "away": 6
    }
   },
@@ -305,15 +305,15 @@
    "code": 56,
    "shortName": "SUN",
    "attack": {
-    "home": 0.7455,
-    "away": 0.7466
+    "home": 0.7398,
+    "away": 0.7421
    },
    "defence": {
-    "home": 0.9527,
-    "away": 0.9356
+    "home": 0.9488,
+    "away": 0.9309
    },
    "games": {
-    "home": 5,
+    "home": 6,
     "away": 6
    }
   },
@@ -321,16 +321,16 @@
    "code": 6,
    "shortName": "TOT",
    "attack": {
-    "home": 0.8681,
-    "away": 0.859
+    "home": 0.8726,
+    "away": 0.8631
    },
    "defence": {
-    "home": 1.0885,
-    "away": 1.0744
+    "home": 1.1014,
+    "away": 1.0874
    },
    "games": {
     "home": 6,
-    "away": 5
+    "away": 6
    }
   }
  ]
