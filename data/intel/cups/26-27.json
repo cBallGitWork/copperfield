@@ -2,12 +2,12 @@
  "manifest": {
   "season": "26-27",
   "gameweek": null,
-  "exportedAt": "2026-12-15T09:24:08.695Z",
+  "exportedAt": "2026-12-15T14:00:40.268Z",
   "rows": 123,
   "sources": [
    {
     "path": "data/match_logs/team_match_log/season=26-27/team_match_log.parquet",
-    "mtime": "2026-12-15T09:23:41.036Z"
+    "mtime": "2026-12-15T13:22:34.322Z"
    }
   ]
  },
@@ -93,8 +93,8 @@
     "opponentCode": null,
     "opponentName": "RB Leipzig",
     "score": {
-     "for": 0,
-     "against": 0
+     "for": 1,
+     "against": 1
     }
    },
    {
@@ -247,8 +247,8 @@
     "opponentCode": null,
     "opponentName": "Real Madrid",
     "score": {
-     "for": 0,
-     "against": 0
+     "for": 2,
+     "against": 4
     }
    },
    {
@@ -390,7 +390,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Viking FK",
-    "score": null
+    "score": {
+     "for": 3,
+     "against": 1
+    }
    },
    {
     "competition": "champions_league",
@@ -448,8 +451,8 @@
     "opponentCode": null,
     "opponentName": "Paris Saint-Germain",
     "score": {
-     "for": 0,
-     "against": 0
+     "for": 1,
+     "against": 1
     }
    },
    {
@@ -666,8 +669,8 @@
     "opponentCode": null,
     "opponentName": "FC Porto",
     "score": {
-     "for": 0,
-     "against": 0
+     "for": 1,
+     "against": 2
     }
    },
    {
@@ -795,7 +798,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Jagiellonia Białystok",
-    "score": null
+    "score": {
+     "for": 2,
+     "against": 2
+    }
    },
    {
     "competition": "europa_league",
@@ -804,10 +810,7 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Jagiellonia Białystok",
-    "score": {
-     "for": 0,
-     "against": 0
-    }
+    "score": null
    },
    {
     "competition": "europa_league",
@@ -884,7 +887,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "FK Jablonec",
-    "score": null
+    "score": {
+     "for": 0,
+     "against": 0
+    }
    },
    {
     "competition": "conference_league",
@@ -929,7 +935,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Universitatea Craiova",
-    "score": null
+    "score": {
+     "for": 4,
+     "against": 0
+    }
    },
    {
     "competition": "conference_league",
@@ -951,8 +960,8 @@
     "opponentCode": null,
     "opponentName": "Monaco",
     "score": {
-     "for": 0,
-     "against": 0
+     "for": 2,
+     "against": 2
     }
    },
    {
@@ -1096,8 +1105,8 @@
     "opponentCode": null,
     "opponentName": "Barcelona",
     "score": {
-     "for": 0,
-     "against": 0
+     "for": 1,
+     "against": 2
     }
    },
    {
@@ -1237,7 +1246,10 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Jagiellonia Białystok",
-    "score": null
+    "score": {
+     "for": 1,
+     "against": 1
+    }
    },
    {
     "competition": "europa_league",
@@ -1260,7 +1272,7 @@
     "opponentName": "Milan",
     "score": {
      "for": 0,
-     "against": 0
+     "against": 3
     }
    },
    {
@@ -1401,8 +1413,8 @@
     "opponentCode": null,
     "opponentName": "Viktoria Plzeň",
     "score": {
-     "for": 0,
-     "against": 0
+     "for": 2,
+     "against": 3
     }
    },
    {

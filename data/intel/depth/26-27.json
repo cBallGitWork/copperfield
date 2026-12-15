@@ -2,16 +2,16 @@
  "manifest": {
   "season": "26-27",
   "gameweek": 16,
-  "exportedAt": "2026-12-15T09:24:04.606325+00:00",
+  "exportedAt": "2026-12-15T14:00:32.641393+00:00",
   "rows": 20,
   "sources": [
    {
     "path": "data/derived/team_squad/season=26-27/team_squad.parquet",
-    "mtime": "2026-12-15T09:23:35.123837+00:00"
+    "mtime": "2026-12-15T14:00:09.135415+00:00"
    },
    {
     "path": "data/match_logs/player_match_log/season=26-27/player_match_log.parquet",
-    "mtime": "2026-12-15T09:23:41.845851+00:00"
+    "mtime": "2026-12-15T12:40:00.617904+00:00"
    },
    {
     "path": "data/match_logs/player_match_log/season=25-26/player_match_log.parquet",
@@ -386,11 +386,23 @@
      "holders": [
       {
        "code": 653481,
-       "share": 0.637
+       "share": 0.64
       },
       {
        "code": 122806,
        "share": 0.294
+      },
+      {
+       "code": 214590,
+       "share": 0.022
+      },
+      {
+       "code": 195546,
+       "share": 0.022
+      },
+      {
+       "code": 199796,
+       "share": 0.022
       }
      ]
     },
@@ -3239,7 +3251,7 @@
      "holders": [
       {
        "code": 200089,
-       "share": 0.66
+       "share": 0.649
       },
       {
        "code": 613221,
@@ -3251,7 +3263,7 @@
       },
       {
        "code": 232653,
-       "share": 0.026
+       "share": 0.021
       }
      ]
     },
