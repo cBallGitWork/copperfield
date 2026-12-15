@@ -2,12 +2,12 @@
  "manifest": {
   "season": "26-27",
   "gameweek": null,
-  "exportedAt": "2026-12-15T09:24:02.452384+00:00",
+  "exportedAt": "2026-12-15T14:00:26.763154+00:00",
   "rows": 682,
   "sources": [
    {
     "path": "data/derived/team_squad/season=26-27/team_squad.parquet",
-    "mtime": "2026-12-15T09:23:35.123837+00:00"
+    "mtime": "2026-12-15T14:00:09.135415+00:00"
    }
   ],
   "fpl": "https://fantasy.premierleague.com/api/bootstrap-static/",
@@ -61,15 +61,16 @@
   {
    "code": 195384,
    "clubCode": "ARS",
-   "position": "DM",
-   "positionSource": "understat_pl+fotmob_position_id",
-   "line": "DM",
+   "position": "CM",
+   "positionSource": "understat_pl+tm_position+sofascore_band",
+   "line": "CM",
    "secondaryPositions": [],
    "canCover": [
-    "CB",
-    "CM"
+    "AM",
+    "CAM",
+    "DM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 8,
    "status": "available",
    "expectedReturnGw": null
@@ -262,7 +263,7 @@
     "LM",
     "ST"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 10,
    "status": "available",
    "expectedReturnGw": null
@@ -329,7 +330,7 @@
     "LM",
     "ST"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -434,7 +435,7 @@
     "CM",
     "RB"
    ],
-   "depthTier": 4,
+   "depthTier": 2,
    "squadNumber": 4,
    "status": "doubtful",
    "expectedReturnGw": 16
@@ -450,7 +451,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 49,
    "status": "available",
    "expectedReturnGw": null
@@ -706,7 +707,7 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 3,
+   "depthTier": 2,
    "squadNumber": 29,
    "status": "available",
    "expectedReturnGw": null
@@ -765,17 +766,17 @@
   {
    "code": 245719,
    "clubCode": "AVL",
-   "position": "RB",
-   "positionSource": "understat_pl+fotmob_position_id",
-   "line": "FB",
+   "position": "CB",
+   "positionSource": "understat_pl+sofascore_band",
+   "line": "CB",
    "secondaryPositions": [],
    "canCover": [
     "CM",
-    "RCB",
-    "RM",
-    "RWB"
+    "DM",
+    "LB",
+    "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -1056,17 +1057,16 @@
   {
    "code": 638987,
    "clubCode": "AVL",
-   "position": "RW",
-   "positionSource": "understat_career",
-   "line": "WF",
+   "position": "CM",
+   "positionSource": "understat_pl",
+   "line": "CM",
    "secondaryPositions": [],
    "canCover": [
     "AM",
-    "CF",
-    "RM",
-    "ST"
+    "CAM",
+    "DM"
    ],
-   "depthTier": 4,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -1218,10 +1218,10 @@
     "CM",
     "SS"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 33,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 222694,
@@ -1674,7 +1674,7 @@
    "code": 610799,
    "clubCode": "BHA",
    "position": "CB",
-   "positionSource": "understat_pl+tm_position+fotmob_position_id+sofascore_band",
+   "positionSource": "understat_pl+tm_position+fotmob_position_id",
    "line": "CB",
    "secondaryPositions": [],
    "canCover": [
@@ -2038,7 +2038,7 @@
    "code": 483067,
    "clubCode": "BOU",
    "position": "CB",
-   "positionSource": "understat_pl+tm_position+fotmob_position_id",
+   "positionSource": "understat_pl+tm_position+fotmob_position_id+sofascore_band",
    "line": "CB",
    "secondaryPositions": [],
    "canCover": [
@@ -2281,7 +2281,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 14,
    "status": "available",
    "expectedReturnGw": null
@@ -2548,7 +2548,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 18,
    "status": "doubtful",
    "expectedReturnGw": 16
@@ -2591,18 +2591,17 @@
   {
    "code": 513545,
    "clubCode": "BRE",
-   "position": "CM",
-   "positionSource": "understat_pl+tm_position",
-   "line": "CM",
+   "position": "DM",
+   "positionSource": "understat_pl+fotmob_position_id",
+   "line": "DM",
    "secondaryPositions": [
-    "DM"
+    "CM"
    ],
    "canCover": [
-    "AM",
-    "CAM",
-    "DM"
+    "CB",
+    "CM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -2738,7 +2737,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -2904,9 +2903,11 @@
    "positionSource": "understat_pl+fotmob_position_id",
    "line": "FB",
    "secondaryPositions": [
+    "LW",
     "RW"
    ],
    "canCover": [
+    "LW",
     "RB",
     "RM",
     "RW"
@@ -2928,7 +2929,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 4,
    "status": "available",
    "expectedReturnGw": null
@@ -3042,7 +3043,7 @@
    "depthTier": 1,
    "squadNumber": 25,
    "status": "doubtful",
-   "expectedReturnGw": null
+   "expectedReturnGw": 16
   },
   {
    "code": 491007,
@@ -3113,7 +3114,9 @@
    "position": "ST",
    "positionSource": "tm_position+fotmob_position_id",
    "line": "CF",
-   "secondaryPositions": [],
+   "secondaryPositions": [
+    "CF"
+   ],
    "canCover": [
     "CF",
     "SS"
@@ -3237,7 +3240,7 @@
    "code": 577016,
    "clubCode": "CHE",
    "position": "CB",
-   "positionSource": "understat_pl+tm_position+fotmob_position_id+sofascore_band",
+   "positionSource": "understat_pl+tm_position+fotmob_position_id",
    "line": "CB",
    "secondaryPositions": [
     "RB"
@@ -3247,7 +3250,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 3,
+   "depthTier": 2,
    "squadNumber": 34,
    "status": "available",
    "expectedReturnGw": null
@@ -3413,7 +3416,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 1,
+   "depthTier": 3,
    "squadNumber": 8,
    "status": "available",
    "expectedReturnGw": null
@@ -3519,7 +3522,7 @@
     "SS",
     "ST"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 9,
    "status": "available",
    "expectedReturnGw": null
@@ -3552,7 +3555,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 29,
    "status": "available",
    "expectedReturnGw": null
@@ -3560,20 +3563,20 @@
   {
    "code": 230730,
    "clubCode": "COV",
-   "position": "LW",
-   "positionSource": "tm_position+fotmob_position_id",
-   "line": "WF",
+   "position": "CF",
+   "positionSource": "understat_pl",
+   "line": "CF",
    "secondaryPositions": [
-    "CF",
+    "LW",
     "ST"
    ],
    "canCover": [
-    "AM",
-    "CF",
-    "LM",
+    "LW",
+    "RW",
+    "SS",
     "ST"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 37,
    "status": "available",
    "expectedReturnGw": null
@@ -3582,7 +3585,7 @@
    "code": 231065,
    "clubCode": "COV",
    "position": "CB",
-   "positionSource": "understat_pl+tm_position+fotmob_position_id",
+   "positionSource": "understat_pl+tm_position+fotmob_position_id+sofascore_band",
    "line": "CB",
    "secondaryPositions": [],
    "canCover": [
@@ -3969,7 +3972,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 3,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -4078,7 +4081,7 @@
     "CB",
     "DM"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -4108,11 +4111,13 @@
    "positionSource": "understat_pl+tm_position+fotmob_position_id",
    "line": "AM",
    "secondaryPositions": [
-    "CM"
+    "CM",
+    "DM"
    ],
    "canCover": [
     "CAM",
     "CM",
+    "DM",
     "LW",
     "RW"
    ],
@@ -4327,7 +4332,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -4452,7 +4457,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -4823,7 +4828,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -5015,7 +5020,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 45,
    "status": "available",
    "expectedReturnGw": null
@@ -5128,7 +5133,7 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 21,
    "status": "available",
    "expectedReturnGw": null
@@ -5145,7 +5150,7 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 2,
    "status": "available",
    "expectedReturnGw": null
@@ -5427,7 +5432,7 @@
    "code": 560552,
    "clubCode": "FUL",
    "position": "LW",
-   "positionSource": "identity_primary_role",
+   "positionSource": "understat_pl+tm_position",
    "line": "WF",
    "secondaryPositions": [],
    "canCover": [
@@ -5436,7 +5441,7 @@
     "LM",
     "ST"
    ],
-   "depthTier": 4,
+   "depthTier": 3,
    "squadNumber": 37,
    "status": "available",
    "expectedReturnGw": null
@@ -5667,7 +5672,7 @@
    "depthTier": 1,
    "squadNumber": 9,
    "status": "doubtful",
-   "expectedReturnGw": null
+   "expectedReturnGw": 16
   },
   {
    "code": 171270,
@@ -5716,7 +5721,7 @@
     "RW",
     "RWB"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": 10,
    "status": "available",
    "expectedReturnGw": null
@@ -5886,10 +5891,10 @@
     "RW",
     "RWB"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 30,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 465525,
@@ -5906,7 +5911,7 @@
    "depthTier": 0,
    "squadNumber": 36,
    "status": "injured",
-   "expectedReturnGw": 24
+   "expectedReturnGw": null
   },
   {
    "code": 469266,
@@ -6418,7 +6423,7 @@
    "code": 216616,
    "clubCode": "IPS",
    "position": "CB",
-   "positionSource": "understat_pl+tm_position+fotmob_position_id",
+   "positionSource": "understat_pl+tm_position+fotmob_position_id+sofascore_band",
    "line": "CB",
    "secondaryPositions": [
     "RB"
@@ -6658,11 +6663,14 @@
    "position": "LB",
    "positionSource": "understat_pl+tm_position+fotmob_position_id",
    "line": "FB",
-   "secondaryPositions": [],
+   "secondaryPositions": [
+    "LW"
+   ],
    "canCover": [
     "CM",
     "LCB",
     "LM",
+    "LW",
     "LWB"
    ],
    "depthTier": 1,
@@ -7115,16 +7123,18 @@
   {
    "code": 243526,
    "clubCode": "LEE",
-   "position": "LWB",
-   "positionSource": "understat_pl+fotmob_position_id",
-   "line": "FB",
+   "position": "LW",
+   "positionSource": "understat_pl+tm_position",
+   "line": "WF",
    "secondaryPositions": [
-    "LW"
+    "LWB"
    ],
    "canCover": [
-    "LB",
+    "AM",
+    "CF",
     "LM",
-    "LW"
+    "LWB",
+    "ST"
    ],
    "depthTier": 0,
    "squadNumber": 5,
@@ -7134,18 +7144,17 @@
   {
    "code": 248056,
    "clubCode": "LEE",
-   "position": "CM",
-   "positionSource": "understat_pl+tm_position",
-   "line": "CM",
+   "position": "DM",
+   "positionSource": "tm_position+fotmob_position_id",
+   "line": "DM",
    "secondaryPositions": [
-    "DM"
+    "CM"
    ],
    "canCover": [
-    "AM",
-    "CAM",
-    "DM"
+    "CB",
+    "CM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 4,
    "status": "available",
    "expectedReturnGw": null
@@ -7231,7 +7240,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 3,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -7268,7 +7277,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 24,
    "status": "available",
    "expectedReturnGw": null
@@ -7406,7 +7415,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 4,
    "status": "doubtful",
    "expectedReturnGw": 16
@@ -7458,11 +7467,9 @@
    "code": 171287,
    "clubCode": "LIV",
    "position": "RB",
-   "positionSource": "identity_primary_role",
+   "positionSource": "understat_pl+tm_position",
    "line": "FB",
-   "secondaryPositions": [
-    "RCB"
-   ],
+   "secondaryPositions": [],
    "canCover": [
     "RCB",
     "RM",
@@ -7584,20 +7591,20 @@
   {
    "code": 243298,
    "clubCode": "LIV",
-   "position": "RW",
-   "positionSource": "understat_pl+tm_position+fotmob_position_id",
+   "position": "LW",
+   "positionSource": "understat_pl+tm_position",
    "line": "WF",
    "secondaryPositions": [
-    "LW"
+    "RW"
    ],
    "canCover": [
     "AM",
     "CF",
-    "LW",
-    "RM",
+    "LM",
+    "RW",
     "ST"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 18,
    "status": "available",
    "expectedReturnGw": null
@@ -7672,11 +7679,8 @@
    "position": "RB",
    "positionSource": "understat_pl+tm_position+fotmob_position_id",
    "line": "FB",
-   "secondaryPositions": [
-    "CB"
-   ],
+   "secondaryPositions": [],
    "canCover": [
-    "CB",
     "RCB",
     "RM",
     "RWB"
@@ -7711,7 +7715,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -7777,7 +7781,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 53,
    "status": "available",
    "expectedReturnGw": null
@@ -7879,7 +7883,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": 4,
    "status": "available",
    "expectedReturnGw": null
@@ -7930,7 +7934,7 @@
     "RM",
     "ST"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -7951,16 +7955,15 @@
   {
    "code": 591386,
    "clubCode": "LIV",
-   "position": "CM",
-   "positionSource": "understat_pl+tm_position",
-   "line": "CM",
+   "position": "DM",
+   "positionSource": "understat_pl+tm_position+fotmob_position_id",
+   "line": "DM",
    "secondaryPositions": [],
    "canCover": [
-    "AM",
-    "CAM",
-    "DM"
+    "CB",
+    "CM"
    ],
-   "depthTier": 1,
+   "depthTier": 3,
    "squadNumber": 42,
    "status": "available",
    "expectedReturnGw": null
@@ -7969,7 +7972,7 @@
    "code": 606702,
    "clubCode": "LIV",
    "position": "CB",
-   "positionSource": "understat_pl+tm_position+fotmob_position_id+sofascore_band",
+   "positionSource": "understat_pl+tm_position+fotmob_position_id",
    "line": "CB",
    "secondaryPositions": [],
    "canCover": [
@@ -7995,7 +7998,7 @@
     "LM",
     "ST"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 73,
    "status": "available",
    "expectedReturnGw": null
@@ -8025,7 +8028,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -8123,7 +8126,7 @@
    "code": 209036,
    "clubCode": "MCI",
    "position": "CB",
-   "positionSource": "understat_pl+tm_position+fotmob_position_id",
+   "positionSource": "understat_pl+tm_position+fotmob_position_id+sofascore_band",
    "line": "CB",
    "secondaryPositions": [],
    "canCover": [
@@ -8876,7 +8879,9 @@
    "position": "ST",
    "positionSource": "tm_position+fotmob_position_id",
    "line": "CF",
-   "secondaryPositions": [],
+   "secondaryPositions": [
+    "CF"
+   ],
    "canCover": [
     "CF",
     "SS"
@@ -9269,15 +9274,14 @@
   {
    "code": 180974,
    "clubCode": "NEW",
-   "position": "DM",
-   "positionSource": "understat_pl+fotmob_position_id",
-   "line": "DM",
-   "secondaryPositions": [
-    "CM"
-   ],
+   "position": "CM",
+   "positionSource": "understat_pl+tm_position+sofascore_band",
+   "line": "CM",
+   "secondaryPositions": [],
    "canCover": [
-    "CB",
-    "CM"
+    "AM",
+    "CAM",
+    "DM"
    ],
    "depthTier": 0,
    "squadNumber": 7,
@@ -9338,7 +9342,7 @@
     "RW",
     "ST"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 11,
    "status": "available",
    "expectedReturnGw": null
@@ -9364,7 +9368,7 @@
    "code": 232653,
    "clubCode": "NEW",
    "position": "CM",
-   "positionSource": "understat_pl+tm_position+sofascore_band",
+   "positionSource": "understat_pl+tm_position",
    "line": "CM",
    "secondaryPositions": [],
    "canCover": [
@@ -9676,7 +9680,7 @@
     "LW",
     "RW"
    ],
-   "depthTier": 3,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -9825,7 +9829,7 @@
     "RM",
     "RW"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 34,
    "status": "available",
    "expectedReturnGw": null
@@ -9982,7 +9986,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 4,
    "status": "available",
    "expectedReturnGw": null
@@ -9990,16 +9994,18 @@
   {
    "code": 247348,
    "clubCode": "NFO",
-   "position": "RWB",
-   "positionSource": "understat_pl+fotmob_position_id",
-   "line": "FB",
+   "position": "RW",
+   "positionSource": "understat_pl+tm_position",
+   "line": "WF",
    "secondaryPositions": [
-    "RW"
+    "RWB"
    ],
    "canCover": [
-    "RB",
+    "AM",
+    "CF",
     "RM",
-    "RW"
+    "RWB",
+    "ST"
    ],
    "depthTier": 1,
    "squadNumber": 23,
@@ -10272,7 +10278,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 3,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -10359,10 +10365,10 @@
     "RW",
     "RWB"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": null,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 105717,
@@ -10497,7 +10503,7 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -10935,7 +10941,7 @@
    "code": 109646,
    "clubCode": "TOT",
    "position": "CB",
-   "positionSource": "understat_pl+tm_position+fotmob_position_id+sofascore_band",
+   "positionSource": "understat_pl+tm_position+fotmob_position_id",
    "line": "CB",
    "secondaryPositions": [],
    "canCover": [
@@ -11013,7 +11019,7 @@
     "LW",
     "RW"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 10,
    "status": "available",
    "expectedReturnGw": null
@@ -11080,7 +11086,7 @@
    "code": 221466,
    "clubCode": "TOT",
    "position": "CB",
-   "positionSource": "understat_pl+tm_position+fotmob_position_id",
+   "positionSource": "understat_pl+tm_position+fotmob_position_id+sofascore_band",
    "line": "CB",
    "secondaryPositions": [],
    "canCover": [
@@ -11158,7 +11164,7 @@
    "depthTier": 1,
    "squadNumber": 8,
    "status": "doubtful",
-   "expectedReturnGw": null
+   "expectedReturnGw": 16
   },
   {
    "code": 438234,
@@ -11265,7 +11271,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 29,
    "status": "doubtful",
    "expectedReturnGw": null
@@ -11347,7 +11353,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 37,
    "status": "available",
    "expectedReturnGw": null
@@ -11456,7 +11462,7 @@
     "LM",
     "ST"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 39,
    "status": "available",
    "expectedReturnGw": null
@@ -11545,7 +11551,7 @@
     "LW",
     "RW"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 18,
    "status": "available",
    "expectedReturnGw": null
@@ -11579,7 +11585,7 @@
     "LM",
     "ST"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 10,
    "status": "available",
    "expectedReturnGw": null
