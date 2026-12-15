@@ -1,0 +1,139 @@
+{
+  "slug": "gw15-bin-xi",
+  "kind": "bin-xi",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 15,
+  "gameweek": 15,
+  "filedAt": "2026-12-15T03:32:48.786Z",
+  "expiresAt": null,
+  "edition": "Bins Out",
+  "byline": "Top Bins",
+  "headline": "Refuse collection",
+  "deck": "Dario Osorio's 10 points led a Bin XI that scored 87, more than any side in the league.",
+  "body": "Dario Osorio is the pick of the bin. Two assists in Crystal Palace's 2-1 win over Manchester United, a clean sheet with them, and a tackle, an interception and a clearance across 76 minutes. Ten points from the middle of the park.\n\nThe back five is mostly Hull City, who kept Tottenham Hotspur out. Nobel Mendy, John Egan again and Ryan Giles took the clean sheet, Giles adding an assist in 67 minutes. Sepp van den Berg from Brentford's win away to Fulham and Taylor Harwood-Bellis from Aston Villa's 6-0 at Coventry City complete the line, with Lukas Hornícek in goal after Newcastle United's 3-0 away to Ipswich Town. Luke O'Nien partners Osorio again, with a goal in Sunderland's 2-2 with Nottingham Forest. Up front, Matias Fernandez-Pardo scored a brace for the Magpies and Christos Tzolis made two for Arsenal. Jaidon Anthony, here again, scored for the Bees after The Truffle Pigs dropped him ahead of the gameweek.",
+  "subjects": [
+    "bin-xi:gw15"
+  ],
+  "image": null,
+  "face": {
+    "code": 533646,
+    "name": "Dario Osorio",
+    "clubId": 8,
+    "position": "M"
+  },
+  "ties": [],
+  "extras": {
+    "bin": {
+      "shape": "5-2-3",
+      "total": 87,
+      "xi": [
+        {
+          "name": "Lukas Hornícek",
+          "code": 470551,
+          "slot": "G",
+          "club": "NEW",
+          "points": 7,
+          "minutes": 90
+        },
+        {
+          "name": "Nobel Mendy",
+          "code": 606930,
+          "slot": "D",
+          "club": "HUL",
+          "points": 8,
+          "minutes": 90
+        },
+        {
+          "name": "Sepp van den Berg",
+          "code": 444765,
+          "slot": "D",
+          "club": "BRE",
+          "points": 8,
+          "minutes": 90
+        },
+        {
+          "name": "John Egan",
+          "code": 108416,
+          "slot": "D",
+          "club": "HUL",
+          "points": 7,
+          "minutes": 90
+        },
+        {
+          "name": "Ryan Giles",
+          "code": 232351,
+          "slot": "D",
+          "club": "HUL",
+          "points": 8,
+          "minutes": 67
+        },
+        {
+          "name": "Taylor Harwood-Bellis",
+          "code": 245719,
+          "slot": "D",
+          "club": "AVL",
+          "points": 6,
+          "minutes": 90
+        },
+        {
+          "name": "Dario Osorio",
+          "code": 533646,
+          "slot": "M",
+          "club": "CRY",
+          "points": 10,
+          "minutes": 76
+        },
+        {
+          "name": "Luke O'Nien",
+          "code": 167512,
+          "slot": "M",
+          "club": "SUN",
+          "points": 7,
+          "minutes": 90
+        },
+        {
+          "name": "Jaidon Anthony",
+          "code": 444180,
+          "slot": "F",
+          "club": "BRE",
+          "points": 8,
+          "minutes": 90
+        },
+        {
+          "name": "Matias Fernandez-Pardo",
+          "code": 613221,
+          "slot": "F",
+          "club": "NEW",
+          "points": 10,
+          "minutes": 75
+        },
+        {
+          "name": "Christos Tzolis",
+          "code": 439509,
+          "slot": "F",
+          "club": "ARS",
+          "points": 8,
+          "minutes": 81
+        }
+      ],
+      "keyStats": [
+        {
+          "label": "Most shots",
+          "value": "Anthony 6 (2 on target)"
+        },
+        {
+          "label": "Chances created",
+          "value": "Osorio, Fernandez-Pardo, Tzolis 3"
+        },
+        {
+          "label": "Top xG",
+          "value": "O'Nien 1.00, Anthony 0.91, Fernandez-Pardo 0.74"
+        },
+        {
+          "label": "Top xA",
+          "value": "Osorio 0.72, Tzolis 0.55"
+        }
+      ]
+    }
+  }
+}

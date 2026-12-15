@@ -1,0 +1,484 @@
+{
+  "slug": "gw15-prem-report-2026-12-14",
+  "kind": "match-report",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 15,
+  "gameweek": 15,
+  "filedAt": "2026-12-15T03:32:48.786Z",
+  "expiresAt": null,
+  "edition": "Monday Prem Report",
+  "byline": "The Back Page",
+  "headline": "Spurs feel the McBurn",
+  "deck": "Hull City beat Tottenham Hotspur 2-0",
+  "body": "",
+  "subjects": [
+    "match-report:gw15:2026-12-14"
+  ],
+  "image": null,
+  "face": {
+    "code": 169432,
+    "name": "McBurnie",
+    "clubId": 11,
+    "position": null
+  },
+  "ties": [],
+  "extras": {
+    "reports": [
+      {
+        "fixtureCode": 2645340,
+        "kickoff": "2026-12-14T20:00:00Z",
+        "home": {
+          "code": 88,
+          "score": 2,
+          "goals": [
+            "Kinsky 10 og",
+            "McBurnie 21 pen"
+          ],
+          "assists": [],
+          "manager": "Sergej Jakirovic",
+          "lineup": {
+            "formation": "5-3-2",
+            "lines": [
+              [
+                {
+                  "name": "Tzolakis",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7.8
+                }
+              ],
+              [
+                {
+                  "name": "Coyle",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Herrington",
+                    "minute": "78",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 6.5
+                },
+                {
+                  "name": "Ajayi",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7
+                },
+                {
+                  "name": "Egan",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7
+                },
+                {
+                  "name": "Mendy",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7.4
+                },
+                {
+                  "name": "Giles",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Belloumi",
+                    "minute": "68",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 7.6
+                }
+              ],
+              [
+                {
+                  "name": "Crooks",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Hjertø-Dahl",
+                    "minute": "78",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 6.7
+                },
+                {
+                  "name": "Gourna-Douath",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.5
+                },
+                {
+                  "name": "Slater",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5
+                }
+              ],
+              [
+                {
+                  "name": "McBurnie",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Ansah",
+                    "minute": "56",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 6.3
+                },
+                {
+                  "name": "Thomas",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Norton-Cuffy",
+                    "minute": "69",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 3.9
+                }
+              ]
+            ],
+            "unused": [
+              "Hughes",
+              "Gelhardt",
+              "Cho",
+              "Butland"
+            ]
+          },
+          "next": "Manchester City (a)"
+        },
+        "away": {
+          "code": 6,
+          "score": 0,
+          "goals": [],
+          "assists": [],
+          "manager": "Roberto De Zerbi",
+          "lineup": {
+            "formation": "4-2-3-1",
+            "lines": [
+              [
+                {
+                  "name": "Kinsky",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 1.8
+                }
+              ],
+              [
+                {
+                  "name": "Porro",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 1.9
+                },
+                {
+                  "name": "Adarabioyo",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Senesi",
+                    "minute": "46",
+                    "booked": true,
+                    "mark": 2.4
+                  },
+                  "mark": 2.1
+                },
+                {
+                  "name": "van de Ven",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.5
+                },
+                {
+                  "name": "Robertson",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Udogie",
+                    "minute": "71",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 3.5
+                }
+              ],
+              [
+                {
+                  "name": "Gray",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Kulusevski",
+                    "minute": "80",
+                    "booked": false,
+                    "mark": 3.4
+                  },
+                  "mark": 4.5
+                },
+                {
+                  "name": "Bentancur",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.1
+                }
+              ],
+              [
+                {
+                  "name": "Kudus",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 2.9
+                },
+                {
+                  "name": "Maddison",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Marmoush",
+                    "minute": "80",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 2.9
+                },
+                {
+                  "name": "Williams-Barnett",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Tel",
+                    "minute": "72",
+                    "booked": false,
+                    "mark": 3.4
+                  },
+                  "mark": 4.1
+                }
+              ],
+              [
+                {
+                  "name": "Solanke",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.5
+                }
+              ]
+            ],
+            "unused": [
+              "Gunter",
+              "Fernandes",
+              "Gallagher",
+              "Bergvall"
+            ]
+          },
+          "next": "Liverpool (a)"
+        },
+        "halfTime": {
+          "home": 2,
+          "away": 0
+        },
+        "venue": "The MKM Stadium",
+        "attendance": 24466,
+        "referee": "Tony Harrington",
+        "standfirst": "Hull City beat Tottenham Hotspur 2-0, scoring twice inside 11 minutes.",
+        "account": "Antonín Kinsky put it into his own net in the 10th minute to hand Hull the lead. Oliver McBurnie made it 2-0 from the penalty spot 11 minutes after the own goal, sending his right-footed kick into the middle of the goal.\nTottenham lost Tosin Adarabioyo to injury at the interval. Hull then saw McBurnie go off injured after 56 minutes.",
+        "sections": [
+          {
+            "head": "McBurnie's penalty, then injury",
+            "pitch": "McBurnie's penalty took him to seven league goals this season, and he had four shots before going off. The injury appeared to be to his lower leg.",
+            "stake": "its_ohi have him, for four points, and lost 45-34 to AtleticoTimHortons."
+          },
+          {
+            "head": "Tzolakis' five saves",
+            "pitch": "Konstantinos Tzolakis kept out every one of the five Tottenham efforts that came at him, saves that brought him a clean sheet.",
+            "stake": "Bayern Bru have him, for nine points, and beat The Raccoons 65-44."
+          },
+          {
+            "head": "Ajayi's defensive point",
+            "pitch": "Semi Ajayi came away from the win over Spurs with his clean sheet and one defensive point, in front of Tzolakis in the Hull goal.",
+            "stake": "Bayern Bru have him, for seven points."
+          }
+        ],
+        "keyStats": [
+          {
+            "label": "Points",
+            "value": "Tzolakis 9 (Bayern Bru), Giles 8, Mendy 8, Ajayi 7 (Bayern Bru)"
+          },
+          {
+            "label": "Shots",
+            "value": "11 (5 on target) v 21 (6)"
+          },
+          {
+            "label": "xG",
+            "value": "Hull 1.36, Tottenham 1.63"
+          },
+          {
+            "label": "Saves",
+            "value": "Tzolakis 5, Kinsky 5"
+          },
+          {
+            "label": "DefCon",
+            "value": "Egan 2, Mendy 2, Bentancur 2"
+          },
+          {
+            "label": "Clean sheet, full match",
+            "value": "Tzolakis, Ajayi, Egan, Mendy"
+          },
+          {
+            "label": "Off before the hour",
+            "value": "McBurnie 56 (injured), Adarabioyo 46 (injured)"
+          },
+          {
+            "label": "Most shots",
+            "value": "McBurnie 4 (1 on target, 1 goal)"
+          },
+          {
+            "label": "Chances created",
+            "value": "Porro 4"
+          }
+        ],
+        "star": {
+          "name": "Tzolakis",
+          "club": "Hull",
+          "holder": "Bayern Bru",
+          "mark": 7.8,
+          "did": ""
+        },
+        "rows": [
+          {
+            "minute": "10",
+            "kind": "OG",
+            "side": "home",
+            "text": "Kinsky"
+          },
+          {
+            "minute": "12",
+            "kind": "Booked",
+            "side": "home",
+            "text": "Crooks"
+          },
+          {
+            "minute": "21",
+            "kind": "Pen",
+            "side": "home",
+            "text": "McBurnie"
+          },
+          {
+            "minute": "21",
+            "kind": "Booked",
+            "side": "home",
+            "text": "McBurnie"
+          },
+          {
+            "minute": "31",
+            "kind": "Booked",
+            "side": "home",
+            "text": "Egan"
+          },
+          {
+            "minute": "46",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Senesi for Adarabioyo, injured"
+          },
+          {
+            "minute": "51",
+            "kind": "Booked",
+            "side": "home",
+            "text": "Giles"
+          },
+          {
+            "minute": "54",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Senesi"
+          },
+          {
+            "minute": "56",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Ansah for McBurnie, injured"
+          },
+          {
+            "minute": "68",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Belloumi for Giles"
+          },
+          {
+            "minute": "69",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Norton-Cuffy for Thomas"
+          },
+          {
+            "minute": "71",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Udogie for Robertson"
+          },
+          {
+            "minute": "72",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Tel for Williams-Barnett"
+          },
+          {
+            "minute": "78",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Herrington for Coyle"
+          },
+          {
+            "minute": "78",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Hjertø-Dahl for Crooks"
+          },
+          {
+            "minute": "80",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Kulusevski for Gray"
+          },
+          {
+            "minute": "80",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Marmoush for Maddison"
+          },
+          {
+            "minute": "90+1",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Bentancur"
+          },
+          {
+            "minute": "90+7",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Porro"
+          }
+        ],
+        "video": "tDR5SoVwB_U"
+      }
+    ]
+  }
+}
