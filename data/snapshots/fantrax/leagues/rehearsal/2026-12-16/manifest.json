@@ -1,30 +1,30 @@
 {
-  "capturedAt": "2026-12-16T01:02:47.542Z",
+  "capturedAt": "2026-12-16T07:59:04.160Z",
   "leagueId": "zbn1z3ukmsgb36sz",
   "reads": [
     {
       "method": "getLeagueInfo",
       "ok": false,
       "code": "WARNING",
-      "message": "Fantrax getLeagueInfo: WARNING — This API requires an API key. Contact Fantrax support to request access."
+      "message": "Fantrax getLeagueInfo: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
     },
     {
       "method": "getTeamRosters",
       "ok": false,
       "code": "WARNING",
-      "message": "Fantrax getTeamRosters: WARNING — This API requires an API key. Contact Fantrax support to request access."
+      "message": "Fantrax getTeamRosters: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
     },
     {
       "method": "getStandings",
       "ok": false,
       "code": "WARNING",
-      "message": "Fantrax getStandings: WARNING — This API requires an API key. Contact Fantrax support to request access."
+      "message": "Fantrax getStandings: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
     },
     {
       "method": "getDraftResults",
       "ok": false,
       "code": "WARNING",
-      "message": "Fantrax getDraftResults: WARNING — This API requires an API key. Contact Fantrax support to request access."
+      "message": "Fantrax getDraftResults: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
     },
     {
       "method": "getTransactionDetailsHistory-CLAIM_DROP",
