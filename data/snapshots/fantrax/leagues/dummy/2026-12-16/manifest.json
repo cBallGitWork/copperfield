@@ -1,0 +1,45 @@
+{
+  "capturedAt": "2026-12-16T01:02:47.542Z",
+  "leagueId": "w05aib75mtj36y1g",
+  "reads": [
+    {
+      "method": "getLeagueInfo",
+      "ok": false,
+      "code": "WARNING",
+      "message": "Fantrax getLeagueInfo: WARNING — This API requires an API key. Contact Fantrax support to request access."
+    },
+    {
+      "method": "getTeamRosters",
+      "ok": false,
+      "code": "WARNING",
+      "message": "Fantrax getTeamRosters: WARNING — This API requires an API key. Contact Fantrax support to request access."
+    },
+    {
+      "method": "getStandings",
+      "ok": false,
+      "code": "WARNING",
+      "message": "Fantrax getStandings: WARNING — This API requires an API key. Contact Fantrax support to request access."
+    },
+    {
+      "method": "getDraftResults",
+      "ok": false,
+      "code": "WARNING",
+      "message": "Fantrax getDraftResults: WARNING — This API requires an API key. Contact Fantrax support to request access."
+    },
+    {
+      "method": "getTransactionDetailsHistory-CLAIM_DROP",
+      "ok": true,
+      "bytes": 22779
+    },
+    {
+      "method": "getTransactionDetailsHistory-TRADE",
+      "ok": true,
+      "bytes": 17273
+    },
+    {
+      "method": "getTransactionDetailsHistory-LINEUP_CHANGE",
+      "ok": true,
+      "bytes": 11918
+    }
+  ]
+}
