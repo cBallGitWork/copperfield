@@ -1,0 +1,674 @@
+{
+  "slug": "gw16-presser-2026-12-18",
+  "kind": "presser",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 16,
+  "gameweek": 16,
+  "filedAt": "2026-12-18T20:42:16.592Z",
+  "expiresAt": "2026-12-19T12:15:00.000Z",
+  "edition": "The Team Sheet",
+  "byline": "The Team Sheet",
+  "headline": "Thursday and Friday Pressers",
+  "deck": "Murillo suspended for Nottingham Forest, a ban and not an injury",
+  "body": "Murillo is suspended for Nottingham Forest, Oliver Glasner said on Friday. The absence is a ban, not an injury.",
+  "subjects": [
+    "presser:gw16:2026-12-18"
+  ],
+  "image": null,
+  "face": {
+    "code": 575476,
+    "name": "Murillo",
+    "clubId": 18,
+    "position": null
+  },
+  "ties": [],
+  "extras": {
+    "teamNews": [
+      {
+        "club": "Nottingham Forest",
+        "code": 17,
+        "line": "Chris Wood faces two to three weeks out with the hamstring injury he picked up early in the week, Igor Jesus is back, and Nicolás Domínguez could be available against Manchester United.",
+        "men": [
+          {
+            "name": "Murillo",
+            "owner": "Raccoons",
+            "status": "Suspended",
+            "note": ""
+          },
+          {
+            "name": "Chris Wood",
+            "status": "OUT",
+            "note": "two to three weeks; hamstring, injured early in the week"
+          },
+          {
+            "name": "Igor Jesus",
+            "owner": "Atletico",
+            "status": "FIT",
+            "note": "returns to the squad"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "James McAtee"
+          },
+          {
+            "name": "Nicolás Domínguez"
+          },
+          {
+            "name": "Nicolò Savona"
+          }
+        ],
+        "quote": {
+          "text": "Not too serious, but again two to three weeks, especially now in the busy period, we don’t like it.",
+          "said": "Oliver Glasner"
+        },
+        "fixture": {
+          "opponent": "Everton",
+          "home": true,
+          "kickoff": "2026-12-20T14:00:00Z"
+        }
+      },
+      {
+        "club": "Brighton & Hove Albion",
+        "code": 36,
+        "line": "José Andrés is banned, Fabian Hurzeler said on Friday.",
+        "men": [
+          {
+            "name": "José Andrés",
+            "status": "Suspended",
+            "note": ""
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Lewis Dunk",
+            "owner": "its_ohi"
+          },
+          {
+            "name": "Evan Ferguson"
+          },
+          {
+            "name": "Malick Yalcouyé"
+          },
+          {
+            "name": "Zadok Yohanna"
+          },
+          {
+            "name": "Mitoma"
+          }
+        ],
+        "fixture": {
+          "opponent": "Ipswich Town",
+          "home": true,
+          "kickoff": "2026-12-20T14:00:00Z"
+        }
+      },
+      {
+        "club": "Aston Villa",
+        "code": 7,
+        "line": "Goretzka faces three or four weeks out and Lindelöf two, both with small injuries that rule them out on Monday, and everyone apart from Amadou Onana is training normally.",
+        "stillOut": [
+          {
+            "name": "Amadou Onana"
+          }
+        ],
+        "quote": {
+          "text": "More or less, Goretzka is three or four weeks and Lindelöf two weeks, more or less.",
+          "said": "Unai Emery"
+        },
+        "fixture": {
+          "opponent": "Chelsea",
+          "home": false,
+          "kickoff": "2026-12-21T20:00:00Z"
+        }
+      },
+      {
+        "club": "Liverpool",
+        "code": 14,
+        "line": "Alexis Mac Allister and Bradley Barcola are both banned, and Ryan Gravenberch is still not training, able to run and work with a ball but in pain when he wears boots.",
+        "men": [
+          {
+            "name": "Alexis Mac Allister",
+            "owner": "its_ohi",
+            "status": "Suspended",
+            "note": ""
+          },
+          {
+            "name": "Bradley Barcola",
+            "owner": "Bru",
+            "status": "Suspended",
+            "note": ""
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Ryan Gravenberch"
+          },
+          {
+            "name": "Endo"
+          },
+          {
+            "name": "Conor Bradley"
+          },
+          {
+            "name": "Giovanni Leoni"
+          },
+          {
+            "name": "Hugo Ekitiké"
+          }
+        ],
+        "quote": {
+          "text": "So, now we are giving him more time, so when he comes [back], he plays free of any pain.",
+          "said": "Andoni Iraola"
+        },
+        "fixture": {
+          "opponent": "Tottenham Hotspur",
+          "home": true,
+          "kickoff": "2026-12-19T17:30:00Z"
+        }
+      },
+      {
+        "club": "Arsenal",
+        "code": 3,
+        "line": "Bukayo Saka is expected back in training soon, though whether he can play or join the squad is undecided.",
+        "stillOut": [
+          {
+            "name": "Bukayo Saka",
+            "owner": "Hazza"
+          }
+        ],
+        "quote": {
+          "text": "[He’ll be back] soon, to train.",
+          "said": "Mikel Arteta"
+        },
+        "fixture": {
+          "opponent": "Manchester United",
+          "home": true,
+          "kickoff": "2026-12-20T16:30:00Z"
+        }
+      },
+      {
+        "club": "Tottenham Hotspur",
+        "code": 6,
+        "line": "Mykhailo Mudryk's ankle needs another couple of weeks before a return can be judged, Luca Williams-Barnett misses Friday's match through fatigue on medical advice but is available for the one after, and Van Hecke and Tonali are available.",
+        "men": [
+          {
+            "name": "Mykhailo Mudryk",
+            "status": "OUT",
+            "note": "ankle; return date unclear"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Tosin"
+          },
+          {
+            "name": "Xavi"
+          },
+          {
+            "name": "Sávio"
+          },
+          {
+            "name": "Wilson Odobert"
+          }
+        ],
+        "quote": {
+          "text": "It is not clear yet. I think we need another couple of weeks to understand.",
+          "said": "Roberto De Zerbi"
+        },
+        "fixture": {
+          "opponent": "Liverpool",
+          "home": false,
+          "kickoff": "2026-12-19T17:30:00Z"
+        }
+      },
+      {
+        "club": "Brentford",
+        "code": 94,
+        "line": "Jannik Schuster has had surgery and faces a number of weeks out, while Kristoffer Ajer has trained after the illness that kept him out of the previous weekend's match and Yehor Yarmoliuk is fit again.",
+        "men": [
+          {
+            "name": "Yehor Yarmoliuk",
+            "status": "FIT",
+            "note": "back from a head injury; okay now"
+          },
+          {
+            "name": "Jannik Schuster",
+            "status": "OUT",
+            "note": "a number of weeks; after surgery"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Rico Henry"
+          },
+          {
+            "name": "Callum Wilson"
+          },
+          {
+            "name": "Aaron Hickey"
+          },
+          {
+            "name": "Nathan Collins"
+          }
+        ],
+        "quote": {
+          "text": "Jannik has had surgery on an ankle issue. He’ll be out for a number of weeks.",
+          "said": "Keith Andrews"
+        },
+        "fixture": {
+          "opponent": "Newcastle United",
+          "home": true,
+          "kickoff": "2026-12-19T12:30:00Z"
+        }
+      },
+      {
+        "club": "Crystal Palace",
+        "code": 31,
+        "line": "Quinten Timber sprained an ankle ligament in Wednesday's match and faces two to three weeks out, Ismaïla Sarr is running but not yet with the team, and Mitchell may come too soon for this game.",
+        "men": [
+          {
+            "name": "Ismaïla Sarr",
+            "status": "OUT",
+            "note": "groin; running, not with the team"
+          },
+          {
+            "name": "Chadi Riad",
+            "status": "OUT",
+            "note": "knee"
+          },
+          {
+            "name": "Honest Ahanor",
+            "status": "OUT",
+            "note": "weeks; hamstring, injured in midweek"
+          },
+          {
+            "name": "Quinten Timber",
+            "status": "OUT",
+            "note": "two to three weeks; sprained ankle ligament"
+          },
+          {
+            "name": "Cheick Doucouré",
+            "status": "Doubt",
+            "note": "minor muscle injury"
+          },
+          {
+            "name": "Will Hughes",
+            "status": "OUT",
+            "note": "misses Crystal Palace's match"
+          }
+        ],
+        "quote": {
+          "text": "Unfortunately, Honest [Ahanor] has got a hamstring injury in the game [in midweek] and will be out for weeks.",
+          "said": "Thomas Frank"
+        },
+        "fixture": {
+          "opponent": "Sunderland",
+          "home": false,
+          "kickoff": "2026-12-20T14:00:00Z"
+        }
+      },
+      {
+        "club": "Ipswich Town",
+        "code": 40,
+        "stillOut": [
+          {
+            "name": "Exequiel Palacios"
+          },
+          {
+            "name": "Darnell Furlong"
+          }
+        ],
+        "fixture": {
+          "opponent": "Brighton & Hove Albion",
+          "home": false,
+          "kickoff": "2026-12-20T14:00:00Z"
+        }
+      },
+      {
+        "club": "Everton",
+        "code": 11,
+        "line": "Thierno Barry has played through an ankle problem for a couple of weeks, Jarrad Branthwaite was left out because a Thursday-Sunday turnaround came too quickly, and Hayden Hackney is being monitored.",
+        "men": [
+          {
+            "name": "Hayden Hackney",
+            "status": "Doubt",
+            "note": "being monitored; did not start against Fleetwood Town"
+          }
+        ],
+        "quote": {
+          "text": "He’s carried a little bit of an ankle injury for the last couple of weeks but, in the main, he’s been fine.",
+          "said": "David Moyes"
+        },
+        "fixture": {
+          "opponent": "Nottingham Forest",
+          "home": false,
+          "kickoff": "2026-12-20T14:00:00Z"
+        }
+      },
+      {
+        "club": "Manchester United",
+        "code": 1,
+        "line": "Matheus Cunha, Matthijs De Ligt and Lisandro Martinez are being assessed day by day, each at a different stage of recovery.",
+        "men": [
+          {
+            "name": "Ayden Heaven",
+            "status": "FIT",
+            "note": "training normally; no concussion from the Palace game"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Leny Yoro"
+          },
+          {
+            "name": "Carlos Baleba"
+          },
+          {
+            "name": "Manuel Ugarte"
+          },
+          {
+            "name": "Benjamin Sesko"
+          }
+        ],
+        "quote": {
+          "text": "Ayden is training normally. He’s available. He didn’t suffer a concussion in the game against Palace.",
+          "said": "Mauricio Pochettino"
+        },
+        "fixture": {
+          "opponent": "Arsenal",
+          "home": false,
+          "kickoff": "2026-12-20T16:30:00Z"
+        }
+      },
+      {
+        "club": "Newcastle United",
+        "code": 4,
+        "line": "Anthony Elanga, Joe Willock and Amar Dedic return, the illness in the camp appears to have cleared, and Tino Livramento is not being rushed but could be back before the year is out.",
+        "men": [
+          {
+            "name": "Amar Dedic",
+            "status": "FIT",
+            "note": ""
+          },
+          {
+            "name": "Anthony Elanga",
+            "status": "FIT",
+            "note": "training again"
+          },
+          {
+            "name": "Joe Willock",
+            "status": "FIT",
+            "note": "training again"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Tino Livramento"
+          },
+          {
+            "name": "Ewen Jaouen"
+          }
+        ],
+        "quote": {
+          "text": "They can train at the moment and we consider them, of course, being again part of the squad.",
+          "said": "Matthias Jaissle"
+        },
+        "fixture": {
+          "opponent": "Brentford",
+          "home": false,
+          "kickoff": "2026-12-19T12:30:00Z"
+        }
+      },
+      {
+        "club": "Fulham",
+        "code": 54,
+        "line": "Calvin Bassey is available again.",
+        "men": [
+          {
+            "name": "Calvin Bassey",
+            "status": "FIT",
+            "note": ""
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Josh King"
+          },
+          {
+            "name": "Ryan Sessegnon"
+          },
+          {
+            "name": "Oscar Bobb"
+          }
+        ],
+        "fixture": {
+          "opponent": "Leeds United",
+          "home": false,
+          "kickoff": "2026-12-19T15:00:00Z"
+        }
+      },
+      {
+        "club": "Chelsea",
+        "code": 8,
+        "line": "João Pedro has had three good days of training after his quad injury, Emmanuel Emegha faces a few weeks out pending a final diagnosis, and Moises is fine for Monday.",
+        "men": [
+          {
+            "name": "João Pedro",
+            "owner": "Beef",
+            "status": "FIT",
+            "note": "back from a quad injury; three good days of training"
+          },
+          {
+            "name": "Emmanuel Emegha",
+            "status": "OUT",
+            "note": "a few weeks; hamstring, diagnosis pending"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Jorrel Hato"
+          },
+          {
+            "name": "Aaron Anselmino"
+          },
+          {
+            "name": "Reece James"
+          }
+        ],
+        "quote": {
+          "text": "He did a first test but we need to wait a bit longer to have the definitive diagnosis for the injury. But yes, he’s going to be a few weeks out.",
+          "said": "Xabi Alonso"
+        },
+        "fixture": {
+          "opponent": "Aston Villa",
+          "home": true,
+          "kickoff": "2026-12-21T20:00:00Z"
+        }
+      },
+      {
+        "club": "Leeds United",
+        "code": 2,
+        "line": "Gabby Gudmundsson, James Justin and Dominic all missed sessions with minor problems but none is ruled out, and Anton Stach trained every day after a run of small injuries.",
+        "stillOut": [
+          {
+            "name": "Noah Okafor"
+          },
+          {
+            "name": "Brenden Aaronson"
+          },
+          {
+            "name": "Mateo Joseph"
+          }
+        ],
+        "quote": {
+          "text": "As it stands, at least, I can’t rule out anyone.",
+          "said": "Daniel Farke"
+        },
+        "fixture": {
+          "opponent": "Fulham",
+          "home": true,
+          "kickoff": "2026-12-19T15:00:00Z"
+        }
+      },
+      {
+        "club": "Coventry City",
+        "code": 9,
+        "line": "Taiwo Awoniyi has a tendon injury in his foot and is likely to return in February, while Haji Wright is easing back into training.",
+        "men": [
+          {
+            "name": "Haji Wright",
+            "status": "FIT",
+            "note": "back from a quad injury; integrating into training"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Josh Eccles"
+          },
+          {
+            "name": "Taiwo Awoniyi"
+          }
+        ],
+        "quote": {
+          "text": "It’s a tendon injury in his foot… so we’re looking at probably a February return.",
+          "said": "Frank Lampard"
+        },
+        "fixture": {
+          "opponent": "AFC Bournemouth",
+          "home": false,
+          "kickoff": "2026-12-19T15:00:00Z"
+        }
+      },
+      {
+        "club": "Hull City",
+        "code": 88,
+        "line": "Oli McBurnie faces at least three to four weeks out, Ryan Giles is rested with a left calf problem and should return for Liverpool, and Mohamed Belloumi trained normally and will be in the squad.",
+        "men": [
+          {
+            "name": "Ryan Giles",
+            "status": "OUT",
+            "note": "left calf; precaution, expected back for Liverpool"
+          },
+          {
+            "name": "Oli McBurnie",
+            "owner": "its_ohi",
+            "status": "OUT",
+            "note": "at least three to four weeks"
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Tim Iroegbunam"
+          },
+          {
+            "name": "Elliot Stroud"
+          },
+          {
+            "name": "Matt Targett"
+          },
+          {
+            "name": "Eliot Matazo"
+          },
+          {
+            "name": "Hidemasa Morita"
+          }
+        ],
+        "quote": {
+          "text": "At least it’s 3-4 weeks, but this is the reality and what can we do?",
+          "said": "Sergej Jakirovic"
+        },
+        "fixture": {
+          "opponent": "Manchester City",
+          "home": false,
+          "kickoff": "2026-12-19T15:00:00Z"
+        }
+      },
+      {
+        "club": "Sunderland",
+        "code": 56,
+        "line": "Granit Xhaka has suffered a setback and will continue his rehab in Germany for a few weeks, Chemsdine faces two to four weeks out, and Wilson has a minor hamstring problem being handled with caution.",
+        "men": [
+          {
+            "name": "Enzo Fée",
+            "owner": "Glengarry",
+            "status": "FIT",
+            "note": "back from a muscle injury; returning after the birth of his child, close to training"
+          },
+          {
+            "name": "Daniel Ballard",
+            "status": "FIT",
+            "note": "back from a hamstring injury; training with the team"
+          },
+          {
+            "name": "Thomas Meunier",
+            "status": "FIT",
+            "note": ""
+          }
+        ],
+        "stillOut": [
+          {
+            "name": "Granit Xhaka"
+          },
+          {
+            "name": "Romaine Mundle"
+          }
+        ],
+        "quote": {
+          "text": "For Chemsdine, I think it’s going to be between two and four weeks.",
+          "said": "Regis Le Bris"
+        },
+        "fixture": {
+          "opponent": "Crystal Palace",
+          "home": true,
+          "kickoff": "2026-12-20T14:00:00Z"
+        }
+      },
+      {
+        "club": "AFC Bournemouth",
+        "code": 91,
+        "line": "Alex Tóth, Juanlu Sánchez and Julián Araujo are all out, and three players were changed at half-time on Wednesday to manage fatigue.",
+        "men": [
+          {
+            "name": "Alex Tóth",
+            "status": "OUT",
+            "note": "hamstring"
+          },
+          {
+            "name": "Juanlu Sánchez",
+            "status": "OUT",
+            "note": "ankle"
+          },
+          {
+            "name": "Julián Araujo",
+            "status": "OUT",
+            "note": "thigh"
+          }
+        ],
+        "quote": {
+          "text": "Some players are fatigued, but we changed three [players] at half-time [on Wednesday].",
+          "said": "Marco Rose"
+        },
+        "fixture": {
+          "opponent": "Coventry City",
+          "home": true,
+          "kickoff": "2026-12-19T15:00:00Z"
+        }
+      },
+      {
+        "club": "Manchester City",
+        "code": 43,
+        "line": "Kovacic is the only absentee, and Erling Haaland's recent rest was needed after playing almost every minute.",
+        "quote": {
+          "text": "[Apart from] Kovacic, all of them, they are fit.",
+          "said": "Enzo Maresca"
+        },
+        "fixture": {
+          "opponent": "Hull City",
+          "home": true,
+          "kickoff": "2026-12-19T15:00:00Z"
+        }
+      }
+    ]
+  }
+}
