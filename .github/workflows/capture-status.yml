@@ -28,6 +28,10 @@ permissions:
   contents: read
   issues: write
 
+env:
+  # Fantrax's league API refuses a read without the league's key (since December 2026).
+  FANTRAX_API_KEY: ${{ secrets.FANTRAX_API_KEY }}
+
 jobs:
   # The watchdog's own witness, a job apart so that neither check can skip the other.
   watchdog:

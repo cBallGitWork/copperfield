@@ -26,6 +26,24 @@ function serveLog(pages: string[][], turns = true): { asked: number[] } {
 }
 
 describe("fxea reads", () => {
+  it("send the API key in a POST body, never in the URL a failure would print", async () => {
+    vi.stubEnv("FANTRAX_API_KEY", "key-under-test");
+    const seen: { url: string; init?: RequestInit }[] = [];
+    onTestFinished(() => {
+      vi.unstubAllGlobals();
+      vi.unstubAllEnvs();
+    });
+    vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
+      seen.push({ url, init });
+      return Response.json({ teamInfo: {} });
+    });
+    await fetchLeagueInfo(LEAGUE);
+    expect(seen[0]?.url).toContain(`leagueId=${LEAGUE}`);
+    expect(seen[0]?.url).not.toContain("key-under-test");
+    expect(seen[0]?.init?.method).toBe("POST");
+    expect(JSON.parse(String(seen[0]?.init?.body))).toEqual({ leagueId: LEAGUE, apiKey: "key-under-test" });
+  });
+
   // A WAF page served with a 200 is Fantrax failing, exactly as the same wall's 403 is.
   it("read a web page in place of JSON as a FantraxError, not as a SyntaxError", async () => {
     serve(htmlPage);

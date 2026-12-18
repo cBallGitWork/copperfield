@@ -32,7 +32,14 @@ async function fxeaGet<T>(method: string, params: Record<string, string>): Promi
   }
 
   const url = `${FANTRAX_FXEA_BASE}/${method}?${new URLSearchParams(params)}`;
-  const res = await politeFetch(url, {}, { timeoutMs: FANTRAX_READ_TIMEOUT_MS });
+  // Since December 2026 fxea refuses a read without the league's API key. It rides in a POST body, never the URL,
+  // because a failed request's URL is printed in its error. The read's own parameters go in both: some calls read them
+  // only from the body once it is a POST. A read still, so safe to send twice.
+  const apiKey = process.env.FANTRAX_API_KEY;
+  const init: RequestInit = apiKey
+    ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...params, apiKey }) }
+    : {};
+  const res = await politeFetch(url, init, { timeoutMs: FANTRAX_READ_TIMEOUT_MS, idempotent: true });
 
   // A backstop only: Fantrax reports its own refusals with a 200 and an error body.
   if (!res.ok) throw statusFailure(method, res);
