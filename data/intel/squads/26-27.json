@@ -2,12 +2,12 @@
  "manifest": {
   "season": "26-27",
   "gameweek": null,
-  "exportedAt": "2026-12-15T14:00:26.763154+00:00",
+  "exportedAt": "2026-12-18T17:45:12.602356+00:00",
   "rows": 682,
   "sources": [
    {
     "path": "data/derived/team_squad/season=26-27/team_squad.parquet",
-    "mtime": "2026-12-15T14:00:09.135415+00:00"
+    "mtime": "2026-12-18T12:30:40.951704+00:00"
    }
   ],
   "fpl": "https://fantasy.premierleague.com/api/bootstrap-static/",
@@ -140,10 +140,10 @@
     "CB",
     "CM"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 41,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 205651,
@@ -365,10 +365,10 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 2,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 448104,
@@ -399,10 +399,10 @@
     "LB",
     "RB"
    ],
-   "depthTier": 0,
+   "depthTier": 3,
    "squadNumber": 2,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 466075,
@@ -435,7 +435,7 @@
     "CM",
     "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": 4,
    "status": "doubtful",
    "expectedReturnGw": 16
@@ -451,7 +451,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 49,
    "status": "available",
    "expectedReturnGw": null
@@ -485,10 +485,10 @@
     "LB",
     "RB"
    ],
-   "depthTier": 0,
+   "depthTier": 3,
    "squadNumber": 3,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 616077,
@@ -533,7 +533,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 20,
    "status": "available",
    "expectedReturnGw": null
@@ -620,10 +620,10 @@
     "CF",
     "SS"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 9,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 178301,
@@ -824,10 +824,10 @@
     "CB",
     "CM"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 35,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 449871,
@@ -995,7 +995,7 @@
     "LM",
     "ST"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 8,
    "status": "available",
    "expectedReturnGw": null
@@ -1049,10 +1049,10 @@
     "LM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": null,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 638987,
@@ -1133,10 +1133,10 @@
     "CF",
     "SS"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": null,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 49262,
@@ -1235,10 +1235,10 @@
     "LB",
     "RB"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 21,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 223434,
@@ -1324,7 +1324,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 1,
+   "depthTier": 3,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -1342,10 +1342,10 @@
     "CF",
     "SS"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 24,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 465730,
@@ -1378,10 +1378,10 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 0,
+   "depthTier": 3,
    "squadNumber": 20,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 471551,
@@ -1395,10 +1395,10 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": null,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 487117,
@@ -1414,7 +1414,7 @@
    "depthTier": 0,
    "squadNumber": 28,
    "status": "injured",
-   "expectedReturnGw": 16
+   "expectedReturnGw": null
   },
   {
    "code": 489639,
@@ -1517,10 +1517,10 @@
     "LW",
     "RW"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 41,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 536916,
@@ -1546,7 +1546,7 @@
     "CF",
     "SS"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -1615,10 +1615,10 @@
     "RM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 19,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 592984,
@@ -1631,10 +1631,10 @@
     "CB",
     "CM"
    ],
-   "depthTier": 2,
+   "depthTier": 0,
    "squadNumber": null,
-   "status": "available",
-   "expectedReturnGw": null
+   "status": "suspended",
+   "expectedReturnGw": 16
   },
   {
    "code": 597320,
@@ -1665,7 +1665,7 @@
     "CF",
     "SS"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": 9,
    "status": "doubtful",
    "expectedReturnGw": 16
@@ -1682,10 +1682,10 @@
     "LB",
     "RB"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 44,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 611695,
@@ -1819,10 +1819,10 @@
     "RM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 7,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 155408,
@@ -1835,7 +1835,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 4,
    "status": "available",
    "expectedReturnGw": null
@@ -1885,10 +1885,10 @@
     "CB",
     "CM"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 4,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 201658,
@@ -2064,10 +2064,10 @@
     "LM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 21,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 494521,
@@ -2116,10 +2116,10 @@
     "RM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 4,
    "squadNumber": 50,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 499604,
@@ -2152,7 +2152,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 8,
    "status": "available",
    "expectedReturnGw": null
@@ -2186,10 +2186,10 @@
     "LW",
     "RW"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 22,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 561245,
@@ -2248,10 +2248,10 @@
    "line": "CB",
    "secondaryPositions": [],
    "canCover": [],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 4,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 75115,
@@ -2298,7 +2298,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 35,
    "status": "doubtful",
    "expectedReturnGw": null
@@ -2318,7 +2318,7 @@
    "depthTier": 0,
    "squadNumber": 3,
    "status": "injured",
-   "expectedReturnGw": 16
+   "expectedReturnGw": 17
   },
   {
    "code": 200720,
@@ -2483,10 +2483,10 @@
     "LB",
     "RB"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 4,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 472713,
@@ -2568,7 +2568,7 @@
    "depthTier": 0,
    "squadNumber": null,
    "status": "injured",
-   "expectedReturnGw": null
+   "expectedReturnGw": 17
   },
   {
    "code": 513418,
@@ -2653,7 +2653,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -2703,7 +2703,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -2757,7 +2757,7 @@
     "SS",
     "ST"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 18,
    "status": "available",
    "expectedReturnGw": null
@@ -2776,10 +2776,10 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 14,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 98980,
@@ -2985,10 +2985,10 @@
     "RW",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 43,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 475168,
@@ -3005,9 +3005,9 @@
     "SS",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 10,
-   "status": "injured",
+   "status": "doubtful",
    "expectedReturnGw": 16
   },
   {
@@ -3042,8 +3042,8 @@
    ],
    "depthTier": 1,
    "squadNumber": 25,
-   "status": "doubtful",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 491007,
@@ -3121,10 +3121,10 @@
     "CF",
     "SS"
    ],
-   "depthTier": 1,
+   "depthTier": 0,
    "squadNumber": null,
-   "status": "doubtful",
-   "expectedReturnGw": 16
+   "status": "injured",
+   "expectedReturnGw": 21
   },
   {
    "code": 508479,
@@ -3169,7 +3169,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -3205,7 +3205,7 @@
    "depthTier": 0,
    "squadNumber": 4,
    "status": "injured",
-   "expectedReturnGw": 16
+   "expectedReturnGw": 17
   },
   {
    "code": 567119,
@@ -3218,7 +3218,7 @@
     "CF",
     "SS"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -3234,7 +3234,7 @@
    "depthTier": 0,
    "squadNumber": 23,
    "status": "left_club",
-   "expectedReturnGw": 16
+   "expectedReturnGw": null
   },
   {
    "code": 577016,
@@ -3323,7 +3323,7 @@
    "depthTier": 0,
    "squadNumber": 38,
    "status": "injured",
-   "expectedReturnGw": 16
+   "expectedReturnGw": 20
   },
   {
    "code": 624773,
@@ -3355,7 +3355,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -3456,7 +3456,7 @@
    "depthTier": 0,
    "squadNumber": 11,
    "status": "injured",
-   "expectedReturnGw": 16
+   "expectedReturnGw": 19
   },
   {
    "code": 196100,
@@ -3507,7 +3507,7 @@
    "depthTier": 0,
    "squadNumber": 9,
    "status": "injured",
-   "expectedReturnGw": 17
+   "expectedReturnGw": 26
   },
   {
    "code": 218997,
@@ -3611,10 +3611,10 @@
     "LW",
     "RW"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 10,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 242893,
@@ -3785,10 +3785,10 @@
     "LW",
     "RW"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 12,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 484389,
@@ -4192,10 +4192,10 @@
     "SS",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 14,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 232185,
@@ -4225,7 +4225,7 @@
    ],
    "depthTier": 1,
    "squadNumber": null,
-   "status": "doubtful",
+   "status": "available",
    "expectedReturnGw": null
   },
   {
@@ -4262,7 +4262,7 @@
     "SS",
     "ST"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 9,
    "status": "available",
    "expectedReturnGw": null
@@ -4492,10 +4492,10 @@
     "RM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": null,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 570794,
@@ -4547,10 +4547,10 @@
     "LB",
     "RB"
    ],
-   "depthTier": 0,
+   "depthTier": 3,
    "squadNumber": null,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 606921,
@@ -4777,10 +4777,10 @@
     "CB",
     "CM"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 37,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 242898,
@@ -4828,7 +4828,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -5020,7 +5020,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 45,
    "status": "available",
    "expectedReturnGw": null
@@ -5053,10 +5053,10 @@
     "CB",
     "CM"
    ],
-   "depthTier": 0,
+   "depthTier": 4,
    "squadNumber": 10,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 80201,
@@ -5235,10 +5235,10 @@
     "CM",
     "SS"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 32,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "doubtful",
+   "expectedReturnGw": 17
   },
   {
    "code": 232892,
@@ -5252,10 +5252,10 @@
     "LB",
     "RB"
    ],
-   "depthTier": 1,
+   "depthTier": 0,
    "squadNumber": 3,
-   "status": "available",
-   "expectedReturnGw": null
+   "status": "suspended",
+   "expectedReturnGw": 16
   },
   {
    "code": 244042,
@@ -5289,7 +5289,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 3,
+   "depthTier": 2,
    "squadNumber": 5,
    "status": "available",
    "expectedReturnGw": null
@@ -5306,7 +5306,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -5357,7 +5357,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -5404,9 +5404,9 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": null,
-   "status": "injured",
+   "status": "doubtful",
    "expectedReturnGw": 17
   },
   {
@@ -5507,7 +5507,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -5524,7 +5524,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -5570,10 +5570,10 @@
    "line": "GK",
    "secondaryPositions": [],
    "canCover": [],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 1,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 108416,
@@ -5621,10 +5621,10 @@
     "LB",
     "RB"
    ],
-   "depthTier": 0,
+   "depthTier": 4,
    "squadNumber": 17,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 167825,
@@ -5669,10 +5669,10 @@
     "CF",
     "SS"
    ],
-   "depthTier": 1,
+   "depthTier": 0,
    "squadNumber": 9,
-   "status": "doubtful",
-   "expectedReturnGw": 16
+   "status": "injured",
+   "expectedReturnGw": 21
   },
   {
    "code": 171270,
@@ -5759,7 +5759,7 @@
    "depthTier": 1,
    "squadNumber": 3,
    "status": "available",
-   "expectedReturnGw": null
+   "expectedReturnGw": 17
   },
   {
    "code": 232905,
@@ -5830,7 +5830,7 @@
    "depthTier": 0,
    "squadNumber": 2,
    "status": "left_club",
-   "expectedReturnGw": 16
+   "expectedReturnGw": null
   },
   {
    "code": 444307,
@@ -6207,7 +6207,7 @@
     "CF",
     "SS"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -6223,7 +6223,7 @@
     "CF",
     "SS"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -6414,10 +6414,10 @@
     "CB",
     "CM"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 61,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 216616,
@@ -6583,10 +6583,10 @@
     "CB",
     "CM"
    ],
-   "depthTier": 0,
+   "depthTier": 4,
    "squadNumber": 6,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 431639,
@@ -6758,7 +6758,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 26,
    "status": "available",
    "expectedReturnGw": null
@@ -6793,10 +6793,10 @@
     "RM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 7,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 543968,
@@ -6842,7 +6842,7 @@
     "RM",
     "ST"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 8,
    "status": "available",
    "expectedReturnGw": null
@@ -6963,8 +6963,8 @@
    ],
    "depthTier": 1,
    "squadNumber": 9,
-   "status": "available",
-   "expectedReturnGw": null
+   "status": "doubtful",
+   "expectedReturnGw": 16
   },
   {
    "code": 180135,
@@ -7031,7 +7031,7 @@
    "depthTier": 0,
    "squadNumber": 12,
    "status": "left_club",
-   "expectedReturnGw": 16
+   "expectedReturnGw": null
   },
   {
    "code": 214225,
@@ -7064,8 +7064,8 @@
    ],
    "depthTier": 1,
    "squadNumber": 2,
-   "status": "available",
-   "expectedReturnGw": null
+   "status": "doubtful",
+   "expectedReturnGw": 16
   },
   {
    "code": 221399,
@@ -7136,9 +7136,9 @@
     "LWB",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 5,
-   "status": "injured",
+   "status": "doubtful",
    "expectedReturnGw": 16
   },
   {
@@ -7294,10 +7294,10 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 0,
+   "depthTier": 4,
    "squadNumber": 44,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 492859,
@@ -7317,7 +7317,7 @@
    "depthTier": 0,
    "squadNumber": 29,
    "status": "left_club",
-   "expectedReturnGw": 16
+   "expectedReturnGw": null
   },
   {
    "code": 522047,
@@ -7458,10 +7458,10 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 4,
+   "depthTier": 0,
    "squadNumber": null,
-   "status": "available",
-   "expectedReturnGw": null
+   "status": "injured",
+   "expectedReturnGw": 23
   },
   {
    "code": 171287,
@@ -7475,10 +7475,10 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 12,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 206915,
@@ -7498,7 +7498,7 @@
    "depthTier": 0,
    "squadNumber": 17,
    "status": "left_club",
-   "expectedReturnGw": 16
+   "expectedReturnGw": null
   },
   {
    "code": 214285,
@@ -7529,7 +7529,7 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 30,
    "status": "available",
    "expectedReturnGw": null
@@ -7565,10 +7565,10 @@
     "RM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 25,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 243016,
@@ -7583,10 +7583,10 @@
     "CB",
     "CM"
    ],
-   "depthTier": 2,
+   "depthTier": 0,
    "squadNumber": 10,
-   "status": "available",
-   "expectedReturnGw": null
+   "status": "suspended",
+   "expectedReturnGw": 16
   },
   {
    "code": 243298,
@@ -7604,7 +7604,7 @@
     "RW",
     "ST"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 18,
    "status": "available",
    "expectedReturnGw": null
@@ -7638,7 +7638,7 @@
    "depthTier": 0,
    "squadNumber": null,
    "status": "injured",
-   "expectedReturnGw": 16
+   "expectedReturnGw": null
   },
   {
    "code": 441266,
@@ -7747,10 +7747,10 @@
     "RW",
     "ST"
    ],
-   "depthTier": 1,
+   "depthTier": 0,
    "squadNumber": null,
-   "status": "available",
-   "expectedReturnGw": null
+   "status": "suspended",
+   "expectedReturnGw": 16
   },
   {
    "code": 489580,
@@ -7963,7 +7963,7 @@
     "CB",
     "CM"
    ],
-   "depthTier": 3,
+   "depthTier": 2,
    "squadNumber": 42,
    "status": "available",
    "expectedReturnGw": null
@@ -7998,7 +7998,7 @@
     "LM",
     "ST"
    ],
-   "depthTier": 3,
+   "depthTier": 2,
    "squadNumber": 73,
    "status": "available",
    "expectedReturnGw": null
@@ -8014,7 +8014,7 @@
    "depthTier": 0,
    "squadNumber": 46,
    "status": "injured",
-   "expectedReturnGw": 17
+   "expectedReturnGw": 18
   },
   {
    "code": 718875,
@@ -8048,7 +8048,7 @@
    "depthTier": 2,
    "squadNumber": 8,
    "status": "doubtful",
-   "expectedReturnGw": null
+   "expectedReturnGw": 16
   },
   {
    "code": 106921,
@@ -8222,10 +8222,10 @@
     "LM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 11,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 433036,
@@ -8261,10 +8261,10 @@
     "LM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 18,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 440993,
@@ -8319,7 +8319,7 @@
     "LW",
     "LWB"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": 3,
    "status": "available",
    "expectedReturnGw": null
@@ -8336,10 +8336,10 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 27,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 466052,
@@ -8372,10 +8372,10 @@
     "LM",
     "LWB"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 75,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 477064,
@@ -8389,7 +8389,7 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 82,
    "status": "available",
    "expectedReturnGw": null
@@ -8608,10 +8608,10 @@
    "line": "GK",
    "secondaryPositions": [],
    "canCover": [],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 1,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 59735,
@@ -8621,10 +8621,10 @@
    "line": "GK",
    "secondaryPositions": [],
    "canCover": [],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 26,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 95658,
@@ -8709,10 +8709,10 @@
     "LM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 3,
    "squadNumber": 10,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 184341,
@@ -8727,10 +8727,10 @@
     "LM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 19,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 209365,
@@ -8949,10 +8949,10 @@
     "RM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 16,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 516895,
@@ -9084,7 +9084,7 @@
     "RM",
     "ST"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": 7,
    "status": "available",
    "expectedReturnGw": null
@@ -9119,7 +9119,7 @@
     "RM",
     "ST"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": 7,
    "status": "available",
    "expectedReturnGw": null
@@ -9283,10 +9283,10 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 0,
+   "depthTier": 2,
    "squadNumber": 7,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 200089,
@@ -9304,7 +9304,7 @@
    "depthTier": 1,
    "squadNumber": 28,
    "status": "doubtful",
-   "expectedReturnGw": 16
+   "expectedReturnGw": null
   },
   {
    "code": 201666,
@@ -9396,7 +9396,7 @@
    "depthTier": 0,
    "squadNumber": 21,
    "status": "injured",
-   "expectedReturnGw": 16
+   "expectedReturnGw": 18
   },
   {
    "code": 449434,
@@ -9428,10 +9428,10 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 1,
+   "depthTier": 0,
    "squadNumber": null,
-   "status": "available",
-   "expectedReturnGw": null
+   "status": "suspended",
+   "expectedReturnGw": 16
   },
   {
    "code": 465642,
@@ -9697,7 +9697,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -9730,7 +9730,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -9747,7 +9747,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -9764,7 +9764,7 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 2,
+   "depthTier": 4,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -10210,7 +10210,7 @@
    "depthTier": 0,
    "squadNumber": 2,
    "status": "injured",
-   "expectedReturnGw": 16
+   "expectedReturnGw": 17
   },
   {
    "code": 503301,
@@ -10365,10 +10365,10 @@
     "RW",
     "RWB"
    ],
-   "depthTier": 1,
+   "depthTier": 0,
    "squadNumber": null,
-   "status": "available",
-   "expectedReturnGw": null
+   "status": "suspended",
+   "expectedReturnGw": 16
   },
   {
    "code": 105717,
@@ -10399,7 +10399,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 2,
+   "depthTier": 3,
    "squadNumber": 4,
    "status": "available",
    "expectedReturnGw": null
@@ -10416,7 +10416,7 @@
     "LB",
     "RB"
    ],
-   "depthTier": 1,
+   "depthTier": 2,
    "squadNumber": 13,
    "status": "available",
    "expectedReturnGw": null
@@ -10433,9 +10433,9 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 1,
+   "depthTier": 0,
    "squadNumber": null,
-   "status": "available",
+   "status": "injured",
    "expectedReturnGw": null
   },
   {
@@ -10452,10 +10452,10 @@
     "LB",
     "RB"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 22,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 201895,
@@ -10489,7 +10489,7 @@
    "depthTier": 0,
    "squadNumber": 5,
    "status": "injured",
-   "expectedReturnGw": 18
+   "expectedReturnGw": 19
   },
   {
    "code": 232356,
@@ -10503,7 +10503,7 @@
     "RM",
     "RWB"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": null,
    "status": "available",
    "expectedReturnGw": null
@@ -10592,7 +10592,7 @@
    "depthTier": 0,
    "squadNumber": 14,
    "status": "injured",
-   "expectedReturnGw": 18
+   "expectedReturnGw": 19
   },
   {
    "code": 477547,
@@ -10725,7 +10725,7 @@
     "RW",
     "ST"
    ],
-   "depthTier": 2,
+   "depthTier": 1,
    "squadNumber": 32,
    "status": "available",
    "expectedReturnGw": null
@@ -10744,10 +10744,10 @@
     "CM",
     "SS"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 19,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 549912,
@@ -10762,10 +10762,10 @@
     "LM",
     "ST"
    ],
-   "depthTier": 1,
+   "depthTier": 0,
    "squadNumber": 68,
-   "status": "doubtful",
-   "expectedReturnGw": 16
+   "status": "injured",
+   "expectedReturnGw": 21
   },
   {
    "code": 549940,
@@ -10802,7 +10802,7 @@
    ],
    "depthTier": 1,
    "squadNumber": 11,
-   "status": "available",
+   "status": "doubtful",
    "expectedReturnGw": null
   },
   {
@@ -11001,10 +11001,10 @@
     "CF",
     "SS"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 9,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 172780,
@@ -11218,10 +11218,10 @@
     "CAM",
     "DM"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 21,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 460842,
@@ -11236,10 +11236,10 @@
     "RM",
     "ST"
    ],
-   "depthTier": 0,
+   "depthTier": 1,
    "squadNumber": 20,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 465920,
@@ -11567,10 +11567,10 @@
     "CB",
     "CM"
    ],
-   "depthTier": 0,
+   "depthTier": 3,
    "squadNumber": 15,
-   "status": "injured",
-   "expectedReturnGw": 16
+   "status": "available",
+   "expectedReturnGw": null
   },
   {
    "code": 611917,
