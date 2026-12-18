@@ -1,9 +1,9 @@
 {
   "paginatedResultSet": {
-    "totalNumPages": 3,
+    "totalNumPages": 4,
     "pageNumber": 1,
     "maxResultsPerPage": 100,
-    "totalNumResults": 298
+    "totalNumResults": 301
   },
   "filterSettings": {
     "positionOrGroup": "ALL",
@@ -250,6 +250,646 @@
     "rows": [
       {
         "scorer": {
+          "teamName": "Brighton",
+          "urlName": "pascal-struijk",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brighton_and_Hove_Albion.png",
+          "scorerId": "05mzz",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Undisclosed - Late fitness test (Game-time decision)",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 18, 10:50 AM: Struijk is dealing with a minor...",
+              "typeId": "14"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110240",
+          "name": "Pascal Struijk",
+          "teamShortName": "BHA",
+          "shortName": "P. Struijk"
+        },
+        "executed": true,
+        "numInGroup": 2,
+        "txSetId": "8qpls2f1mxtf2smr",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Fri Dec 18, 2026, 3:04PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "16",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Brighton",
+          "urlName": "jack-hinshelwood",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brighton_and_Hove_Albion.png",
+          "scorerId": "067ys",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 13, 6:31 PM: Hinshelwood registered four shots (one...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110240",
+          "name": "Jack Hinshelwood",
+          "teamShortName": "BHA",
+          "shortName": "J. Hinshelwood"
+        },
+        "executed": true,
+        "txSetId": "8qpls2f1mxtf2smr",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "16",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Fulham",
+          "urlName": "timothy-castagne",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
+          "scorerId": "05o4c",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110063",
+          "name": "Timothy Castagne",
+          "teamShortName": "FUL",
+          "shortName": "T. Castagne"
+        },
+        "executed": true,
+        "disabled": true,
+        "numInGroup": 4,
+        "txSetId": "uxa9lh5umxtf203w",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "domeitalycoach",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "0g0j5mkomuqqwsbu"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "icon": "COMMISSIONER",
+            "align": "LEFT",
+            "content": "Fri Dec 18, 2026, 3:03PM",
+            "iconToolTip": "Executed by Commissioner on Fri Dec 18, 2026, 3:03PM",
+            "rowspan": 4,
+            "key": "date",
+            "toolTip": "<b>Processed</b> Fri Dec 18, 2026, 3:03:53 PM<br/><b>Created</b> Fri Dec 18, 2026, 3:03:53 PM"
+          },
+          {
+            "content": "16",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Manchester City",
+          "urlName": "jeremy-doku",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_City.png",
+          "scorerId": "06fup",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 13, 7:04 PM: Doku assisted once to go with two...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110080",
+          "name": "Jeremy Doku",
+          "teamShortName": "MCI",
+          "shortName": "J. Doku"
+        },
+        "executed": true,
+        "disabled": true,
+        "txSetId": "uxa9lh5umxtf203w",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "domeitalycoach",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "0g0j5mkomuqqwsbu"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench, F",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active, M",
+            "key": "to"
+          },
+          {
+            "content": "16",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Manchester City",
+          "urlName": "gianluigi-donnarumma",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_City.png",
+          "scorerId": "070hs",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "704"
+          ],
+          "defaultPosId": "704",
+          "posShortNames": "G",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 13, 6:59 PM: Donnarumma registered no saves and...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "704"
+          ],
+          "teamId": "110080",
+          "name": "Gianluigi Donnarumma",
+          "teamShortName": "MCI",
+          "shortName": "G. Donnarumma"
+        },
+        "executed": true,
+        "disabled": true,
+        "txSetId": "uxa9lh5umxtf203w",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "domeitalycoach",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "0g0j5mkomuqqwsbu"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "16",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Sunderland",
+          "urlName": "robin-roefs",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Sunderland.png",
+          "scorerId": "06znb",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "704"
+          ],
+          "defaultPosId": "704",
+          "posShortNames": "G",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 13, 2:41 PM: Roefs had two saves and allowed two...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "704"
+          ],
+          "teamId": "110141",
+          "name": "Robin Roefs",
+          "teamShortName": "SUN",
+          "shortName": "R. Roefs"
+        },
+        "executed": true,
+        "disabled": true,
+        "txSetId": "uxa9lh5umxtf203w",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "domeitalycoach",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "0g0j5mkomuqqwsbu"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "content": "16",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Arsenal",
+          "urlName": "jurrien-timber",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
+          "scorerId": "06dmj",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 16, 5:33 AM: Timber has signed a new long-term...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110000",
+          "name": "Jurrien Timber",
+          "teamShortName": "ARS",
+          "shortName": "Jurrien Timber"
+        },
+        "executed": true,
+        "numInGroup": 4,
+        "txSetId": "1woow3c9mxtddji0",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Fri Dec 18, 2026, 2:16PM",
+            "rowspan": 4,
+            "key": "date"
+          },
+          {
+            "content": "16",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Brentford",
+          "urlName": "jaidon-anthony",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
+          "scorerId": "061vk",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 12, 4:55 PM: Anthony scored one goal to go with six...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110237",
+          "name": "Jaidon Anthony",
+          "teamShortName": "BRF",
+          "shortName": "J. Anthony"
+        },
+        "executed": true,
+        "txSetId": "1woow3c9mxtddji0",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "content": "16",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Brentford",
+          "urlName": "sepp-van-den-berg",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
+          "scorerId": "05220",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 13, 1:07 AM: Van den Berg registered one tackle (one...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110237",
+          "name": "Sepp van den Berg",
+          "teamShortName": "BRF",
+          "shortName": "S. van den Berg"
+        },
+        "executed": true,
+        "txSetId": "1woow3c9mxtddji0",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "content": "16",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Chelsea",
+          "urlName": "joao-pedro-junqueira-de-jesus",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Chelsea.png",
+          "scorerId": "05g2o",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Thigh - Late fitness test (Game-time decision) - Expected return Dec 21",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 17, 8:54 AM: Pedro (thigh) has completed three days...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "701"
+          ],
+          "teamId": "110040",
+          "name": "Joao Pedro",
+          "teamShortName": "CHE",
+          "shortName": "Joao Pedro"
+        },
+        "executed": true,
+        "txSetId": "1woow3c9mxtddji0",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "16",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
           "teamName": "Brentford",
           "urlName": "mamadou-sangare",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
@@ -283,6 +923,7 @@
           "shortName": "M. Sangaré"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xwsxf4uumxrcr6w7",
         "deleted": false,
@@ -351,6 +992,7 @@
           "shortName": "N. Elvedi"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "xwsxf4uumxrcr6w7",
         "deleted": false,
         "cells": [
@@ -411,7 +1053,6 @@
           "shortName": "Murillo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "qtiyrye7mxrcak9r",
         "deleted": false,
@@ -480,7 +1121,6 @@
           "shortName": "Matheus Nunes"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "qtiyrye7mxrcak9r",
         "deleted": false,
         "cells": [
@@ -544,6 +1184,7 @@
           "shortName": "J. Anthony"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "9t0bvx22mxqqf9zw",
         "deleted": false,
@@ -614,7 +1255,6 @@
           "shortName": "B. Thomas-Asante"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 3,
         "txSetId": "pnczjeaxmxqq3ix2",
         "deleted": false,
@@ -685,7 +1325,6 @@
           "shortName": "C. Gakpo"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "pnczjeaxmxqq3ix2",
         "deleted": false,
         "cells": [
@@ -737,7 +1376,7 @@
             },
             {
               "tooltip": "Dec 17, 9:10 AM: Justin (knock) is dealing with a minor...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -751,7 +1390,6 @@
           "shortName": "J. Justin"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "pnczjeaxmxqq3ix2",
         "deleted": false,
         "cells": [
@@ -813,6 +1451,7 @@
           "shortName": "V. Janelt"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "wdc720uomxqq2ck2",
         "deleted": false,
@@ -881,6 +1520,7 @@
           "shortName": "J. Kluivert"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "wdc720uomxqq2ck2",
         "deleted": false,
         "cells": [
@@ -942,7 +1582,6 @@
           "shortName": "M. Fernandez-Pardo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "e0hpmqsqmxqfshp8",
         "deleted": false,
@@ -1011,7 +1650,6 @@
           "shortName": "T. Hume"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "e0hpmqsqmxqfshp8",
         "deleted": false,
         "cells": [
@@ -1073,6 +1711,7 @@
           "shortName": "C. Kostoulas"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "859bz8tsmxogdpe7",
         "deleted": false,
@@ -1143,6 +1782,7 @@
           "shortName": "M. Kudus"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "859bz8tsmxogdpe7",
         "deleted": false,
         "cells": [
@@ -1201,7 +1841,6 @@
           "shortName": "V. Muñoz"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "10tk0y2vmxogdjb3",
         "deleted": false,
@@ -1272,7 +1911,6 @@
           "shortName": "M. Kudus"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "10tk0y2vmxogdjb3",
         "deleted": false,
         "cells": [
@@ -1334,6 +1972,7 @@
           "shortName": "Matheus Nunes"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "kcnfn85amxnxmy7l",
         "deleted": false,
@@ -1404,6 +2043,7 @@
           "shortName": "Murillo"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "kcnfn85amxnxmy7l",
         "deleted": false,
         "cells": [
@@ -1465,7 +2105,6 @@
           "shortName": "V. Mykolenko"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ft3jbhlcmxnxmy7g",
         "deleted": false,
@@ -1508,6 +2147,7 @@
           "urlName": "igor-jesus-maciel-da-cruz",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Nottingham_Forest.png",
           "scorerId": "06y9o",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -1517,12 +2157,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 20",
-              "typeId": "1"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 7:05 AM: Jesus (illness) is expected to recover...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 8:45 AM: Jesus (illness) has recovered and is...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -1536,7 +2176,6 @@
           "shortName": "Igor Jesus"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "ft3jbhlcmxnxmy7g",
         "deleted": false,
         "cells": [
@@ -1587,7 +2226,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 17, 6:22 AM: Tonali (undisclosed) returned to team...",
+              "tooltip": "Dec 18, 9:01 AM: Tonali (undisclosed) is available for...",
               "typeId": "14"
             }
           ],
@@ -1602,6 +2241,7 @@
           "shortName": "S. Tonali"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "jgj4pph7mxnxmy7c",
         "deleted": false,
@@ -1673,6 +2313,7 @@
           "shortName": "I. Maatsen"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "jgj4pph7mxnxmy7c",
         "deleted": false,
         "cells": [
@@ -1734,7 +2375,6 @@
           "shortName": "Jurrien Timber"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "jiq4c6simxnxmy75",
         "deleted": false,
@@ -1803,7 +2443,6 @@
           "shortName": "E. Kroupi"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "jiq4c6simxnxmy75",
         "deleted": false,
         "cells": [
@@ -1867,6 +2506,7 @@
           "shortName": "B. Mbeumo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "i3zjfp0imxmfthxh",
         "deleted": false,
@@ -1935,6 +2575,7 @@
           "shortName": "S. Ajayi"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "i3zjfp0imxmfthxh",
         "deleted": false,
         "cells": [
@@ -1998,7 +2639,6 @@
           "shortName": "B. Mbeumo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "i6n4azn1mxmfsj3r",
         "deleted": false,
@@ -2069,7 +2709,6 @@
           "shortName": "K. Lewis-Potter"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "i6n4azn1mxmfsj3r",
         "deleted": false,
         "cells": [
@@ -2131,6 +2770,7 @@
           "shortName": "B. Barcola"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "svoin8x7mxmfruu4",
         "deleted": false,
@@ -2201,6 +2841,7 @@
           "shortName": "K. Lewis-Potter"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "svoin8x7mxmfruu4",
         "deleted": false,
         "cells": [
@@ -2264,7 +2905,6 @@
           "shortName": "Pedro Neto"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "l0xtxa73mxmfri9j",
         "deleted": false,
@@ -2333,7 +2973,6 @@
           "shortName": "D. Solanke"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "l0xtxa73mxmfri9j",
         "deleted": false,
         "cells": [
@@ -2380,12 +3019,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 12, 9:00 AM: Ajer (illness) has been ruled out for...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -2399,6 +3034,7 @@
           "shortName": "K. Ajer"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4jn79zbnmxkih2ry",
         "deleted": false,
@@ -2451,8 +3087,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 15, 9:56 AM: Mitchell (knee) is aiming for a return...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 9:17 AM: Mitchell (knee) is progressing in his...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -2466,6 +3102,7 @@
           "shortName": "T. Mitchell"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "4jn79zbnmxkih2ry",
         "deleted": false,
         "cells": [
@@ -2529,7 +3166,6 @@
           "shortName": "Rayan"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ohf76ouvmxkig3f2",
         "deleted": false,
@@ -2588,7 +3224,7 @@
             },
             {
               "tooltip": "Dec 17, 8:23 AM: McBurnie (quadriceps) is expected to...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2602,7 +3238,6 @@
           "shortName": "O. McBurnie"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "ohf76ouvmxkig3f2",
         "deleted": false,
         "cells": [
@@ -2664,6 +3299,7 @@
           "shortName": "A. Wharton"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "053r7c7xmxkiftp4",
         "deleted": false,
@@ -2732,6 +3368,7 @@
           "shortName": "A. Mac Allister"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "053r7c7xmxkiftp4",
         "deleted": false,
         "cells": [
@@ -2788,7 +3425,6 @@
           "shortName": "Ruben Dias"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "bo5i4ccmmxkhznd3",
         "deleted": false,
@@ -2846,8 +3482,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 15, 8:39 AM: van Dijk (knee) has been ruled out for...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 8:38 AM: van Dijk (knee) is making progress in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -2861,7 +3497,6 @@
           "shortName": "V. van Dijk"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "bo5i4ccmmxkhznd3",
         "deleted": false,
         "cells": [
@@ -2923,6 +3558,7 @@
           "shortName": "J. Kluivert"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1hlfdqcymxkhhb7f",
         "deleted": false,
@@ -2993,6 +3629,7 @@
           "shortName": "C. Gakpo"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "1hlfdqcymxkhhb7f",
         "deleted": false,
         "cells": [
@@ -3054,7 +3691,6 @@
           "shortName": "C. Kostoulas"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "h6l904fmmxkh79km",
         "deleted": false,
@@ -3120,7 +3756,6 @@
           "shortName": "V. Muñoz"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "h6l904fmmxkh79km",
         "deleted": false,
         "cells": [
@@ -3182,6 +3817,7 @@
           "shortName": "Antonee Robinson"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "75qzevxamxju5064",
         "deleted": false,
@@ -3250,6 +3886,7 @@
           "shortName": "V. Mykolenko"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "75qzevxamxju5064",
         "deleted": false,
         "cells": [
@@ -3311,7 +3948,6 @@
           "shortName": "R. Calafiori"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "7t4v1uj0mxju4jav",
         "deleted": false,
@@ -3380,7 +4016,6 @@
           "shortName": "I. Maatsen"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "7t4v1uj0mxju4jav",
         "deleted": false,
         "cells": [
@@ -3442,6 +4077,7 @@
           "shortName": "Antonio Silva"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "pbygfwpamxjbtgds",
         "deleted": false,
@@ -3505,6 +4141,7 @@
           "shortName": "R. Cherki"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "pbygfwpamxjbtgds",
         "deleted": false,
         "cells": [
@@ -3566,7 +4203,6 @@
           "shortName": "A. Truffert"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "7vm1325omxja8pdq",
         "deleted": false,
@@ -3635,7 +4271,6 @@
           "shortName": "Evanilson"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "7vm1325omxja8pdq",
         "deleted": false,
         "cells": [
@@ -3697,7 +4332,6 @@
           "shortName": "J. Enciso"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "7vm1325omxja8pdq",
         "deleted": false,
         "cells": [
@@ -3759,7 +4393,6 @@
           "shortName": "W. Saliba"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "7vm1325omxja8pdq",
         "deleted": false,
         "cells": [
@@ -3821,6 +4454,7 @@
           "shortName": "J. Hinshelwood"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "116kuk88mxj4unq8",
         "deleted": false,
@@ -3889,6 +4523,7 @@
           "shortName": "A. Scott"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "116kuk88mxj4unq8",
         "deleted": false,
         "cells": [
@@ -3940,7 +4575,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -3954,7 +4589,6 @@
           "shortName": "Moises Caicedo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "898ezwmomxj4tj5x",
         "deleted": false,
@@ -4005,7 +4639,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 6:52 AM: Elanga (illness) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4020,7 +4654,6 @@
           "shortName": "A. Elanga"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "898ezwmomxj4tj5x",
         "deleted": false,
         "cells": [
@@ -4084,6 +4717,7 @@
           "shortName": "Pedro Neto"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "ghj17d4ymxj285i0",
         "deleted": false,
@@ -4152,6 +4786,7 @@
           "shortName": "O. Boscagli"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ghj17d4ymxj285i0",
         "deleted": false,
         "cells": [
@@ -4213,6 +4848,7 @@
           "shortName": "B. Barcola"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ghj17d4ymxj285i0",
         "deleted": false,
         "cells": [
@@ -4274,6 +4910,7 @@
           "shortName": "D. Solanke"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ghj17d4ymxj285i0",
         "deleted": false,
         "cells": [
@@ -4335,7 +4972,6 @@
           "shortName": "Antonio Silva"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lm9lck6wmxhy730i",
         "deleted": false,
@@ -4394,7 +5030,7 @@
             },
             {
               "tooltip": "Dec 17, 9:09 AM: Gudmundsson (knock) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4408,7 +5044,6 @@
           "shortName": "G. Gudmundsson"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "lm9lck6wmxhy730i",
         "deleted": false,
         "cells": [
@@ -4470,6 +5105,7 @@
           "shortName": "Bruno Guimaraes"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5aikahehmxhy69p9",
         "deleted": false,
@@ -4535,6 +5171,7 @@
           "shortName": "E. Kroupi"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "5aikahehmxhy69p9",
         "deleted": false,
         "cells": [
@@ -4586,7 +5223,7 @@
             },
             {
               "tooltip": "Dec 17, 9:10 AM: Justin (knock) is dealing with a minor...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4600,7 +5237,6 @@
           "shortName": "J. Justin"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "aklpv1r6mxgrif37",
         "deleted": false,
@@ -4669,7 +5305,6 @@
           "shortName": "J. Tarkowski"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "aklpv1r6mxgrif37",
         "deleted": false,
         "cells": [
@@ -4731,6 +5366,7 @@
           "shortName": "A. Scott"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mtlhd3k8mxggo7i2",
         "deleted": false,
@@ -4799,6 +5435,7 @@
           "shortName": "J. Hinshelwood"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "mtlhd3k8mxggo7i2",
         "deleted": false,
         "cells": [
@@ -4855,7 +5492,6 @@
           "shortName": "E. Eze"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "ddpbpiicmxggnxyu",
         "deleted": false,
@@ -4906,7 +5542,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 6:52 AM: Elanga (illness) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4921,7 +5557,6 @@
           "shortName": "A. Elanga"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "ddpbpiicmxggnxyu",
         "deleted": false,
         "cells": [
@@ -4973,7 +5608,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4987,7 +5622,6 @@
           "shortName": "Moises Caicedo"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "ddpbpiicmxggnxyu",
         "deleted": false,
         "cells": [
@@ -5049,7 +5683,6 @@
           "shortName": "L. Colwill"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "ddpbpiicmxggnxyu",
         "deleted": false,
         "cells": [
@@ -5108,6 +5741,7 @@
           "shortName": "V. Muñoz"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "hplznnzimxcxxc4k",
         "deleted": false,
@@ -5176,6 +5810,7 @@
           "shortName": "C. Kostoulas"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "hplznnzimxcxxc4k",
         "deleted": false,
         "cells": [
@@ -5239,7 +5874,6 @@
           "shortName": "M. Kudus"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "wimazsk7mxc9llxv",
         "deleted": false,
@@ -5308,7 +5942,6 @@
           "shortName": "C. Kostoulas"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "wimazsk7mxc9llxv",
         "deleted": false,
         "cells": [
@@ -5351,7 +5984,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -5365,6 +5998,7 @@
           "shortName": "T. Castagne"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "7ocrbgrumxc66lqt",
         "deleted": false,
@@ -5436,6 +6070,7 @@
           "shortName": "B. Kamara"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "7ocrbgrumxc66lqt",
         "deleted": false,
         "cells": [
@@ -5499,7 +6134,6 @@
           "shortName": "K. Lewis-Potter"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "nk6ueqsjmxc66lqj",
         "deleted": false,
@@ -5571,7 +6205,6 @@
           "shortName": "O. Boscagli"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "nk6ueqsjmxc66lqj",
         "deleted": false,
         "cells": [
@@ -5633,6 +6266,7 @@
           "shortName": "M. Kerkez"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "db42u6egmxc66lqe",
         "deleted": false,
@@ -5704,6 +6338,7 @@
           "shortName": "J. Rodon"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "db42u6egmxc66lqe",
         "deleted": false,
         "cells": [
@@ -5754,7 +6389,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 18, 5:21 AM: Cunha (undisclosed) remains doubtful...",
+              "tooltip": "Dec 18, 12:16 PM: Cunha (undisclosed) participated in...",
               "typeId": "14"
             }
           ],
@@ -5769,7 +6404,6 @@
           "shortName": "Matheus Cunha"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "01j0uwkjmxc66lpv",
         "deleted": false,
@@ -5831,7 +6465,7 @@
             },
             {
               "tooltip": "Dec 17, 8:23 AM: McBurnie (quadriceps) is expected to...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -5845,7 +6479,6 @@
           "shortName": "O. McBurnie"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "01j0uwkjmxc66lpv",
         "deleted": false,
         "cells": [
@@ -5896,7 +6529,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 18, 5:21 AM: Cunha (undisclosed) remains doubtful...",
+              "tooltip": "Dec 18, 12:16 PM: Cunha (undisclosed) participated in...",
               "typeId": "14"
             }
           ],
@@ -5911,6 +6544,7 @@
           "shortName": "Matheus Cunha"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "ts665qmtmxadc6xv",
         "deleted": false,
@@ -5981,6 +6615,7 @@
           "shortName": "Rayan"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ts665qmtmxadc6xv",
         "deleted": false,
         "cells": [
@@ -6037,6 +6672,7 @@
           "shortName": "E. Konsa"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ts665qmtmxadc6xv",
         "deleted": false,
         "cells": [
@@ -6082,8 +6718,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 15, 9:56 AM: Mitchell (knee) is aiming for a return...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 9:17 AM: Mitchell (knee) is progressing in his...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -6097,6 +6733,7 @@
           "shortName": "T. Mitchell"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ts665qmtmxadc6xv",
         "deleted": false,
         "cells": [
@@ -6158,7 +6795,6 @@
           "shortName": "Z. Suzuki"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ajkezdocmxadbk5i",
         "deleted": false,
@@ -6227,7 +6863,6 @@
           "shortName": "Emiliano Martinez"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "ajkezdocmxadbk5i",
         "deleted": false,
         "cells": [
@@ -6289,6 +6924,7 @@
           "shortName": "J. Enciso"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "gpsn4yj5mxac3ndt",
         "deleted": false,
@@ -6357,6 +6993,7 @@
           "shortName": "T. Muharemovic"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "gpsn4yj5mxac3ndt",
         "deleted": false,
         "cells": [
@@ -6418,7 +7055,6 @@
           "shortName": "M. Thiaw"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "78rmj96dmx9f9653",
         "deleted": false,
@@ -6480,7 +7116,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6494,6 +7130,7 @@
           "shortName": "Moises Caicedo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ufix0meymx9f8ep3",
         "deleted": false,
@@ -6562,6 +7199,7 @@
           "shortName": "D. Burn"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ufix0meymx9f8ep3",
         "deleted": false,
         "cells": [
@@ -6612,7 +7250,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 17, 6:22 AM: Tonali (undisclosed) returned to team...",
+              "tooltip": "Dec 18, 9:01 AM: Tonali (undisclosed) is available for...",
               "typeId": "14"
             }
           ],
@@ -6627,7 +7265,6 @@
           "shortName": "S. Tonali"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "2ao9s84nmx9ekghr",
         "deleted": false,
@@ -6696,7 +7333,6 @@
           "shortName": "Antonee Robinson"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "2ao9s84nmx9ekghr",
         "deleted": false,
         "cells": [
@@ -6747,7 +7383,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 17, 6:22 AM: Tonali (undisclosed) returned to team...",
+              "tooltip": "Dec 18, 9:01 AM: Tonali (undisclosed) is available for...",
               "typeId": "14"
             }
           ],
@@ -6762,6 +7398,7 @@
           "shortName": "S. Tonali"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "p3deewegmx9eioys",
         "deleted": false,
@@ -6832,6 +7469,7 @@
           "shortName": "A. Semenyo"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "p3deewegmx9eioys",
         "deleted": false,
         "cells": [
@@ -6895,7 +7533,6 @@
           "shortName": "Jacob Murphy"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "af2xva7nmx9ehukk",
         "deleted": false,
@@ -6964,6 +7601,7 @@
           "shortName": "Joao Gomes"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "zu6nw5icmx9efpva",
         "deleted": false,
@@ -7029,7 +7667,6 @@
           "shortName": "E. Kroupi"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "d2sz9b2umx9bl182",
         "deleted": false,
@@ -7093,6 +7730,7 @@
           "shortName": "R. Cherki"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "i08or9f3mx9bjgqf",
         "deleted": false,
@@ -7161,6 +7799,7 @@
           "shortName": "Bruno Guimaraes"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "i08or9f3mx9bjgqf",
         "deleted": false,
         "cells": [
@@ -7219,7 +7858,6 @@
           "shortName": "R. Ngumoha"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "4si48a77mx9ahhg6",
         "deleted": false,
@@ -7288,6 +7926,7 @@
           "shortName": "A. Scott"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "bt6febkqmx8qv9dt",
         "deleted": false,
@@ -7351,6 +7990,7 @@
           "shortName": "W. Osula"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "bt6febkqmx8qv9dt",
         "deleted": false,
         "cells": [
@@ -7412,7 +8052,6 @@
           "shortName": "Igor Thiago"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "jr2irny5mx8mt1v9",
         "deleted": false,
@@ -7481,7 +8120,6 @@
           "shortName": "Rodrigo Muniz"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "jr2irny5mx8mt1v9",
         "deleted": false,
         "cells": [
@@ -7545,6 +8183,7 @@
           "shortName": "M. Kudus"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "n5etvc30mx8ms4d4",
         "deleted": false,
@@ -7613,6 +8252,7 @@
           "shortName": "C. Kostoulas"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "n5etvc30mx8ms4d4",
         "deleted": false,
         "cells": [
@@ -7674,7 +8314,6 @@
           "shortName": "L. Vuskovic"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "m3lkv5oymx8mrc6p",
         "deleted": false,
@@ -7724,7 +8363,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 12:17 PM: Fernandes has failed to register a goal...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7738,7 +8377,6 @@
           "shortName": "Mateus Fernandes"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "m3lkv5oymx8mrc6p",
         "deleted": false,
         "cells": [
@@ -7795,6 +8433,7 @@
           "shortName": "N. O'Reilly"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "oy3rq9aqmx87yqak",
         "deleted": false,
@@ -7866,6 +8505,7 @@
           "shortName": "D. Solanke"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "oy3rq9aqmx87yqak",
         "deleted": false,
         "cells": [
@@ -7927,7 +8567,6 @@
           "shortName": "R. Calafiori"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "76e0ziqtmx87yqaf",
         "deleted": false,
@@ -7999,7 +8638,6 @@
           "shortName": "Antonee Robinson"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "76e0ziqtmx87yqaf",
         "deleted": false,
         "cells": [
@@ -8061,6 +8699,7 @@
           "shortName": "Bruno Guimaraes"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "bniskn8mmx87yqac",
         "deleted": false,
@@ -8127,6 +8766,7 @@
           "shortName": "R. Cherki"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "bniskn8mmx87yqac",
         "deleted": false,
         "cells": [
@@ -8178,7 +8818,7 @@
             },
             {
               "tooltip": "Dec 17, 9:09 AM: Gudmundsson (knock) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8192,7 +8832,6 @@
           "shortName": "G. Gudmundsson"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "pqfmg81tmx87yqa9",
         "deleted": false,
@@ -8264,7 +8903,6 @@
           "shortName": "Jurrien Timber"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "pqfmg81tmx87yqa9",
         "deleted": false,
         "cells": [
@@ -8321,6 +8959,7 @@
           "shortName": "E. Buendia"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "67rfzi96mx87yqa2",
         "deleted": false,
@@ -8387,6 +9026,7 @@
           "shortName": "E. Konsa"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "67rfzi96mx87yqa2",
         "deleted": false,
         "cells": [
@@ -8450,7 +9090,6 @@
           "shortName": "K. Lewis-Potter"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "aquala8omx7ot8yz",
         "deleted": false,
@@ -8519,7 +9158,6 @@
           "shortName": "A. Robertson"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "aquala8omx7ot8yz",
         "deleted": false,
         "cells": [
@@ -8581,7 +9219,6 @@
           "shortName": "A. Bouaddi"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "aquala8omx7ot8yz",
         "deleted": false,
         "cells": [
@@ -8643,7 +9280,6 @@
           "shortName": "O. Boscagli"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "aquala8omx7ot8yz",
         "deleted": false,
         "cells": [
@@ -8700,6 +9336,7 @@
           "shortName": "Emersonn"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xonuflexmx516nbx",
         "deleted": false,
@@ -8770,6 +9407,7 @@
           "shortName": "C. Gakpo"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "xonuflexmx516nbx",
         "deleted": false,
         "cells": [
@@ -8833,7 +9471,6 @@
           "shortName": "J. Grealish"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "y4bgg8jjmx50s2z3",
         "deleted": false,
@@ -8904,6 +9541,7 @@
           "shortName": "Rayan"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "za9qttrfmx50gycm",
         "deleted": false,
@@ -8972,6 +9610,7 @@
           "shortName": "D. Rice"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "za9qttrfmx50gycm",
         "deleted": false,
         "cells": [
@@ -9028,7 +9667,6 @@
           "shortName": "J. Strand Larsen"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 3,
         "txSetId": "3bxfh2gkmx50degd",
         "deleted": false,
@@ -9097,7 +9735,6 @@
           "shortName": "D. Raya"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "3bxfh2gkmx50degd",
         "deleted": false,
         "cells": [
@@ -9161,7 +9798,6 @@
           "shortName": "T. Sakamoto"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "3bxfh2gkmx50degd",
         "deleted": false,
         "cells": [
@@ -9213,7 +9849,7 @@
             },
             {
               "tooltip": "Dec 17, 9:09 AM: Gudmundsson (knock) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9227,6 +9863,7 @@
           "shortName": "G. Gudmundsson"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "oj0yet1dmx4zka7v",
         "deleted": false,
@@ -9295,6 +9932,7 @@
           "shortName": "Jurrien Timber"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "oj0yet1dmx4zka7v",
         "deleted": false,
         "cells": [
@@ -9351,6 +9989,7 @@
           "shortName": "R. Cherki"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "oj0yet1dmx4zka7v",
         "deleted": false,
         "cells": [
@@ -9412,6 +10051,7 @@
           "shortName": "Bruno Guimaraes"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "oj0yet1dmx4zka7v",
         "deleted": false,
         "cells": [
@@ -9473,7 +10113,6 @@
           "shortName": "J. Mateta"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xj40ne4pmx4zgaln",
         "deleted": false,
@@ -9542,7 +10181,6 @@
           "shortName": "T. Muharemovic"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "xj40ne4pmx4zgaln",
         "deleted": false,
         "cells": [
@@ -9604,6 +10242,7 @@
           "shortName": "M. Kerkez"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mr4ygtzkmx4z82u1",
         "deleted": false,
@@ -9657,8 +10296,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 10, 9:11 AM: Williams-Barnett missed Thursday's team...",
-              "typeId": "8"
+              "tooltip": "Rest - Out for next game - Expected return Dec 26",
+              "typeId": "30"
+            },
+            {
+              "tooltip": "Dec 18, 9:03 AM: Williams-Barnett (fatigue) has been...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9672,6 +10315,7 @@
           "shortName": "L. Williams-Barnett"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "mr4ygtzkmx4z82u1",
         "deleted": false,
         "cells": [
@@ -9728,7 +10372,6 @@
           "shortName": "P. Foden"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "hkcqj7ormx4z7rxu",
         "deleted": false,
@@ -9768,6 +10411,7 @@
           "urlName": "igor-jesus-maciel-da-cruz",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Nottingham_Forest.png",
           "scorerId": "06y9o",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -9777,12 +10421,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 20",
-              "typeId": "1"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 7:05 AM: Jesus (illness) is expected to recover...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 8:45 AM: Jesus (illness) has recovered and is...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9796,7 +10440,6 @@
           "shortName": "Igor Jesus"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "hkcqj7ormx4z7rxu",
         "deleted": false,
         "cells": [
@@ -9845,7 +10488,7 @@
             },
             {
               "tooltip": "Dec 17, 1:35 PM: Iwobi has recorded one goal and no...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9860,6 +10503,7 @@
           "shortName": "A. Iwobi"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "y305uk0vmx4swr40",
         "deleted": false,
@@ -9913,7 +10557,7 @@
             },
             {
               "tooltip": "Dec 17, 7:56 AM: Le Fee (muscular) is expected to resume...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9927,6 +10571,7 @@
           "shortName": "E. Le Fée"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "y305uk0vmx4swr40",
         "deleted": false,
         "cells": [
@@ -9973,8 +10618,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 6:54 PM: Barry recorded no stats in Sunday's 2-1...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:25 AM: Barry has been managing a minor ankle...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9988,7 +10633,6 @@
           "shortName": "T. Barry"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ovi2ywr5mx4ro2x3",
         "deleted": false,
@@ -10057,7 +10701,6 @@
           "shortName": "A. Scott"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "ovi2ywr5mx4ro2x3",
         "deleted": false,
         "cells": [
@@ -10104,8 +10747,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 10, 9:11 AM: Williams-Barnett missed Thursday's team...",
-              "typeId": "8"
+              "tooltip": "Rest - Out for next game - Expected return Dec 26",
+              "typeId": "30"
+            },
+            {
+              "tooltip": "Dec 18, 9:03 AM: Williams-Barnett (fatigue) has been...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10119,6 +10766,7 @@
           "shortName": "L. Williams-Barnett"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "2i5ff31bmx4pvxig",
         "deleted": false,
@@ -10169,7 +10817,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 6:52 AM: Elanga (illness) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -10184,6 +10832,7 @@
           "shortName": "A. Elanga"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "2i5ff31bmx4pvxig",
         "deleted": false,
         "cells": [
@@ -10247,7 +10896,6 @@
           "shortName": "D. Ouattara"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "c7zgm54fmx4csbny",
         "deleted": false,
@@ -10318,7 +10966,6 @@
           "shortName": "J. Doku"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "c7zgm54fmx4csbny",
         "deleted": false,
         "cells": [
@@ -10380,6 +11027,7 @@
           "shortName": "R. Roefs"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "qct5cwfnmx4cphg0",
         "deleted": false,
@@ -10448,6 +11096,7 @@
           "shortName": "G. Donnarumma"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "qct5cwfnmx4cphg0",
         "deleted": false,
         "cells": [
@@ -10509,7 +11158,6 @@
           "shortName": "M. Kayode"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "7jgi8xj2mx4cp1fm",
         "deleted": false,
@@ -10578,7 +11226,6 @@
           "shortName": "A. Smith"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "7jgi8xj2mx4cp1fm",
         "deleted": false,
         "cells": [
@@ -10640,6 +11287,7 @@
           "shortName": "A. Scott"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1ateikinmx3sbhqy",
         "deleted": false,
@@ -10708,6 +11356,7 @@
           "shortName": "K. Mainoo"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "1ateikinmx3sbhqy",
         "deleted": false,
         "cells": [
@@ -10770,7 +11419,6 @@
           "shortName": "O. Bobb"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "pcxuati3mx3s3ly3",
         "deleted": false,
@@ -10838,7 +11486,6 @@
           "shortName": "Murillo"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "pcxuati3mx3s3ly3",
         "deleted": false,
         "cells": [
@@ -10900,6 +11547,7 @@
           "shortName": "L. Vuskovic"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "57hyz6g2mx3rx1vz",
         "deleted": false,
@@ -10968,6 +11616,7 @@
           "shortName": "L. Davis"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "57hyz6g2mx3rx1vz",
         "deleted": false,
         "cells": [
@@ -11019,7 +11668,7 @@
             },
             {
               "tooltip": "Dec 17, 9:09 AM: Gudmundsson (knock) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11033,7 +11682,6 @@
           "shortName": "G. Gudmundsson"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "cm80z9ysmx3n5zuz",
         "deleted": false,
@@ -11087,7 +11735,7 @@
             },
             {
               "tooltip": "Dec 17, 8:56 AM: Emegha (hamstring) will remain...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11101,7 +11749,6 @@
           "shortName": "E. Emegha"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "cm80z9ysmx3n5zuz",
         "deleted": false,
         "cells": [
@@ -11148,8 +11795,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 6:54 PM: Barry recorded no stats in Sunday's 2-1...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:25 AM: Barry has been managing a minor ankle...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11163,6 +11810,7 @@
           "shortName": "T. Barry"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "zfw9ofn6mx3n4bdh",
         "deleted": false,
@@ -11231,6 +11879,7 @@
           "shortName": "L. Colwill"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "zfw9ofn6mx3n4bdh",
         "deleted": false,
         "cells": [
@@ -11292,7 +11941,6 @@
           "shortName": "P. Porro"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "djbwv79jmx34urg3",
         "deleted": false,
@@ -11356,7 +12004,6 @@
           "shortName": "A. Khalaili"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "djbwv79jmx34urg3",
         "deleted": false,
         "cells": [
@@ -11418,6 +12065,7 @@
           "shortName": "Matheus Nunes"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "h7gytkwymx27bl89",
         "deleted": false,
@@ -11489,6 +12137,7 @@
           "shortName": "P. Porro"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "h7gytkwymx27bl89",
         "deleted": false,
         "cells": [
@@ -11550,7 +12199,6 @@
           "shortName": "M. Cash"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "za5p1ktamx27bl7r",
         "deleted": false,
@@ -11622,7 +12270,6 @@
           "shortName": "D. Rice"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "za5p1ktamx27bl7r",
         "deleted": false,
         "cells": [
@@ -11679,6 +12326,7 @@
           "shortName": "E. Buendia"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "o6hcv8gamx27bl7m",
         "deleted": false,
@@ -11750,6 +12398,7 @@
           "shortName": "Y. Tielemans"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "o6hcv8gamx27bl7m",
         "deleted": false,
         "cells": [
@@ -11811,7 +12460,6 @@
           "shortName": "O. Boscagli"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4wgdebbzmx0k0rn4",
         "deleted": false,
@@ -11880,7 +12528,6 @@
           "shortName": "M. Guehi"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "4wgdebbzmx0k0rn4",
         "deleted": false,
         "cells": [
@@ -11939,6 +12586,7 @@
           "shortName": "Estevao"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rkv2wdxqmwzcwhxr",
         "deleted": false,
@@ -12010,6 +12658,7 @@
           "shortName": "B. Kamara"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "rkv2wdxqmwzcwhxr",
         "deleted": false,
         "cells": [
@@ -12073,7 +12722,6 @@
           "shortName": "J. Doku"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "08tw906wmwzcw6lf",
         "deleted": false,
@@ -12145,6 +12793,7 @@
           "shortName": "D. Munoz"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 3,
         "txSetId": "f7kiet05mwzch9if",
         "deleted": false,
@@ -12208,6 +12857,7 @@
           "shortName": "R. Cherki"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "f7kiet05mwzch9if",
         "deleted": false,
         "cells": [
@@ -12266,6 +12916,7 @@
           "shortName": "R. Ngumoha"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "f7kiet05mwzch9if",
         "deleted": false,
         "cells": [
@@ -12327,7 +12978,6 @@
           "shortName": "A. Scott"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "4rzf51vhmwzbloax",
         "deleted": false,
@@ -12391,6 +13041,7 @@
           "shortName": "W. Osula"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "c59zugoumwzbll2g",
         "deleted": false,
@@ -12459,7 +13110,6 @@
           "shortName": "J. Hinshelwood"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "qupptovemwz075z2",
         "deleted": false,
@@ -12513,8 +13163,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 10, 9:11 AM: Williams-Barnett missed Thursday's team...",
-              "typeId": "8"
+              "tooltip": "Rest - Out for next game - Expected return Dec 26",
+              "typeId": "30"
+            },
+            {
+              "tooltip": "Dec 18, 9:03 AM: Williams-Barnett (fatigue) has been...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -12528,7 +13182,6 @@
           "shortName": "L. Williams-Barnett"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "qupptovemwz075z2",
         "deleted": false,
         "cells": [
@@ -12590,6 +13243,7 @@
           "shortName": "J. Tarkowski"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1349zb5ymwz061vm",
         "deleted": false,
@@ -12655,6 +13309,7 @@
           "shortName": "A. Diallo"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "1349zb5ymwz061vm",
         "deleted": false,
         "cells": [
@@ -12717,7 +13372,6 @@
           "shortName": "O. Bobb"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "qvvg120wmwz04zsg",
         "deleted": false,
@@ -12788,7 +13442,6 @@
           "shortName": "C. Gakpo"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "qvvg120wmwz04zsg",
         "deleted": false,
         "cells": [
@@ -12845,6 +13498,7 @@
           "shortName": "A. Khalaili"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "izthpnawmwxxwmca",
         "deleted": false,
@@ -12913,6 +13567,7 @@
           "shortName": "L. Colwill"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "izthpnawmwxxwmca",
         "deleted": false,
         "cells": [
@@ -12974,7 +13629,6 @@
           "shortName": "A. Khusanov"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "n1gagkiymwxxvekl",
         "deleted": false,
@@ -13043,7 +13697,6 @@
           "shortName": "J. Hinshelwood"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "n1gagkiymwxxvekl",
         "deleted": false,
         "cells": [
@@ -13105,6 +13758,7 @@
           "shortName": "D. Munoz"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 3,
         "txSetId": "rky55utdmwxxv4c6",
         "deleted": false,
@@ -13168,6 +13822,7 @@
           "shortName": "R. Cherki"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "rky55utdmwxxv4c6",
         "deleted": false,
         "cells": [
@@ -13226,6 +13881,7 @@
           "shortName": "R. Ngumoha"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "rky55utdmwxxv4c6",
         "deleted": false,
         "cells": [
@@ -13289,7 +13945,6 @@
           "shortName": "C. Tzolis"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "391fpdqomwxxunm3",
         "deleted": false,
@@ -13355,7 +14010,6 @@
           "shortName": "R. Ngumoha"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "391fpdqomwxxunm3",
         "deleted": false,
         "cells": [
@@ -13417,6 +14071,7 @@
           "shortName": "Emiliano Martinez"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "a5nhk3njmwxw8jf1",
         "deleted": false,
@@ -13485,6 +14140,7 @@
           "shortName": "Z. Suzuki"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "a5nhk3njmwxw8jf1",
         "deleted": false,
         "cells": [
@@ -13546,7 +14202,6 @@
           "shortName": "Y. Tielemans"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "3boi2b34mwxw6869",
         "deleted": false,
@@ -13610,7 +14265,6 @@
           "shortName": "E. Buendia"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "3boi2b34mwxw6869",
         "deleted": false,
         "cells": [
@@ -13672,6 +14326,7 @@
           "shortName": "C. Kostoulas"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "imszk94zmwxv1d9u",
         "deleted": false,
@@ -13737,7 +14392,6 @@
           "shortName": "E. Kroupi"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "pya4z2rpmwwc9jfj",
         "deleted": false,
@@ -13795,7 +14449,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 17, 6:22 AM: Tonali (undisclosed) returned to team...",
+              "tooltip": "Dec 18, 9:01 AM: Tonali (undisclosed) is available for...",
               "typeId": "14"
             }
           ],
@@ -13810,7 +14464,6 @@
           "shortName": "S. Tonali"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "pya4z2rpmwwc9jfj",
         "deleted": false,
         "cells": [
@@ -13861,7 +14514,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 17, 6:22 AM: Tonali (undisclosed) returned to team...",
+              "tooltip": "Dec 18, 9:01 AM: Tonali (undisclosed) is available for...",
               "typeId": "14"
             }
           ],
@@ -13876,6 +14529,7 @@
           "shortName": "S. Tonali"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "jqm7ehybmwty2uqx",
         "deleted": false,
@@ -13949,6 +14603,7 @@
           "shortName": "Jacob Murphy"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "jqm7ehybmwty2uqx",
         "deleted": false,
         "cells": [
@@ -14007,7 +14662,6 @@
           "shortName": "A. Diallo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "w28vs62mmwty2uqu",
         "deleted": false,
@@ -14079,7 +14733,6 @@
           "shortName": "E. Fernandez"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "w28vs62mmwty2uqu",
         "deleted": false,
         "cells": [
@@ -14131,7 +14784,7 @@
             },
             {
               "tooltip": "Dec 17, 9:10 AM: Justin (knock) is dealing with a minor...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -14145,6 +14798,7 @@
           "shortName": "J. Justin"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "aqhjkgpsmwty2uqr",
         "deleted": false,
@@ -14211,6 +14865,7 @@
           "shortName": "B. White"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "aqhjkgpsmwty2uqr",
         "deleted": false,
         "cells": [
@@ -14272,7 +14927,6 @@
           "shortName": "M. van de Ven"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "pmc9reohmwty2uqm",
         "deleted": false,
@@ -14344,7 +14998,6 @@
           "shortName": "F. Kadioglu"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "pmc9reohmwty2uqm",
         "deleted": false,
         "cells": [
@@ -14406,6 +15059,7 @@
           "shortName": "S. Ajayi"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "2vsg5a57mwtw66cg",
         "deleted": false,
@@ -14474,6 +15128,7 @@
           "shortName": "M. Guehi"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "2vsg5a57mwtw66cg",
         "deleted": false,
         "cells": [
@@ -14530,7 +15185,6 @@
           "shortName": "Ruben Dias"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "n3jcmmffmwqeo3b6",
         "deleted": false,
@@ -14599,7 +15253,6 @@
           "shortName": "N. Mukiele"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "n3jcmmffmwqeo3b6",
         "deleted": false,
         "cells": [
@@ -14648,7 +15301,7 @@
             },
             {
               "tooltip": "Dec 17, 1:35 PM: Iwobi has recorded one goal and no...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -14663,6 +15316,7 @@
           "shortName": "A. Iwobi"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "cmtbyf1zmwqennig",
         "deleted": false,
@@ -14728,6 +15382,7 @@
           "shortName": "M. Belloumi"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "cmtbyf1zmwqennig",
         "deleted": false,
         "cells": [
@@ -14786,7 +15441,6 @@
           "shortName": "A. Diallo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "6jaqdi8zmwqcfxvc",
         "deleted": false,
@@ -14855,7 +15509,6 @@
           "shortName": "E. Fernandez"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "6jaqdi8zmwqcfxvc",
         "deleted": false,
         "cells": [
@@ -14912,6 +15565,7 @@
           "shortName": "W. Osula"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "kxc6qqtqmwqc8zj9",
         "deleted": false,
@@ -14980,6 +15634,7 @@
           "shortName": "A. Khusanov"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "kxc6qqtqmwqc8zj9",
         "deleted": false,
         "cells": [
@@ -15036,7 +15691,6 @@
           "shortName": "R. Cherki"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 3,
         "txSetId": "lwfxn0uhmwqc6zo2",
         "deleted": false,
@@ -15095,7 +15749,7 @@
             },
             {
               "tooltip": "Dec 17, 9:09 AM: Gudmundsson (knock) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -15109,7 +15763,6 @@
           "shortName": "G. Gudmundsson"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "lwfxn0uhmwqc6zo2",
         "deleted": false,
         "cells": [
@@ -15173,7 +15826,6 @@
           "shortName": "Iliman Ndiaye"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "lwfxn0uhmwqc6zo2",
         "deleted": false,
         "cells": [
@@ -15235,6 +15887,7 @@
           "shortName": "K. Mainoo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "x6wucb5umwqc3l79",
         "deleted": false,
@@ -15306,6 +15959,7 @@
           "shortName": "Matheus Nunes"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "x6wucb5umwqc3l79",
         "deleted": false,
         "cells": [
@@ -15348,7 +16002,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -15362,7 +16016,6 @@
           "shortName": "T. Castagne"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5dye1z8gmwqc33oj",
         "deleted": false,
@@ -15434,7 +16087,6 @@
           "shortName": "J. Rudoni"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "5dye1z8gmwqc33oj",
         "deleted": false,
         "cells": [
@@ -15491,6 +16143,7 @@
           "shortName": "N. O'Reilly"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ma3zij2bmwq6v7sx",
         "deleted": false,
@@ -15554,6 +16207,7 @@
           "shortName": "Alysson"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ma3zij2bmwq6v7sx",
         "deleted": false,
         "cells": [
@@ -15615,7 +16269,6 @@
           "shortName": "I. Maatsen"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "zetkcd7mmwq0fwl7",
         "deleted": false,
@@ -15684,7 +16337,6 @@
           "shortName": "Antonee Robinson"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "zetkcd7mmwq0fwl7",
         "deleted": false,
         "cells": [
@@ -15746,6 +16398,7 @@
           "shortName": "R. Araujo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "59nxljo8mwpkc110",
         "deleted": false,
@@ -15809,6 +16462,7 @@
           "shortName": "P. Dorgu"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "59nxljo8mwpkc110",
         "deleted": false,
         "cells": [
@@ -15870,7 +16524,6 @@
           "shortName": "A. Kinsky"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "d7x2bv53mwpjq1gg",
         "deleted": false,
@@ -15939,7 +16592,6 @@
           "shortName": "D. Raya"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "d7x2bv53mwpjq1gg",
         "deleted": false,
         "cells": [
@@ -16001,6 +16653,7 @@
           "shortName": "M. Cash"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "jvwjppugmwp3h5gr",
         "deleted": false,
@@ -16054,12 +16707,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 12, 9:00 AM: Ajer (illness) has been ruled out for...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -16073,6 +16722,7 @@
           "shortName": "K. Ajer"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "jvwjppugmwp3h5gr",
         "deleted": false,
         "cells": [
@@ -16131,7 +16781,6 @@
           "shortName": "A. Diallo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "me9xuksfmwkfnfve",
         "deleted": false,
@@ -16195,7 +16844,6 @@
           "shortName": "B. White"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "me9xuksfmwkfnfve",
         "deleted": false,
         "cells": [
@@ -16257,6 +16905,7 @@
           "shortName": "T. Adams"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "oqy7fzbamwixdvhm",
         "deleted": false,
@@ -16325,6 +16974,7 @@
           "shortName": "R. Araujo"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "oqy7fzbamwixdvhm",
         "deleted": false,
         "cells": [
@@ -16386,7 +17036,6 @@
           "shortName": "Bruno Fernandes"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "n68i1uokmwixciie",
         "deleted": false,
@@ -16455,7 +17104,6 @@
           "shortName": "F. Kadioglu"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "n68i1uokmwixciie",
         "deleted": false,
         "cells": [
@@ -16506,7 +17154,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 17, 9:11 AM: Calvert-Lewin (knock) is carrying a...",
+              "tooltip": "Dec 18, 12:03 PM: Calvert-Lewin (knock) trained normally...",
               "typeId": "14"
             }
           ],
@@ -16521,6 +17169,7 @@
           "shortName": "D. Calvert-Lewin"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "ak9vr6pcmwb0mpqt",
         "deleted": false,
@@ -16589,6 +17238,7 @@
           "shortName": "D. Munoz"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ak9vr6pcmwb0mpqt",
         "deleted": false,
         "cells": [
@@ -16640,7 +17290,7 @@
             },
             {
               "tooltip": "Dec 17, 9:09 AM: Gudmundsson (knock) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -16654,6 +17304,7 @@
           "shortName": "G. Gudmundsson"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ak9vr6pcmwb0mpqt",
         "deleted": false,
         "cells": [
@@ -16701,7 +17352,7 @@
             },
             {
               "tooltip": "Dec 17, 8:16 AM: Brobbey is approaching his best...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -16715,6 +17366,7 @@
           "shortName": "B. Brobbey"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ak9vr6pcmwb0mpqt",
         "deleted": false,
         "cells": [
@@ -16776,7 +17428,6 @@
           "shortName": "P. Porro"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "b2l9fnyhmwaj4xvf",
         "deleted": false,
@@ -16845,7 +17496,6 @@
           "shortName": "J. Hinshelwood"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "b2l9fnyhmwaj4xvf",
         "deleted": false,
         "cells": [
@@ -16907,6 +17557,7 @@
           "shortName": "F. Kadioglu"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5cyskt8dmw9r550t",
         "deleted": false,
@@ -16975,6 +17626,7 @@
           "shortName": "Bruno Fernandes"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "5cyskt8dmw9r550t",
         "deleted": false,
         "cells": [
@@ -17036,7 +17688,6 @@
           "shortName": "D. Szoboszlai"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lblh9qgomw8xhx5v",
         "deleted": false,
@@ -17105,7 +17756,6 @@
           "shortName": "B. Kamara"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "lblh9qgomw8xhx5v",
         "deleted": false,
         "cells": [
@@ -17164,6 +17814,7 @@
           "shortName": "V. Muñoz"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "88x9u3t3mw8c3u9w",
         "deleted": false,
@@ -17234,6 +17885,7 @@
           "shortName": "K. Lewis-Potter"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "88x9u3t3mw8c3u9w",
         "deleted": false,
         "cells": [
@@ -17292,7 +17944,6 @@
           "shortName": "T. George"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "s4abf28gmw8anuem",
         "deleted": false,
@@ -17342,7 +17993,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 12:17 PM: Fernandes has failed to register a goal...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17356,7 +18007,6 @@
           "shortName": "Mateus Fernandes"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "s4abf28gmw8anuem",
         "deleted": false,
         "cells": [
@@ -17418,6 +18068,7 @@
           "shortName": "J. Hill"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "8dtxg6vamw8a6it1",
         "deleted": false,
@@ -17486,6 +18137,7 @@
           "shortName": "M. Belloumi"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "8dtxg6vamw8a6it1",
         "deleted": false,
         "cells": [
@@ -17542,7 +18194,6 @@
           "shortName": "E. Buendia"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mvpqttxomw8a6iso",
         "deleted": false,
@@ -17614,7 +18265,6 @@
           "shortName": "Y. Tielemans"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "mvpqttxomw8a6iso",
         "deleted": false,
         "cells": [
@@ -17675,6 +18325,7 @@
           "shortName": "J. King"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "g71moumimw87d68i",
         "deleted": false,
@@ -17743,6 +18394,7 @@
           "shortName": "J. Hinshelwood"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "g71moumimw87d68i",
         "deleted": false,
         "cells": [
@@ -17804,6 +18456,7 @@
           "shortName": "J. Garner"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "g71moumimw87d68i",
         "deleted": false,
         "cells": [
@@ -17865,6 +18518,7 @@
           "shortName": "A. Scott"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "g71moumimw87d68i",
         "deleted": false,
         "cells": [
@@ -17926,7 +18580,6 @@
           "shortName": "J. Mateta"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rec3ihjcmw86fmk9",
         "deleted": false,
@@ -17983,7 +18636,7 @@
             },
             {
               "tooltip": "Dec 17, 7:52 AM: Xhaka (calf) has suffered a setback in...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17997,7 +18650,6 @@
           "shortName": "G. Xhaka"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "rec3ihjcmw86fmk9",
         "deleted": false,
         "cells": [
@@ -18059,6 +18711,7 @@
           "shortName": "L. Delap"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "hk22nedumw86fmjz",
         "deleted": false,
@@ -18125,6 +18778,7 @@
           "shortName": "B. White"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "hk22nedumw86fmjz",
         "deleted": false,
         "cells": [
@@ -18186,7 +18840,6 @@
           "shortName": "A. Robertson"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ksfsywo6mw68q8a5",
         "deleted": false,
@@ -18257,7 +18910,6 @@
           "shortName": "K. Lewis-Potter"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "ksfsywo6mw68q8a5",
         "deleted": false,
         "cells": [
@@ -18319,6 +18971,7 @@
           "shortName": "A. Kinsky"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "3j8ns0d8mw5c0xpb",
         "deleted": false,
@@ -18387,6 +19040,7 @@
           "shortName": "D. Raya"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "3j8ns0d8mw5c0xpb",
         "deleted": false,
         "cells": [
@@ -18445,7 +19099,6 @@
           "shortName": "T. George"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "ayyl6nmfmw59px4y",
         "deleted": false,
@@ -18514,6 +19167,7 @@
           "shortName": "I. Maatsen"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9nafkzb6mw4zd2h9",
         "deleted": false,
@@ -18567,8 +19221,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 4:15 AM: Branthwaite had seven clearancesand...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -18582,6 +19236,7 @@
           "shortName": "J. Branthwaite"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "9nafkzb6mw4zd2h9",
         "deleted": false,
         "cells": [
@@ -18628,8 +19283,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 4:15 AM: Branthwaite had seven clearancesand...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -18643,7 +19298,6 @@
           "shortName": "J. Branthwaite"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ynxomqyumw4zcaj0",
         "deleted": false,
@@ -18712,7 +19366,6 @@
           "shortName": "Antonee Robinson"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "ynxomqyumw4zcaj0",
         "deleted": false,
         "cells": [
@@ -18774,6 +19427,7 @@
           "shortName": "Matheus Nunes"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "g35ctvqbmw43s5g0",
         "deleted": false,
@@ -18842,6 +19496,7 @@
           "shortName": "P. Porro"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "g35ctvqbmw43s5g0",
         "deleted": false,
         "cells": [
@@ -18905,7 +19560,6 @@
           "shortName": "C. Tzolis"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "zkrpyz7zmw3ydbmy",
         "deleted": false,
@@ -18976,7 +19630,6 @@
           "shortName": "Iliman Ndiaye"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "zkrpyz7zmw3ydbmy",
         "deleted": false,
         "cells": [
@@ -19038,6 +19691,7 @@
           "shortName": "D. Munoz"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "ksmv66zqmw3ycutb",
         "deleted": false,
@@ -19095,7 +19749,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 17, 9:11 AM: Calvert-Lewin (knock) is carrying a...",
+              "tooltip": "Dec 18, 12:03 PM: Calvert-Lewin (knock) trained normally...",
               "typeId": "14"
             }
           ],
@@ -19110,6 +19764,7 @@
           "shortName": "D. Calvert-Lewin"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ksmv66zqmw3ycutb",
         "deleted": false,
         "cells": [
@@ -19173,6 +19828,7 @@
           "shortName": "C. Tzolis"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ksmv66zqmw3ycutb",
         "deleted": false,
         "cells": [
@@ -19234,6 +19890,7 @@
           "shortName": "Jurrien Timber"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ksmv66zqmw3ycutb",
         "deleted": false,
         "cells": [
@@ -19295,7 +19952,6 @@
           "shortName": "Matheus Nunes"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "y8glykhqmw3wuofh",
         "deleted": false,
@@ -19367,7 +20023,6 @@
           "shortName": "M. Kerkez"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "y8glykhqmw3wuofh",
         "deleted": false,
         "cells": [
@@ -19424,6 +20079,7 @@
           "shortName": "W. Osula"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1lwbf4yqmw3wui4g",
         "deleted": false,
@@ -19497,6 +20153,7 @@
           "shortName": "D. Ouattara"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "1lwbf4yqmw3wui4g",
         "deleted": false,
         "cells": [
@@ -19558,7 +20215,6 @@
           "shortName": "B. Kamara"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "6u3kfctgmw3umv9l",
         "deleted": false,
@@ -19627,7 +20283,6 @@
           "shortName": "J. Rudoni"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "6u3kfctgmw3umv9l",
         "deleted": false,
         "cells": [
@@ -19689,6 +20344,7 @@
           "shortName": "J. Rudoni"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "pcll0rqrmw2kpbpd",
         "deleted": false,
@@ -19757,6 +20413,7 @@
           "shortName": "M. Kayode"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "pcll0rqrmw2kpbpd",
         "deleted": false,
         "cells": [
@@ -19818,7 +20475,6 @@
           "shortName": "Igor Thiago"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "cc6puaovmw2fe3sp",
         "deleted": false,
@@ -19872,7 +20528,7 @@
             },
             {
               "tooltip": "Dec 17, 8:40 AM: Stach (hip) has trained with the team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -19886,7 +20542,6 @@
           "shortName": "A. Stach"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "cc6puaovmw2fe3sp",
         "deleted": false,
         "cells": [
@@ -19950,6 +20605,7 @@
           "shortName": "N. Madueke"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "qbu4shcdmw2fdndb",
         "deleted": false,
@@ -19999,7 +20655,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 12:17 PM: Fernandes has failed to register a goal...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20013,6 +20669,7 @@
           "shortName": "Mateus Fernandes"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "qbu4shcdmw2fdndb",
         "deleted": false,
         "cells": [
@@ -20074,7 +20731,6 @@
           "shortName": "N. Williams"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "p87yapg6mw25rv6v",
         "deleted": false,
@@ -20143,7 +20799,6 @@
           "shortName": "M. Kayode"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "p87yapg6mw25rv6v",
         "deleted": false,
         "cells": [
@@ -20205,6 +20860,7 @@
           "shortName": "C. Kostoulas"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "v7cp71esmw03qytl",
         "deleted": false,
@@ -20263,7 +20919,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20277,6 +20933,7 @@
           "shortName": "Moises Caicedo"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "v7cp71esmw03qytl",
         "deleted": false,
         "cells": [
@@ -20338,7 +20995,6 @@
           "shortName": "B. Barcola"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "tzhpjucjmvzx6oev",
         "deleted": false,
@@ -20413,7 +21069,6 @@
           "shortName": "M. Guehi"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "tzhpjucjmvzx6oev",
         "deleted": false,
         "cells": [
@@ -20473,6 +21128,7 @@
           "shortName": "B. White"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "t7kesdghmvzsziay",
         "deleted": false,
@@ -20531,7 +21187,7 @@
             },
             {
               "tooltip": "Dec 17, 9:10 AM: Justin (knock) is dealing with a minor...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20545,6 +21201,7 @@
           "shortName": "J. Justin"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "t7kesdghmvzsziay",
         "deleted": false,
         "cells": [
@@ -20606,7 +21263,6 @@
           "shortName": "J. Tarkowski"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "zfi47lmkmvzszayv",
         "deleted": false,
@@ -20675,7 +21331,6 @@
           "shortName": "L. Delap"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "zfi47lmkmvzszayv",
         "deleted": false,
         "cells": [
@@ -20737,6 +21392,7 @@
           "shortName": "B. Barcola"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 6,
         "txSetId": "9ynyyf6lmvxn1g8w",
         "deleted": false,
@@ -20805,6 +21461,7 @@
           "shortName": "O. Boscagli"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "9ynyyf6lmvxn1g8w",
         "deleted": false,
         "cells": [
@@ -20866,6 +21523,7 @@
           "shortName": "S. Ajayi"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "9ynyyf6lmvxn1g8w",
         "deleted": false,
         "cells": [
@@ -20924,6 +21582,7 @@
           "shortName": "M. Tel"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "9ynyyf6lmvxn1g8w",
         "deleted": false,
         "cells": [
@@ -20982,6 +21641,7 @@
           "shortName": "V. Muñoz"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "9ynyyf6lmvxn1g8w",
         "deleted": false,
         "cells": [
@@ -21043,6 +21703,7 @@
           "shortName": "A. Robertson"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "9ynyyf6lmvxn1g8w",
         "deleted": false,
         "cells": [
@@ -21104,7 +21765,6 @@
           "shortName": "D. Szoboszlai"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "hzqv6uq1mvwl1dr7",
         "deleted": false,
@@ -21173,7 +21833,6 @@
           "shortName": "Y. Ayari"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "hzqv6uq1mvwl1dr7",
         "deleted": false,
         "cells": [
@@ -21220,7 +21879,7 @@
             },
             {
               "tooltip": "Dec 17, 7:52 AM: Xhaka (calf) has suffered a setback in...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -21234,6 +21893,7 @@
           "shortName": "G. Xhaka"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rc4uzid1mvw9kq4e",
         "deleted": false,
@@ -21297,6 +21957,7 @@
           "shortName": "Y. Wissa"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "rc4uzid1mvw9kq4e",
         "deleted": false,
         "cells": [
@@ -21360,7 +22021,6 @@
           "shortName": "C. Gakpo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mj0goy5smvvjpigq",
         "deleted": false,
@@ -21424,7 +22084,6 @@
           "shortName": "B. White"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "mj0goy5smvvjpigq",
         "deleted": false,
         "cells": [
@@ -21488,6 +22147,7 @@
           "shortName": "Iliman Ndiaye"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "0h3jlrdqmvvgqepz",
         "deleted": false,
@@ -21556,7 +22216,6 @@
           "shortName": "D. Ndoye"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "0315eie4mvvaymz9",
         "deleted": false,
@@ -21610,8 +22269,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 4:15 AM: Branthwaite had seven clearancesand...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -21625,7 +22284,6 @@
           "shortName": "J. Branthwaite"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "0315eie4mvvaymz9",
         "deleted": false,
         "cells": [
@@ -21687,6 +22345,7 @@
           "shortName": "B. Barcola"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "8qfefyr4mvvaoyjp",
         "deleted": false,
@@ -21755,6 +22414,7 @@
           "shortName": "O. Boscagli"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "8qfefyr4mvvaoyjp",
         "deleted": false,
         "cells": [
@@ -21811,6 +22471,7 @@
           "shortName": "N. O'Reilly"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "8qfefyr4mvvaoyjp",
         "deleted": false,
         "cells": [
@@ -21872,6 +22533,7 @@
           "shortName": "A. Robertson"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "8qfefyr4mvvaoyjp",
         "deleted": false,
         "cells": [
@@ -21933,7 +22595,6 @@
           "shortName": "M. Lacroix"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5j1hw3y2mvv766mo",
         "deleted": false,
@@ -22002,7 +22663,6 @@
           "shortName": "I. Maatsen"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "5j1hw3y2mvv766mo",
         "deleted": false,
         "cells": [
@@ -22061,6 +22721,7 @@
           "shortName": "A. Maitland-Niles"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ysed2moqmvuw153u",
         "deleted": false,
@@ -22132,6 +22793,7 @@
           "shortName": "L. Hall"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ysed2moqmvuw153u",
         "deleted": false,
         "cells": [
@@ -22193,7 +22855,6 @@
           "shortName": "O. Boscagli"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5f9bo4yamvuw153l",
         "deleted": false,
@@ -22260,7 +22921,6 @@
           "shortName": "N. O'Reilly"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "5f9bo4yamvuw153l",
         "deleted": false,
         "cells": [
@@ -22307,8 +22967,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 4:15 AM: Branthwaite had seven clearancesand...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -22322,6 +22982,7 @@
           "shortName": "J. Branthwaite"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "i3pbo3f7mvuw153h",
         "deleted": false,
@@ -22390,6 +23051,7 @@
           "shortName": "E. Kroupi"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "i3pbo3f7mvuw153h",
         "deleted": false,
         "cells": [
@@ -22436,7 +23098,7 @@
             },
             {
               "tooltip": "Dec 17, 8:54 AM: Pedro (thigh) has completed three days...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -22450,7 +23112,6 @@
           "shortName": "Joao Pedro"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "s4x7ayz6mvuw153b",
         "deleted": false,
@@ -22524,7 +23185,6 @@
           "shortName": "Iliman Ndiaye"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "s4x7ayz6mvuw153b",
         "deleted": false,
         "cells": [
@@ -22586,6 +23246,7 @@
           "shortName": "Bruno Fernandes"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "nr0p7f9zmvuw1530",
         "deleted": false,
@@ -22662,6 +23323,7 @@
           "shortName": "Rayan"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "nr0p7f9zmvuw1530",
         "deleted": false,
         "cells": [
@@ -22726,7 +23388,6 @@
           "shortName": "M. Cash"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "c0p32oramvuw152w",
         "deleted": false,
@@ -22779,7 +23440,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 12:22 PM: Aina has made seven Premier League...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -22793,7 +23454,6 @@
           "shortName": "O. Aina"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "c0p32oramvuw152w",
         "deleted": false,
         "cells": [
@@ -22855,6 +23515,7 @@
           "shortName": "D. Szoboszlai"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ylc65mw5mvul2sy6",
         "deleted": false,
@@ -22923,6 +23584,7 @@
           "shortName": "Y. Ayari"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ylc65mw5mvul2sy6",
         "deleted": false,
         "cells": [
@@ -22965,7 +23627,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -22979,7 +23641,6 @@
           "shortName": "T. Castagne"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "e7phmdlbmvul28rp",
         "deleted": false,
@@ -23048,7 +23709,6 @@
           "shortName": "M. Kayode"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "e7phmdlbmvul28rp",
         "deleted": false,
         "cells": [
@@ -23110,6 +23770,7 @@
           "shortName": "L. Vuskovic"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "s4peghq9mvtygqhw",
         "deleted": false,
@@ -23163,7 +23824,7 @@
             },
             {
               "tooltip": "Dec 17, 8:40 AM: Stach (hip) has trained with the team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -23177,6 +23838,7 @@
           "shortName": "A. Stach"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "s4peghq9mvtygqhw",
         "deleted": false,
         "cells": [
@@ -23238,7 +23900,6 @@
           "shortName": "L. Vuskovic"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1e3g05qqmvty8mnz",
         "deleted": false,
@@ -23292,7 +23953,7 @@
             },
             {
               "tooltip": "Dec 17, 8:40 AM: Stach (hip) has trained with the team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -23306,7 +23967,6 @@
           "shortName": "A. Stach"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "1e3g05qqmvty8mnz",
         "deleted": false,
         "cells": [
@@ -23368,6 +24028,7 @@
           "shortName": "L. Colwill"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "wt5mn187mvttfk0c",
         "deleted": false,
@@ -23436,6 +24097,7 @@
           "shortName": "M. Kerkez"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "wt5mn187mvttfk0c",
         "deleted": false,
         "cells": [
@@ -23494,7 +24156,6 @@
           "shortName": "M. Tel"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "98znkv85mvtcaxn2",
         "deleted": false,
@@ -23566,6 +24227,7 @@
           "shortName": "D. Raya"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 3,
         "txSetId": "8kyuh5s8mvtc7mf4",
         "deleted": false,
@@ -23634,6 +24296,7 @@
           "shortName": "A. Kinsky"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "8kyuh5s8mvtc7mf4",
         "deleted": false,
         "cells": [
@@ -23695,6 +24358,7 @@
           "shortName": "A. Truffert"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "8kyuh5s8mvtc7mf4",
         "deleted": false,
         "cells": [
@@ -23756,7 +24420,6 @@
           "shortName": "M. Cash"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "kopgv0tbmvtav05w",
         "deleted": false,
@@ -23827,7 +24490,6 @@
           "shortName": "Rayan"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "kopgv0tbmvtav05w",
         "deleted": false,
         "cells": [
@@ -23870,7 +24532,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 12:22 PM: Aina has made seven Premier League...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -23884,7 +24546,6 @@
           "shortName": "O. Aina"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "kopgv0tbmvtav05w",
         "deleted": false,
         "cells": [
@@ -23946,7 +24607,6 @@
           "shortName": "Y. Tielemans"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "kopgv0tbmvtav05w",
         "deleted": false,
         "cells": [
@@ -24008,6 +24668,7 @@
           "shortName": "Antonio Silva"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "k3lb9j3imvsm7i7m",
         "deleted": false,
@@ -24076,6 +24737,7 @@
           "shortName": "Jurrien Timber"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "k3lb9j3imvsm7i7m",
         "deleted": false,
         "cells": [
@@ -24118,12 +24780,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Groin - Out for next game - Expected return Dec 27",
+              "tooltip": "Groin - Out for next game - Expected return Dec 30",
               "typeId": "30"
             },
             {
-              "tooltip": "Nov 25, 1:35 PM: Sarr (groin) is likely to miss a few...",
-              "typeId": "8"
+              "tooltip": "Dec 18, 9:23 AM: Sarr (groin) has resumed running but...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -24138,7 +24800,6 @@
           "shortName": "Ismaila Sarr"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "k2m5ikucmvsdcdvm",
         "deleted": false,
@@ -24202,7 +24863,6 @@
           "shortName": "E. Eze"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "k2m5ikucmvsdcdvm",
         "deleted": false,
         "cells": [
@@ -24259,6 +24919,7 @@
           "shortName": "W. Osula"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "v7yhv83bmvsd9a4h",
         "deleted": false,
@@ -24322,6 +24983,7 @@
           "shortName": "E. Eze"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "v7yhv83bmvsd9a4h",
         "deleted": false,
         "cells": [
@@ -24385,7 +25047,6 @@
           "shortName": "Iliman Ndiaye"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "diinerpnmvsd3p1n",
         "deleted": false,
@@ -24456,7 +25117,6 @@
           "shortName": "C. Tzolis"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "diinerpnmvsd3p1n",
         "deleted": false,
         "cells": [
@@ -24504,7 +25164,7 @@
             },
             {
               "tooltip": "Dec 17, 8:16 AM: Brobbey is approaching his best...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -24518,7 +25178,6 @@
           "shortName": "B. Brobbey"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "diinerpnmvsd3p1n",
         "deleted": false,
         "cells": [
@@ -24580,7 +25239,6 @@
           "shortName": "Jurrien Timber"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "diinerpnmvsd3p1n",
         "deleted": false,
         "cells": [
@@ -24642,6 +25300,7 @@
           "shortName": "R. Araujo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "7x1bfezemvrkck06",
         "deleted": false,
@@ -24710,6 +25369,7 @@
           "shortName": "F. Kadioglu"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "7x1bfezemvrkck06",
         "deleted": false,
         "cells": [
@@ -24773,7 +25433,6 @@
           "shortName": "C. Gakpo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "3oibtsewmvprp0hp",
         "deleted": false,
@@ -24842,7 +25501,6 @@
           "shortName": "J. Kluivert"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "3oibtsewmvprp0hp",
         "deleted": false,
         "cells": [
@@ -24899,6 +25557,7 @@
           "shortName": "A. Khalaili"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "brjjrj25mvozgq4i",
         "deleted": false,
@@ -24953,7 +25612,7 @@
             },
             {
               "tooltip": "Dec 17, 1:38 PM: Garcia has scored one goal without...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -24967,6 +25626,7 @@
           "shortName": "G. García"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "brjjrj25mvozgq4i",
         "deleted": false,
         "cells": [
@@ -25028,6 +25688,7 @@
           "shortName": "P. Porro"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "brjjrj25mvozgq4i",
         "deleted": false,
         "cells": [
@@ -25074,8 +25735,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 6:54 PM: Barry recorded no stats in Sunday's 2-1...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:25 AM: Barry has been managing a minor ankle...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -25089,6 +25750,7 @@
           "shortName": "T. Barry"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "brjjrj25mvozgq4i",
         "deleted": false,
         "cells": [
@@ -25150,7 +25812,6 @@
           "shortName": "O. Boscagli"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "wm2tkd4imvoxbx7b",
         "deleted": false,
@@ -25214,7 +25875,6 @@
           "shortName": "N. O'Reilly"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "wm2tkd4imvoxbx7b",
         "deleted": false,
         "cells": [
@@ -25276,7 +25936,6 @@
           "shortName": "A. Wharton"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "wm2tkd4imvoxbx7b",
         "deleted": false,
         "cells": [
@@ -25338,7 +25997,6 @@
           "shortName": "H. Maguire"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "wm2tkd4imvoxbx7b",
         "deleted": false,
         "cells": [
@@ -25400,6 +26058,7 @@
           "shortName": "Emiliano Martinez"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "giuylpvomvo7ase0",
         "deleted": false,
@@ -25471,7 +26130,6 @@
           "shortName": "M. Cash"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "j83tn700mvl65ech",
         "deleted": false,
@@ -25521,7 +26179,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 12:22 PM: Aina has made seven Premier League...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -25535,7 +26193,6 @@
           "shortName": "O. Aina"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "j83tn700mvl65ech",
         "deleted": false,
         "cells": [
@@ -25582,7 +26239,7 @@
             },
             {
               "tooltip": "Dec 17, 8:40 AM: Stach (hip) has trained with the team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -25596,6 +26253,7 @@
           "shortName": "A. Stach"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "a2p0gbhmmvl3bs7q",
         "deleted": false,
@@ -25661,6 +26319,7 @@
           "shortName": "V. Muñoz"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "a2p0gbhmmvl3bs7q",
         "deleted": false,
         "cells": [
@@ -25707,7 +26366,7 @@
             },
             {
               "tooltip": "Dec 17, 8:40 AM: Stach (hip) has trained with the team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -25721,7 +26380,6 @@
           "shortName": "A. Stach"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "0d10w63cmvl3bgci",
         "deleted": false,
@@ -25787,7 +26445,6 @@
           "shortName": "V. Muñoz"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "0d10w63cmvl3bgci",
         "deleted": false,
         "cells": [
@@ -25849,6 +26506,7 @@
           "shortName": "J. Mateta"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "higmztrhmvl27m4q",
         "deleted": false,
@@ -25912,6 +26570,7 @@
           "shortName": "Y. Wissa"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "higmztrhmvl27m4q",
         "deleted": false,
         "cells": [
@@ -25958,7 +26617,7 @@
             },
             {
               "tooltip": "Dec 17, 8:40 AM: Stach (hip) has trained with the team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -25972,7 +26631,6 @@
           "shortName": "A. Stach"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "iww3btlsmvl1xm4f",
         "deleted": false,
@@ -26043,7 +26701,6 @@
           "shortName": "M. Kudus"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "iww3btlsmvl1xm4f",
         "deleted": false,
         "cells": [
@@ -26105,6 +26762,7 @@
           "shortName": "N. Mukiele"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "be2h794umvksb1cu",
         "deleted": false,
@@ -26170,6 +26828,7 @@
           "shortName": "K. Schade"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "be2h794umvksb1cu",
         "deleted": false,
         "cells": [
@@ -26231,7 +26890,6 @@
           "shortName": "J. Hill"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "3eikl55mmvks92hl",
         "deleted": false,
@@ -26300,7 +26958,6 @@
           "shortName": "A. Isak"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "3eikl55mmvks92hl",
         "deleted": false,
         "cells": [
@@ -26364,6 +27021,7 @@
           "shortName": "C. Gakpo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rwryjsq3mvk1qjwd",
         "deleted": false,
@@ -26413,12 +27071,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Quadriceps - Out for next game - Expected return Dec 27",
+              "tooltip": "Quadriceps - Out for next game - Expected return Dec 30",
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 11, 8:41 AM: Saka (quadriceps) is expected to resume...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 8:41 AM: Saka (quadriceps) is expected to resume...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -26433,6 +27091,7 @@
           "shortName": "B. Saka"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "rwryjsq3mvk1qjwd",
         "deleted": false,
         "cells": [
@@ -26494,7 +27153,6 @@
           "shortName": "J. Pickford"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "jxthboycmvk1pk19",
         "deleted": false,
@@ -26558,6 +27216,7 @@
           "shortName": "E. Eze"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ez7wak3jmvjxlaln",
         "deleted": false,
@@ -26626,6 +27285,7 @@
           "shortName": "J. Hinshelwood"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ez7wak3jmvjxlaln",
         "deleted": false,
         "cells": [
@@ -26677,7 +27337,7 @@
             },
             {
               "tooltip": "Dec 17, 9:09 AM: Gudmundsson (knock) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -26691,7 +27351,6 @@
           "shortName": "G. Gudmundsson"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "vk4h99wjmvjsp9bf",
         "deleted": false,
@@ -26760,7 +27419,6 @@
           "shortName": "Jurrien Timber"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "vk4h99wjmvjsp9bf",
         "deleted": false,
         "cells": [
@@ -26822,6 +27480,7 @@
           "shortName": "Antonee Robinson"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "07isxbdhmvjsorb0",
         "deleted": false,
@@ -26880,7 +27539,7 @@
             },
             {
               "tooltip": "Dec 17, 9:09 AM: Gudmundsson (knock) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -26894,6 +27553,7 @@
           "shortName": "G. Gudmundsson"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "07isxbdhmvjsorb0",
         "deleted": false,
         "cells": [
@@ -26950,7 +27610,6 @@
           "shortName": "R. Cherki"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "w0lejiq2mvjsjjmt",
         "deleted": false,
@@ -27021,7 +27680,6 @@
           "shortName": "N. Madueke"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "w0lejiq2mvjsjjmt",
         "deleted": false,
         "cells": [
@@ -27083,7 +27741,6 @@
           "shortName": "L. Colwill"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "w0lejiq2mvjsjjmt",
         "deleted": false,
         "cells": [
@@ -27147,7 +27804,6 @@
           "shortName": "Iliman Ndiaye"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "w0lejiq2mvjsjjmt",
         "deleted": false,
         "cells": [
@@ -27209,6 +27865,7 @@
           "shortName": "J. Hinshelwood"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "060z39sumvihl5f9",
         "deleted": false,
@@ -27272,7 +27929,6 @@
           "shortName": "J. Strand Larsen"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 3,
         "txSetId": "g2lubim3mvibczxh",
         "deleted": false,
@@ -27325,12 +27981,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Groin - Out for next game - Expected return Dec 27",
+              "tooltip": "Groin - Out for next game - Expected return Dec 30",
               "typeId": "30"
             },
             {
-              "tooltip": "Nov 25, 1:35 PM: Sarr (groin) is likely to miss a few...",
-              "typeId": "8"
+              "tooltip": "Dec 18, 9:23 AM: Sarr (groin) has resumed running but...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -27345,7 +28001,6 @@
           "shortName": "Ismaila Sarr"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "g2lubim3mvibczxh",
         "deleted": false,
         "cells": [
@@ -27407,7 +28062,6 @@
           "shortName": "P. Porro"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "g2lubim3mvibczxh",
         "deleted": false,
         "cells": [
@@ -27469,6 +28123,7 @@
           "shortName": "M. Gibbs-White"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4xc4c7rlmviafgpz",
         "deleted": false,
@@ -27537,6 +28192,7 @@
           "shortName": "A. Truffert"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "4xc4c7rlmviafgpz",
         "deleted": false,
         "cells": [
@@ -27598,7 +28254,6 @@
           "shortName": "J. Tarkowski"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ozl406y5mvh3vsws",
         "deleted": false,
@@ -27657,7 +28312,7 @@
             },
             {
               "tooltip": "Dec 17, 9:10 AM: Justin (knock) is dealing with a minor...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -27671,7 +28326,6 @@
           "shortName": "J. Justin"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "ozl406y5mvh3vsws",
         "deleted": false,
         "cells": [
@@ -27728,6 +28382,7 @@
           "shortName": "N. O'Reilly"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xphkitytmvgvn4gi",
         "deleted": false,
@@ -27796,6 +28451,7 @@
           "shortName": "O. Boscagli"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "xphkitytmvgvn4gi",
         "deleted": false,
         "cells": [
@@ -27852,7 +28508,6 @@
           "shortName": "W. Osula"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xwtrlxbamvgfx27p",
         "deleted": false,
@@ -27902,12 +28557,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Groin - Out for next game - Expected return Dec 27",
+              "tooltip": "Groin - Out for next game - Expected return Dec 30",
               "typeId": "30"
             },
             {
-              "tooltip": "Nov 25, 1:35 PM: Sarr (groin) is likely to miss a few...",
-              "typeId": "8"
+              "tooltip": "Dec 18, 9:23 AM: Sarr (groin) has resumed running but...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -27922,7 +28577,6 @@
           "shortName": "Ismaila Sarr"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "xwtrlxbamvgfx27p",
         "deleted": false,
         "cells": [
@@ -27984,6 +28638,7 @@
           "shortName": "J. Enciso"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "juxk249jmvfvdqam",
         "deleted": false,
@@ -28055,6 +28710,7 @@
           "shortName": "M. Gibbs-White"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "juxk249jmvfvdqam",
         "deleted": false,
         "cells": [
@@ -28097,12 +28753,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Groin - Out for next game - Expected return Dec 27",
+              "tooltip": "Groin - Out for next game - Expected return Dec 30",
               "typeId": "30"
             },
             {
-              "tooltip": "Nov 25, 1:35 PM: Sarr (groin) is likely to miss a few...",
-              "typeId": "8"
+              "tooltip": "Dec 18, 9:23 AM: Sarr (groin) has resumed running but...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -28117,7 +28773,6 @@
           "shortName": "Ismaila Sarr"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5gz0yvu6mvfvdqaf",
         "deleted": false,
@@ -28189,7 +28844,6 @@
           "shortName": "M. Kerkez"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "5gz0yvu6mvfvdqaf",
         "deleted": false,
         "cells": [
@@ -28251,6 +28905,7 @@
           "shortName": "P. Chavarría"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "c7ym71eumvfvdqab",
         "deleted": false,
@@ -28307,8 +28962,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 4:15 AM: Branthwaite had seven clearancesand...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -28322,6 +28977,7 @@
           "shortName": "J. Branthwaite"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "c7ym71eumvfvdqab",
         "deleted": false,
         "cells": [
@@ -28385,7 +29041,6 @@
           "shortName": "C. Gakpo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "cim7040omvfvdqa8",
         "deleted": false,
@@ -28457,7 +29112,6 @@
           "shortName": "M. Sangaré"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "cim7040omvfvdqa8",
         "deleted": false,
         "cells": [
@@ -28519,6 +29173,7 @@
           "shortName": "D. Munoz"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9vrl1qdfmvfvdqa3",
         "deleted": false,
@@ -28585,6 +29240,7 @@
           "shortName": "R. Cherki"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "9vrl1qdfmvfvdqa3",
         "deleted": false,
         "cells": [
@@ -28646,7 +29302,6 @@
           "shortName": "Y. Tielemans"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mn4kwoedmvfvdq9s",
         "deleted": false,
@@ -28704,7 +29359,7 @@
             },
             {
               "tooltip": "Dec 17, 8:16 AM: Brobbey is approaching his best...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -28718,7 +29373,6 @@
           "shortName": "B. Brobbey"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "mn4kwoedmvfvdq9s",
         "deleted": false,
         "cells": [
@@ -28777,6 +29431,7 @@
           "shortName": "E. Kroupi"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "q9lk4zyrmvfrn6uw",
         "deleted": false,
@@ -28845,6 +29500,7 @@
           "shortName": "K. Mainoo"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "q9lk4zyrmvfrn6uw",
         "deleted": false,
         "cells": [
@@ -28903,7 +29559,6 @@
           "shortName": "E. Kroupi"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "96mdck8umvfrmz3h",
         "deleted": false,
@@ -28974,7 +29629,6 @@
           "shortName": "A. Semenyo"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "96mdck8umvfrmz3h",
         "deleted": false,
         "cells": [
@@ -29036,6 +29690,7 @@
           "shortName": "P. Chavarría"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "488tajtlmvfrbd34",
         "deleted": false,
@@ -29089,8 +29744,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 4:15 AM: Branthwaite had seven clearancesand...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -29104,6 +29759,7 @@
           "shortName": "J. Branthwaite"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "488tajtlmvfrbd34",
         "deleted": false,
         "cells": [
@@ -29165,7 +29821,6 @@
           "shortName": "Igor Thiago"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "epgpo8vhmvflz26a",
         "deleted": false,
@@ -29219,8 +29874,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 6:54 PM: Barry recorded no stats in Sunday's 2-1...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:25 AM: Barry has been managing a minor ankle...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -29234,7 +29889,6 @@
           "shortName": "T. Barry"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "epgpo8vhmvflz26a",
         "deleted": false,
         "cells": [
@@ -29296,7 +29950,6 @@
           "shortName": "D. Kamada"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "epgpo8vhmvflz26a",
         "deleted": false,
         "cells": [
@@ -29358,7 +30011,6 @@
           "shortName": "C. Kostoulas"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "epgpo8vhmvflz26a",
         "deleted": false,
         "cells": [
@@ -29415,6 +30067,7 @@
           "shortName": "A. Khalaili"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5r0sgmxqmvf5gci2",
         "deleted": false,
@@ -29472,7 +30125,7 @@
             },
             {
               "tooltip": "Dec 17, 6:20 AM: van Hecke (illness) was spotted back in...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -29486,6 +30139,7 @@
           "shortName": "J. van Hecke"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "5r0sgmxqmvf5gci2",
         "deleted": false,
         "cells": [
@@ -29547,7 +30201,6 @@
           "shortName": "O. Boscagli"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "v84hmuufmve0eko6",
         "deleted": false,
@@ -29611,7 +30264,6 @@
           "shortName": "N. O'Reilly"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "v84hmuufmve0eko6",
         "deleted": false,
         "cells": [
@@ -29673,6 +30325,7 @@
           "shortName": "D. Solanke"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "cjwy2x77mve0e2sc",
         "deleted": false,
@@ -29743,6 +30396,7 @@
           "shortName": "J. Grealish"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "cjwy2x77mve0e2sc",
         "deleted": false,
         "cells": [
@@ -29804,7 +30458,6 @@
           "shortName": "A. Wharton"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "i4d9mv5umve0du0o",
         "deleted": false,
@@ -29875,7 +30528,6 @@
           "shortName": "J. Grealish"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "i4d9mv5umve0du0o",
         "deleted": false,
         "cells": [
@@ -29937,6 +30589,7 @@
           "shortName": "S. Ajayi"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "8yfe7fixmvcinnuj",
         "deleted": false,
@@ -30005,6 +30658,7 @@
           "shortName": "O. Boscagli"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "8yfe7fixmvcinnuj",
         "deleted": false,
         "cells": [
@@ -30066,6 +30720,7 @@
           "shortName": "D. Solanke"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "8yfe7fixmvcinnuj",
         "deleted": false,
         "cells": [
@@ -30129,6 +30784,7 @@
           "shortName": "K. Lewis-Potter"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "8yfe7fixmvcinnuj",
         "deleted": false,
         "cells": [
@@ -30190,7 +30846,6 @@
           "shortName": "Y. Tielemans"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "uws06iljmvc9zak5",
         "deleted": false,
@@ -30240,7 +30895,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 12:22 PM: Aina has made seven Premier League...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -30254,7 +30909,6 @@
           "shortName": "O. Aina"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "uws06iljmvc9zak5",
         "deleted": false,
         "cells": [
@@ -30316,7 +30970,6 @@
           "shortName": "M. Cash"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "uws06iljmvc9zak5",
         "deleted": false,
         "cells": [
@@ -30364,7 +31017,7 @@
             },
             {
               "tooltip": "Dec 17, 8:16 AM: Brobbey is approaching his best...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -30378,7 +31031,6 @@
           "shortName": "B. Brobbey"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "uws06iljmvc9zak5",
         "deleted": false,
         "cells": [
@@ -30437,6 +31089,7 @@
           "shortName": "K. Schade"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "bd3183hlmvc9tekd",
         "deleted": false,
@@ -30505,6 +31158,7 @@
           "shortName": "J. Hill"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "bd3183hlmvc9tekd",
         "deleted": false,
         "cells": [
@@ -30566,7 +31220,6 @@
           "shortName": "Jurrien Timber"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "w8mzze3pmvbxjl6l",
         "deleted": false,
@@ -30635,7 +31288,6 @@
           "shortName": "D. Munoz"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "w8mzze3pmvbxjl6l",
         "deleted": false,
         "cells": [
@@ -30697,6 +31349,7 @@
           "shortName": "D. Munoz"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "g5dotpxumvbxgz56",
         "deleted": false,
@@ -30765,6 +31418,7 @@
           "shortName": "Jurrien Timber"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "g5dotpxumvbxgz56",
         "deleted": false,
         "cells": [
@@ -30826,7 +31480,6 @@
           "shortName": "D. Munoz"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "dd2psngymvbiis5c",
         "deleted": false,
@@ -30895,7 +31548,6 @@
           "shortName": "L. Colwill"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "dd2psngymvbiis5c",
         "deleted": false,
         "cells": [
@@ -30957,6 +31609,7 @@
           "shortName": "Y. Ayari"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "85l4gjdzmvbg4k0w",
         "deleted": false,
@@ -31025,6 +31678,7 @@
           "shortName": "D. Szoboszlai"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "85l4gjdzmvbg4k0w",
         "deleted": false,
         "cells": [
@@ -31071,12 +31725,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 12, 9:00 AM: Ajer (illness) has been ruled out for...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -31090,7 +31740,6 @@
           "shortName": "K. Ajer"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "dzxt9dxmmvbg49e4",
         "deleted": false,
@@ -31159,7 +31808,6 @@
           "shortName": "B. Thomas"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "dzxt9dxmmvbg49e4",
         "deleted": false,
         "cells": [
@@ -31210,7 +31858,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 17, 6:22 AM: Tonali (undisclosed) returned to team...",
+              "tooltip": "Dec 18, 9:01 AM: Tonali (undisclosed) is available for...",
               "typeId": "14"
             }
           ],
@@ -31225,6 +31873,7 @@
           "shortName": "S. Tonali"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "wrhlh1yvmvbfv77p",
         "deleted": false,
@@ -31293,6 +31942,7 @@
           "shortName": "D. Szoboszlai"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "wrhlh1yvmvbfv77p",
         "deleted": false,
         "cells": [
@@ -31354,7 +32004,6 @@
           "shortName": "L. Hall"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "feuu1kq8mvbfew24",
         "deleted": false,
@@ -31422,7 +32071,6 @@
           "shortName": "R. Sessegnon"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "feuu1kq8mvbfew24",
         "deleted": false,
         "cells": [
@@ -31483,6 +32131,7 @@
           "shortName": "R. Sessegnon"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "uh5r1qcymvbfelte",
         "deleted": false,
@@ -31551,6 +32200,7 @@
           "shortName": "L. Hall"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "uh5r1qcymvbfelte",
         "deleted": false,
         "cells": [
@@ -31612,7 +32262,6 @@
           "shortName": "M. Palestra"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "76wdspo9mvbfbu6c",
         "deleted": false,
@@ -31681,7 +32330,6 @@
           "shortName": "M. Kayode"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "76wdspo9mvbfbu6c",
         "deleted": false,
         "cells": [
@@ -31743,6 +32391,7 @@
           "shortName": "M. Palestra"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "7m5ax9opmvbfblme",
         "deleted": false,
@@ -31811,6 +32460,7 @@
           "shortName": "M. Kayode"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "7m5ax9opmvbfblme",
         "deleted": false,
         "cells": [
@@ -31869,7 +32519,6 @@
           "shortName": "A. Maitland-Niles"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "7unpam5qmvbfb8bs",
         "deleted": false,
@@ -31938,7 +32587,6 @@
           "shortName": "D. Szoboszlai"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "7unpam5qmvbfb8bs",
         "deleted": false,
         "cells": [
@@ -32000,6 +32648,7 @@
           "shortName": "D. Szoboszlai"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "7lb34yi6mvbfb026",
         "deleted": false,
@@ -32065,6 +32714,7 @@
           "shortName": "A. Maitland-Niles"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "7lb34yi6mvbfb026",
         "deleted": false,
         "cells": [
@@ -32126,7 +32776,6 @@
           "shortName": "D. Szoboszlai"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "3d80e42mmvbf8un9",
         "deleted": false,
@@ -32192,7 +32841,6 @@
           "shortName": "A. Maitland-Niles"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "3d80e42mmvbf8un9",
         "deleted": false,
         "cells": [
@@ -32254,6 +32902,7 @@
           "shortName": "M. Palestra"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "n2g6xedumvbf8k8r",
         "deleted": false,
@@ -32322,6 +32971,7 @@
           "shortName": "M. Kayode"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "n2g6xedumvbf8k8r",
         "deleted": false,
         "cells": [
@@ -32383,7 +33033,6 @@
           "shortName": "M. Palestra"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mvta3gmtmvbf8ays",
         "deleted": false,
@@ -32452,7 +33101,6 @@
           "shortName": "M. Kayode"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "mvta3gmtmvbf8ays",
         "deleted": false,
         "cells": [
@@ -32511,6 +33159,7 @@
           "shortName": "A. Maitland-Niles"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "eygbkc8mmvbf7wuy",
         "deleted": false,
@@ -32578,6 +33227,7 @@
           "shortName": "R. Sessegnon"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "eygbkc8mmvbf7wuy",
         "deleted": false,
         "cells": [
@@ -32624,12 +33274,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 12, 9:00 AM: Ajer (illness) has been ruled out for...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -32643,7 +33289,6 @@
           "shortName": "K. Ajer"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "x13ryhibmvbf3zj3",
         "deleted": false,
@@ -32712,7 +33357,6 @@
           "shortName": "M. Palestra"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "x13ryhibmvbf3zj3",
         "deleted": false,
         "cells": [
@@ -32776,6 +33420,7 @@
           "shortName": "D. Ouattara"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "5yn6slqumvbf3h68",
         "deleted": false,
@@ -32829,12 +33474,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 12, 9:00 AM: Ajer (illness) has been ruled out for...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -32848,7 +33489,6 @@
           "shortName": "K. Ajer"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 3,
         "txSetId": "cccx1z01mvbf33v9",
         "deleted": false,
@@ -32917,7 +33557,6 @@
           "shortName": "M. Kayode"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "cccx1z01mvbf33v9",
         "deleted": false,
         "cells": [
@@ -32981,7 +33620,6 @@
           "shortName": "J. Anthony"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "cccx1z01mvbf33v9",
         "deleted": false,
         "cells": [
@@ -33043,6 +33681,7 @@
           "shortName": "L. Hall"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "pqeaeaxemvbf257d",
         "deleted": false,
@@ -33108,7 +33747,6 @@
           "shortName": "A. Maitland-Niles"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "8hyemwy5mvbf0q75",
         "deleted": false,
@@ -33179,6 +33817,7 @@
           "shortName": "J. Anthony"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "0l65m5qymvbf07r3",
         "deleted": false,
@@ -33247,6 +33886,7 @@
           "shortName": "D. Szoboszlai"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "0l65m5qymvbf07r3",
         "deleted": false,
         "cells": [
@@ -33308,7 +33948,6 @@
           "shortName": "M. Kayode"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "v8xt1zz2mvbextir",
         "deleted": false,
@@ -33379,7 +34018,6 @@
           "shortName": "D. Ouattara"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "v8xt1zz2mvbextir",
         "deleted": false,
         "cells": [
@@ -33438,7 +34076,6 @@
           "shortName": "A. Maitland-Niles"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "v8xt1zz2mvbextir",
         "deleted": false,
         "cells": [
@@ -33485,12 +34122,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 12, 9:00 AM: Ajer (illness) has been ruled out for...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -33504,7 +34137,6 @@
           "shortName": "K. Ajer"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "v8xt1zz2mvbextir",
         "deleted": false,
         "cells": [
@@ -33561,6 +34193,7 @@
           "shortName": "El Hadji Malick Diouf"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "uvkpvibtmvbetn0k",
         "deleted": false,
@@ -33631,7 +34264,6 @@
           "shortName": "J. Doku"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "w5xyb79fmvbet2lt",
         "deleted": false,
@@ -33685,7 +34317,7 @@
             },
             {
               "tooltip": "Dec 11, 8:04 AM: Okafor (groin) will be sidelined for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -33699,7 +34331,6 @@
           "shortName": "N. Okafor"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "w5xyb79fmvbet2lt",
         "deleted": false,
         "cells": [
@@ -33763,6 +34394,7 @@
           "shortName": "Iliman Ndiaye"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "ie4nzztdmvb9l6g3",
         "deleted": false,
@@ -33831,7 +34463,6 @@
           "shortName": "Bruno Guimaraes"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "yp6x93whmvb9ie0x",
         "deleted": false,
@@ -33900,7 +34531,6 @@
           "shortName": "M. Fernandez-Pardo"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "yp6x93whmvb9ie0x",
         "deleted": false,
         "cells": [
@@ -33964,7 +34594,6 @@
           "shortName": "Iliman Ndiaye"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "yp6x93whmvb9ie0x",
         "deleted": false,
         "cells": [
@@ -34028,7 +34657,6 @@
           "shortName": "H. Wilson"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "yp6x93whmvb9ie0x",
         "deleted": false,
         "cells": [
@@ -34075,8 +34703,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 4:15 AM: Branthwaite had seven clearancesand...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -34090,6 +34718,7 @@
           "shortName": "J. Branthwaite"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 3,
         "txSetId": "oql18b32mvb7ug91",
         "deleted": false,
@@ -34153,6 +34782,7 @@
           "shortName": "P. Foden"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "oql18b32mvb7ug91",
         "deleted": false,
         "cells": [
@@ -34216,6 +34846,7 @@
           "shortName": "M. Tavernier"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "oql18b32mvb7ug91",
         "deleted": false,
         "cells": [
@@ -34262,7 +34893,7 @@
             },
             {
               "tooltip": "Dec 17, 7:52 AM: Xhaka (calf) has suffered a setback in...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -34276,7 +34907,6 @@
           "shortName": "G. Xhaka"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "2tbyz9h9mvaz8806",
         "deleted": false,
@@ -34345,7 +34975,6 @@
           "shortName": "J. Enciso"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "2tbyz9h9mvaz8806",
         "deleted": false,
         "cells": [
@@ -34407,6 +35036,7 @@
           "shortName": "V. Mykolenko"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "bmnzuq4jmvay0qoh",
         "deleted": false,
@@ -34470,6 +35100,7 @@
           "shortName": "P. Foden"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "bmnzuq4jmvay0qoh",
         "deleted": false,
         "cells": [
@@ -34531,7 +35162,6 @@
           "shortName": "K. Mainoo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "s7ttl08imvaxyrfa",
         "deleted": false,
@@ -34595,7 +35225,6 @@
           "shortName": "P. Foden"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "s7ttl08imvaxyrfa",
         "deleted": false,
         "cells": [
@@ -34657,6 +35286,7 @@
           "shortName": "P. Chavarría"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "f77p6t3zmvaxyd9v",
         "deleted": false,
@@ -34725,6 +35355,7 @@
           "shortName": "V. Mykolenko"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "f77p6t3zmvaxyd9v",
         "deleted": false,
         "cells": [
@@ -34786,7 +35417,6 @@
           "shortName": "D. Solanke"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "gkr5zdqumvau3ou9",
         "deleted": false,
@@ -34857,7 +35487,6 @@
           "shortName": "K. Lewis-Potter"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "gkr5zdqumvau3ou9",
         "deleted": false,
         "cells": [
@@ -34921,7 +35550,6 @@
           "shortName": "J. Grealish"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "gkr5zdqumvau3ou9",
         "deleted": false,
         "cells": [
@@ -34978,7 +35606,6 @@
           "shortName": "N. O'Reilly"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "gkr5zdqumvau3ou9",
         "deleted": false,
         "cells": [
@@ -35037,6 +35664,7 @@
           "shortName": "A. Diallo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "f21tai5smv9rhbgr",
         "deleted": false,
@@ -35104,7 +35732,6 @@
           "shortName": "B. Sesko"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 3,
         "txSetId": "t9m0h76jmv9rdu3y",
         "deleted": false,
@@ -35170,7 +35797,6 @@
           "shortName": "A. Diallo"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "t9m0h76jmv9rdu3y",
         "deleted": false,
         "cells": [
@@ -35234,7 +35860,6 @@
           "shortName": "C. Gakpo"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "t9m0h76jmv9rdu3y",
         "deleted": false,
         "cells": [
@@ -35296,6 +35921,7 @@
           "shortName": "J. Pickford"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "exan0e84mv9eqhif",
         "deleted": false,
@@ -35364,6 +35990,7 @@
           "shortName": "Z. Suzuki"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "exan0e84mv9eqhif",
         "deleted": false,
         "cells": [
@@ -35424,7 +36051,6 @@
           "shortName": "B. Sesko"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "1bus2xcnmv8jrmwh",
         "deleted": false,
@@ -35495,6 +36121,7 @@
           "shortName": "R. Araujo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ld81du0ymv8irfht",
         "deleted": false,
@@ -35548,7 +36175,7 @@
             },
             {
               "tooltip": "Dec 17, 8:40 AM: Stach (hip) has trained with the team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -35562,6 +36189,7 @@
           "shortName": "A. Stach"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ld81du0ymv8irfht",
         "deleted": false,
         "cells": [
@@ -35608,7 +36236,7 @@
             },
             {
               "tooltip": "Dec 17, 8:40 AM: Stach (hip) has trained with the team...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -35622,7 +36250,6 @@
           "shortName": "A. Stach"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "kool6l6dmv8ir100",
         "deleted": false,
@@ -35693,7 +36320,6 @@
           "shortName": "J. Doku"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "kool6l6dmv8ir100",
         "deleted": false,
         "cells": [
@@ -35740,7 +36366,7 @@
             },
             {
               "tooltip": "Dec 17, 7:52 AM: Xhaka (calf) has suffered a setback in...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -35754,6 +36380,7 @@
           "shortName": "G. Xhaka"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "cwxb8od0mv8i8byz",
         "deleted": false,
@@ -35820,7 +36447,6 @@
           "shortName": "A. Khalaili"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "qtbw28ylmv8i79y8",
         "deleted": false,
@@ -35889,7 +36515,6 @@
           "shortName": "Antonio Silva"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "qtbw28ylmv8i79y8",
         "deleted": false,
         "cells": [
@@ -35951,6 +36576,7 @@
           "shortName": "M. Fernandez-Pardo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "qhdauejkmv8fvrht",
         "deleted": false,
@@ -36021,6 +36647,7 @@
           "shortName": "N. Madueke"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "qhdauejkmv8fvrht",
         "deleted": false,
         "cells": [
@@ -36082,6 +36709,7 @@
           "shortName": "Bruno Guimaraes"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "qhdauejkmv8fvrht",
         "deleted": false,
         "cells": [
@@ -36145,6 +36773,7 @@
           "shortName": "Iliman Ndiaye"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "qhdauejkmv8fvrht",
         "deleted": false,
         "cells": [
@@ -36201,7 +36830,6 @@
           "shortName": "M. Lewis-Skelly"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 6,
         "txSetId": "r0wcw65emv8fvdp2",
         "deleted": false,
@@ -36270,7 +36898,6 @@
           "shortName": "Jurrien Timber"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "r0wcw65emv8fvdp2",
         "deleted": false,
         "cells": [
@@ -36332,7 +36959,6 @@
           "shortName": "Bruno Guimaraes"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "r0wcw65emv8fvdp2",
         "deleted": false,
         "cells": [
@@ -36396,7 +37022,6 @@
           "shortName": "N. Madueke"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "r0wcw65emv8fvdp2",
         "deleted": false,
         "cells": [
@@ -36458,7 +37083,6 @@
           "shortName": "M. Fernandez-Pardo"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "r0wcw65emv8fvdp2",
         "deleted": false,
         "cells": [
@@ -36522,7 +37146,6 @@
           "shortName": "Iliman Ndiaye"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "r0wcw65emv8fvdp2",
         "deleted": false,
         "cells": [
@@ -36584,6 +37207,7 @@
           "shortName": "Igor Thiago"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rucjwi18mv7p6ll4",
         "deleted": false,
@@ -36652,6 +37276,7 @@
           "shortName": "N. Jackson"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "rucjwi18mv7p6ll4",
         "deleted": false,
         "cells": [
@@ -36713,7 +37338,6 @@
           "shortName": "Y. Pino"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "wsa79iefmv5ukwq6",
         "deleted": false,
@@ -36785,7 +37409,6 @@
           "shortName": "D. Szoboszlai"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "wsa79iefmv5ukwq6",
         "deleted": false,
         "cells": [
@@ -36847,6 +37470,7 @@
           "shortName": "T. Muharemovic"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "qe8vjkkpmv5ukwq2",
         "deleted": false,
@@ -36899,7 +37523,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -36913,6 +37537,7 @@
           "shortName": "T. Castagne"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "qe8vjkkpmv5ukwq2",
         "deleted": false,
         "cells": [
@@ -36974,7 +37599,6 @@
           "shortName": "M. Sangaré"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xupwp1xwmv5r5tpk",
         "deleted": false,
@@ -37048,7 +37672,6 @@
           "shortName": "M. Kudus"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "xupwp1xwmv5r5tpk",
         "deleted": false,
         "cells": [
@@ -37110,6 +37733,7 @@
           "shortName": "J. Jacquet"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "g7zgvhzqmv4xeb8g",
         "deleted": false,
@@ -37178,6 +37802,7 @@
           "shortName": "V. Janelt"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "g7zgvhzqmv4xeb8g",
         "deleted": false,
         "cells": [
@@ -37239,7 +37864,6 @@
           "shortName": "M. Rashford"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "b6ijmautmv4cd329",
         "deleted": false,
@@ -37305,7 +37929,6 @@
           "shortName": "A. Diallo"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "b6ijmautmv4cd329",
         "deleted": false,
         "cells": [
@@ -37362,6 +37985,7 @@
           "shortName": "V. Gyökeres"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "gmq4dth1mv2b1y5d",
         "deleted": false,
@@ -37430,7 +38054,6 @@
           "shortName": "E. Ampadu"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "knan2kv0mv2b1ovf",
         "deleted": false,
@@ -37499,6 +38122,7 @@
           "shortName": "J. McGinn"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "a8bajkgamv29c7yn",
         "deleted": false,
@@ -37569,6 +38193,7 @@
           "shortName": "Rayan"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "a8bajkgamv29c7yn",
         "deleted": false,
         "cells": [
@@ -37630,7 +38255,6 @@
           "shortName": "Omar Marmoush"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "wl1l79lpmv292y88",
         "deleted": false,
@@ -37699,7 +38323,6 @@
           "shortName": "K. Havertz"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "wl1l79lpmv292y88",
         "deleted": false,
         "cells": [
@@ -37761,6 +38384,7 @@
           "shortName": "Bruno Guimaraes"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ib6dj7cvmv28ue5v",
         "deleted": false,
@@ -37818,7 +38442,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 17, 9:11 AM: Calvert-Lewin (knock) is carrying a...",
+              "tooltip": "Dec 18, 12:03 PM: Calvert-Lewin (knock) trained normally...",
               "typeId": "14"
             }
           ],
@@ -37833,6 +38457,7 @@
           "shortName": "D. Calvert-Lewin"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "ib6dj7cvmv28ue5v",
         "deleted": false,
         "cells": [
@@ -37894,7 +38519,6 @@
           "shortName": "P. Chavarría"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "02m580ugmv28t6gz",
         "deleted": false,
@@ -37963,7 +38587,6 @@
           "shortName": "Jurrien Timber"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "02m580ugmv28t6gz",
         "deleted": false,
         "cells": [
@@ -38027,6 +38650,7 @@
           "shortName": "N. Madueke"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 1,
         "txSetId": "883m4jkqmv28swv7",
         "deleted": false,
@@ -38085,7 +38709,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -38099,7 +38723,6 @@
           "shortName": "Moises Caicedo"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "gwxxfg5imv26rzng",
         "deleted": false,
@@ -38168,7 +38791,6 @@
           "shortName": "D. Kamada"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "gwxxfg5imv26rzng",
         "deleted": false,
         "cells": [
@@ -38230,6 +38852,7 @@
           "shortName": "M. Cash"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "62kz5nibmv240kcu",
         "deleted": false,
@@ -38293,6 +38916,7 @@
           "shortName": "E. Konsa"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "62kz5nibmv240kcu",
         "deleted": false,
         "cells": [
@@ -38354,7 +38978,6 @@
           "shortName": "Antonee Robinson"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "yhm9q5t0mv1gisrp",
         "deleted": false,
@@ -38423,7 +39046,6 @@
           "shortName": "A. Wharton"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "yhm9q5t0mv1gisrp",
         "deleted": false,
         "cells": [
@@ -38485,6 +39107,7 @@
           "shortName": "E. Ampadu"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "7jl88646mv16ccri",
         "deleted": false,
@@ -38553,6 +39176,7 @@
           "shortName": "N. Mukiele"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "7jl88646mv16ccri",
         "deleted": false,
         "cells": [
@@ -38611,7 +39235,6 @@
           "shortName": "M. Belloumi"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "m8vqk8rmmv168kx1",
         "deleted": false,
@@ -38680,7 +39303,6 @@
           "shortName": "A. Isak"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "m8vqk8rmmv168kx1",
         "deleted": false,
         "cells": [
@@ -38739,6 +39361,7 @@
           "shortName": "A. Diallo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "v1lmk34omv14xm91",
         "deleted": false,
@@ -38808,6 +39431,7 @@
           "shortName": "O. Bobb"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "v1lmk34omv14xm91",
         "deleted": false,
         "cells": [
@@ -38869,7 +39493,6 @@
           "shortName": "J. Kluivert"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "k8ny1rbamv14nro9",
         "deleted": false,
@@ -38940,7 +39563,6 @@
           "shortName": "C. Gakpo"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "k8ny1rbamv14nro9",
         "deleted": false,
         "cells": [
@@ -38997,7 +39619,6 @@
           "shortName": "B. White"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "k8ny1rbamv14nro9",
         "deleted": false,
         "cells": [
@@ -39059,7 +39680,6 @@
           "shortName": "L. Delap"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "k8ny1rbamv14nro9",
         "deleted": false,
         "cells": [
@@ -39121,6 +39741,7 @@
           "shortName": "M. Palestra"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "jfyn3xk2muyktbqt",
         "deleted": false,
@@ -39173,8 +39794,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 13, 10:35 AM: Ruggeri (hamstring) is not in the squad...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 9:24 AM: Ruggeri (hamstring) is training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -39188,6 +39809,7 @@
           "shortName": "M. Ruggeri"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "jfyn3xk2muyktbqt",
         "deleted": false,
         "cells": [
@@ -39249,7 +39871,6 @@
           "shortName": "M. Kayode"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "gbfgq91umuykl61b",
         "deleted": false,
@@ -39318,7 +39939,6 @@
           "shortName": "M. Palestra"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "gbfgq91umuykl61b",
         "deleted": false,
         "cells": [
@@ -39380,6 +40000,7 @@
           "shortName": "Z. Flemming"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "wafduhn2muykl02s",
         "deleted": false,
@@ -39448,6 +40069,7 @@
           "shortName": "K. Havertz"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "wafduhn2muykl02s",
         "deleted": false,
         "cells": [
@@ -39490,8 +40112,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 6, 3:37 AM: Maeda recorded one shot (zero on goal),...",
-              "typeId": "8"
+              "tooltip": "Dec 18, 3:32 PM: Maeda has been an unused substitute in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -39506,7 +40128,6 @@
           "shortName": "D. Maeda"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 4,
         "txSetId": "okj70gyamuwd48jc",
         "deleted": false,
@@ -39560,7 +40181,7 @@
             },
             {
               "tooltip": "Dec 11, 8:37 AM: James (knee) still requires several...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -39574,7 +40195,6 @@
           "shortName": "R. James"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "okj70gyamuwd48jc",
         "deleted": false,
         "cells": [
@@ -39636,7 +40256,6 @@
           "shortName": "L. Shaw"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "okj70gyamuwd48jc",
         "deleted": false,
         "cells": [
@@ -39700,7 +40319,6 @@
           "shortName": "K. Lewis-Potter"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "okj70gyamuwd48jc",
         "deleted": false,
         "cells": [
@@ -39762,6 +40380,7 @@
           "shortName": "M. Fernandez-Pardo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 6,
         "txSetId": "bh3azbifmuw6lw58",
         "deleted": false,
@@ -39825,6 +40444,7 @@
           "shortName": "E. Eze"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "bh3azbifmuw6lw58",
         "deleted": false,
         "cells": [
@@ -39886,6 +40506,7 @@
           "shortName": "C. Bassey"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "bh3azbifmuw6lw58",
         "deleted": false,
         "cells": [
@@ -39937,7 +40558,7 @@
             },
             {
               "tooltip": "Dec 17, 9:10 AM: Justin (knock) is dealing with a minor...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -39951,6 +40572,7 @@
           "shortName": "J. Justin"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "bh3azbifmuw6lw58",
         "deleted": false,
         "cells": [
@@ -40001,7 +40623,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 17, 9:11 AM: Calvert-Lewin (knock) is carrying a...",
+              "tooltip": "Dec 18, 12:03 PM: Calvert-Lewin (knock) trained normally...",
               "typeId": "14"
             }
           ],
@@ -40016,6 +40638,7 @@
           "shortName": "D. Calvert-Lewin"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "bh3azbifmuw6lw58",
         "deleted": false,
         "cells": [
@@ -40079,6 +40702,7 @@
           "shortName": "Iliman Ndiaye"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "bh3azbifmuw6lw58",
         "deleted": false,
         "cells": [
@@ -40142,7 +40766,6 @@
           "shortName": "M. Kudus"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 1,
         "txSetId": "cl1v1pozmuvukopt",
         "deleted": false,
@@ -40209,6 +40832,7 @@
           "shortName": "Emersonn"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "oczmukl5muvso45m",
         "deleted": false,
@@ -40280,6 +40904,7 @@
           "shortName": "M. Kerkez"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "oczmukl5muvso45m",
         "deleted": false,
         "cells": [
@@ -40341,6 +40966,7 @@
           "shortName": "J. Hinshelwood"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "oczmukl5muvso45m",
         "deleted": false,
         "cells": [
@@ -40402,6 +41028,7 @@
           "shortName": "L. Davis"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "oczmukl5muvso45m",
         "deleted": false,
         "cells": [
@@ -40463,7 +41090,6 @@
           "shortName": "L. Delap"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "uafn0mzxmuvsn8ip",
         "deleted": false,
@@ -40532,7 +41158,6 @@
           "shortName": "M. Rashford"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "uafn0mzxmuvsn8ip",
         "deleted": false,
         "cells": [
@@ -40594,6 +41219,7 @@
           "shortName": "J. Jacquet"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "6s56rcqhmuvrnrte",
         "deleted": false,
@@ -40662,6 +41288,7 @@
           "shortName": "D. Rice"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "6s56rcqhmuvrnrte",
         "deleted": false,
         "cells": [
@@ -40723,7 +41350,6 @@
           "shortName": "D. Rice"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "m6er2gqumuvrndw7",
         "deleted": false,
@@ -40792,7 +41418,6 @@
           "shortName": "F. Kadioglu"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "m6er2gqumuvrndw7",
         "deleted": false,
         "cells": [
@@ -40844,7 +41469,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -40858,6 +41483,7 @@
           "shortName": "Moises Caicedo"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "calqlwwhmuvrn10e",
         "deleted": false,
@@ -40926,6 +41552,7 @@
           "shortName": "N. Jackson"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "calqlwwhmuvrn10e",
         "deleted": false,
         "cells": [
@@ -40987,6 +41614,7 @@
           "shortName": "D. Kamada"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "calqlwwhmuvrn10e",
         "deleted": false,
         "cells": [
@@ -41033,8 +41661,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 6:54 PM: Barry recorded no stats in Sunday's 2-1...",
-              "typeId": "9"
+              "tooltip": "Dec 18, 7:25 AM: Barry has been managing a minor ankle...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -41048,6 +41676,7 @@
           "shortName": "T. Barry"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "calqlwwhmuvrn10e",
         "deleted": false,
         "cells": [
@@ -41109,7 +41738,6 @@
           "shortName": "J. Hinshelwood"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mcwo6mv0muvri0z7",
         "deleted": false,
@@ -41183,7 +41811,6 @@
           "shortName": "M. Kudus"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "mcwo6mv0muvri0z7",
         "deleted": false,
         "cells": [
@@ -41245,6 +41872,7 @@
           "shortName": "D. Ndoye"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 5,
         "txSetId": "b2y2pbkbmuvrhytp",
         "deleted": false,
@@ -41313,6 +41941,7 @@
           "shortName": "K. Mainoo"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "b2y2pbkbmuvrhytp",
         "deleted": false,
         "cells": [
@@ -41376,6 +42005,7 @@
           "shortName": "A. Semenyo"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "b2y2pbkbmuvrhytp",
         "deleted": false,
         "cells": [
@@ -41419,7 +42049,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 6:52 AM: Elanga (illness) is expected to be...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -41434,6 +42064,7 @@
           "shortName": "A. Elanga"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "b2y2pbkbmuvrhytp",
         "deleted": false,
         "cells": [
@@ -41492,6 +42123,7 @@
           "shortName": "Y. Minteh"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "b2y2pbkbmuvrhytp",
         "deleted": false,
         "cells": [
@@ -41553,7 +42185,6 @@
           "shortName": "A. Truffert"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9vi1hf2smuvrfudv",
         "deleted": false,
@@ -41622,7 +42253,6 @@
           "shortName": "T. Muharemovic"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "9vi1hf2smuvrfudv",
         "deleted": false,
         "cells": [
@@ -41684,6 +42314,7 @@
           "shortName": "A. Truffert"
         },
         "executed": true,
+        "disabled": true,
         "numInGroup": 4,
         "txSetId": "nobhjhl6muvreuge",
         "deleted": false,
@@ -41752,6 +42383,7 @@
           "shortName": "W. Saliba"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "nobhjhl6muvreuge",
         "deleted": false,
         "cells": [
@@ -41794,7 +42426,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -41808,6 +42440,7 @@
           "shortName": "T. Castagne"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "nobhjhl6muvreuge",
         "deleted": false,
         "cells": [
@@ -41869,6 +42502,7 @@
           "shortName": "J. Enciso"
         },
         "executed": true,
+        "disabled": true,
         "txSetId": "nobhjhl6muvreuge",
         "deleted": false,
         "cells": [
@@ -41916,7 +42550,7 @@
             },
             {
               "tooltip": "Dec 17, 8:16 AM: Brobbey is approaching his best...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -41930,7 +42564,6 @@
           "shortName": "B. Brobbey"
         },
         "executed": true,
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "me8uv0ksmuvqzjo9",
         "deleted": false,
@@ -41999,7 +42632,6 @@
           "shortName": "Y. Tielemans"
         },
         "executed": true,
-        "disabled": true,
         "txSetId": "me8uv0ksmuvqzjo9",
         "deleted": false,
         "cells": [

@@ -1,45 +1,41 @@
 {
-  "capturedAt": "2026-12-18T11:11:09.227Z",
+  "capturedAt": "2026-12-18T21:04:09.943Z",
   "leagueId": "mqsjd23smsgbiqzr",
   "reads": [
     {
       "method": "getLeagueInfo",
-      "ok": false,
-      "code": "WARNING",
-      "message": "Fantrax getLeagueInfo: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
+      "ok": true,
+      "bytes": 115947
     },
     {
       "method": "getTeamRosters",
-      "ok": false,
-      "code": "WARNING",
-      "message": "Fantrax getTeamRosters: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
+      "ok": true,
+      "bytes": 15595
     },
     {
       "method": "getStandings",
-      "ok": false,
-      "code": "WARNING",
-      "message": "Fantrax getStandings: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
+      "ok": true,
+      "bytes": 1905
     },
     {
       "method": "getDraftResults",
-      "ok": false,
-      "code": "WARNING",
-      "message": "Fantrax getDraftResults: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
+      "ok": true,
+      "bytes": 23529
     },
     {
       "method": "getTransactionDetailsHistory-CLAIM_DROP",
       "ok": true,
-      "bytes": 588004
+      "bytes": 587994
     },
     {
       "method": "getTransactionDetailsHistory-TRADE",
       "ok": true,
-      "bytes": 26061
+      "bytes": 26060
     },
     {
       "method": "getTransactionDetailsHistory-LINEUP_CHANGE",
       "ok": true,
-      "bytes": 1149940
+      "bytes": 1166996
     }
   ]
 }

@@ -1,35 +1,35 @@
 {
-  "capturedAt": "2026-12-18T11:11:09.227Z",
+  "capturedAt": "2026-12-18T21:04:09.943Z",
   "leagueId": "zbn1z3ukmsgb36sz",
   "reads": [
     {
       "method": "getLeagueInfo",
       "ok": false,
       "code": "WARNING",
-      "message": "Fantrax getLeagueInfo: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
+      "message": "Fantrax getLeagueInfo: WARNING — This API key does not cover this league. Request a key for it at https://www.fantrax.com/developer"
     },
     {
       "method": "getTeamRosters",
       "ok": false,
       "code": "WARNING",
-      "message": "Fantrax getTeamRosters: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
+      "message": "Fantrax getTeamRosters: WARNING — This API key does not cover this league. Request a key for it at https://www.fantrax.com/developer"
     },
     {
       "method": "getStandings",
       "ok": false,
       "code": "WARNING",
-      "message": "Fantrax getStandings: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
+      "message": "Fantrax getStandings: WARNING — This API key does not cover this league. Request a key for it at https://www.fantrax.com/developer"
     },
     {
       "method": "getDraftResults",
       "ok": false,
       "code": "WARNING",
-      "message": "Fantrax getDraftResults: WARNING — This API requires an API key. Request one at https://www.fantrax.com/developer"
+      "message": "Fantrax getDraftResults: WARNING — This API key does not cover this league. Request a key for it at https://www.fantrax.com/developer"
     },
     {
       "method": "getTransactionDetailsHistory-CLAIM_DROP",
       "ok": true,
-      "bytes": 9469
+      "bytes": 9468
     },
     {
       "method": "getTransactionDetailsHistory-TRADE",
