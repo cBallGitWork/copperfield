@@ -17,16 +17,11 @@
         {
           "id": "05uel",
           "position": "D",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "051kl",
           "position": "M",
-          "status": "ACTIVE"
-        },
-        {
-          "id": "072wq",
-          "position": "F",
           "status": "RESERVE"
         },
         {
@@ -41,6 +36,11 @@
         },
         {
           "id": "0522h",
+          "position": "M",
+          "status": "ACTIVE"
+        },
+        {
+          "id": "06uzy",
           "position": "M",
           "status": "RESERVE"
         },
@@ -72,7 +72,7 @@
         {
           "id": "067yz",
           "position": "F",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         }
       ],
       "salaryCap": 200

@@ -3,7 +3,7 @@
     "totalNumPages": 2,
     "pageNumber": 1,
     "maxResultsPerPage": 100,
-    "totalNumResults": 178
+    "totalNumResults": 179
   },
   "filterSettings": {
     "positionOrGroup": "ALL",
@@ -236,6 +236,117 @@
     "rows": [
       {
         "scorer": {
+          "teamName": "Leeds United",
+          "urlName": "ao-tanaka",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
+          "scorerId": "06uzy",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 13, 11:32 AM: Tanaka had two shots (zero on goal),...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110261",
+          "name": "Ao Tanaka",
+          "teamShortName": "LEE",
+          "shortName": "A. Tanaka"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "numInGroup": 2,
+        "txSetId": "u8hbhs6kmxucpwaw",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "its_ohi",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "qgucu9dgmufwva1x"
+          },
+          {
+            "align": "LEFT",
+            "content": "Sat Dec 19, 2026, 6:46AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "16",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Bournemouth",
+          "urlName": "rayan-vitor-simplicio-rocha",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
+          "scorerId": "072wq",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110034",
+          "name": "Rayan",
+          "teamShortName": "BOU",
+          "shortName": "Rayan"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "txSetId": "u8hbhs6kmxucpwaw",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "16",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
           "teamName": "Manchester City",
           "urlName": "nico-oreilly",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_City.png",
@@ -269,6 +380,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "270tywt4mxrd180v",
         "feesUsed": false,
@@ -302,7 +414,6 @@
           "urlName": "mamadou-sangare",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "07877",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -311,10 +422,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 1:12 AM: Sangare generated one shot (one on...",
               "typeId": "9"
@@ -336,6 +443,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "270tywt4mxrd180v",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -354,7 +462,6 @@
           "urlName": "nico-elvedi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "078wo",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -363,10 +470,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 11:59 AM: Elvedi had three clearances in...",
               "typeId": "9"
@@ -388,7 +491,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "hsnwwltomxrcqjio",
         "feesUsed": false,
@@ -455,7 +557,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "hsnwwltomxrcqjio",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -508,6 +609,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "hobmlg40mxrckgq9",
         "feesUsed": false,
@@ -575,6 +677,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "hobmlg40mxrckgq9",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -612,7 +715,7 @@
             },
             {
               "tooltip": "Dec 18, 10:50 AM: Struijk is dealing with a minor...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -631,7 +734,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "99ldxs8nmxrcfl78",
         "feesUsed": false,
@@ -665,7 +767,6 @@
           "urlName": "dan-burn",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "02lsa",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -675,12 +776,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
+              "tooltip": "Ankle - Late fitness test (Game-time decision) - Expected return Dec 26",
+              "typeId": "1"
             },
             {
-              "tooltip": "Dec 13, 1:19 PM: Burn had one shot (zero on goal) in...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:59 AM: Burn was forced off with an ankle...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -699,7 +800,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "99ldxs8nmxrcfl78",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -752,6 +852,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "sqb554pemxrccmop",
         "feesUsed": false,
@@ -785,7 +886,6 @@
           "urlName": "carl-rushworth",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "062ct",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -794,10 +894,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 11:06 AM: Rushworth recorded two saves and...",
               "typeId": "9"
@@ -819,6 +915,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "sqb554pemxrccmop",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -837,7 +934,6 @@
           "urlName": "mamadou-sangare",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "07877",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -846,10 +942,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 1:12 AM: Sangare generated one shot (one on...",
               "typeId": "9"
@@ -871,7 +963,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5bmrc0lymxrcc0hk",
         "feesUsed": false,
@@ -934,7 +1025,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "5bmrc0lymxrcc0hk",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -953,7 +1043,6 @@
           "urlName": "jaidon-anthony",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "061vk",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -964,12 +1053,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 12, 4:55 PM: Anthony scored one goal to go with six...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:59 AM: Anthony registered three shots (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -989,6 +1074,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "p438w4xnmxqqez45",
         "feesUsed": false,
@@ -1053,6 +1139,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "p438w4xnmxqqez45",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1071,7 +1158,6 @@
           "urlName": "sepp-van-den-berg",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "05220",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -1081,12 +1167,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 1:07 AM: Van den Berg registered one tackle (one...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:23 PM: van den Berg had two shots (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -1105,7 +1187,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "u08ysqvvmxqqbu4a",
         "feesUsed": false,
@@ -1139,7 +1220,6 @@
           "urlName": "nico-elvedi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "078wo",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -1148,10 +1228,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 11:59 AM: Elvedi had three clearances in...",
               "typeId": "9"
@@ -1173,7 +1249,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "u08ysqvvmxqqbu4a",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1192,7 +1267,6 @@
           "urlName": "nico-elvedi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "078wo",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -1201,10 +1275,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 11:59 AM: Elvedi had three clearances in...",
               "typeId": "9"
@@ -1226,6 +1296,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "in0jvrn5mxqq66kx",
         "feesUsed": false,
@@ -1259,7 +1330,6 @@
           "urlName": "pedro-porro",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "05n07",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -1268,10 +1338,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 15, 5:41 PM: Porro registered three shots (one on...",
               "typeId": "9"
@@ -1293,6 +1359,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "in0jvrn5mxqq66kx",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1311,7 +1378,6 @@
           "urlName": "djordje-petrovic",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06fuw",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -1320,10 +1386,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:22 AM: Petrovic made four saves and allowed...",
               "typeId": "9"
@@ -1345,7 +1407,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "d58edbutmxqq4c34",
         "feesUsed": false,
@@ -1379,7 +1440,6 @@
           "urlName": "antonin-kinsky",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06r6s",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -1388,10 +1448,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:54 PM: Kinsky scored an own goal in Monday's...",
               "typeId": "9"
@@ -1413,7 +1469,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "d58edbutmxqq4c34",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1466,6 +1521,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "qhc4mvemmxnxo1ue",
         "feesUsed": false,
@@ -1530,6 +1586,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "qhc4mvemmxnxo1ue",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1548,7 +1605,6 @@
           "urlName": "matias-fernandez-pardo",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "07942",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -1558,12 +1614,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 12, 5:08 PM: Fernandez-Pardo scored two goals to go...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:44 AM: Fernandez-Pardo scored one goal to go...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -1582,7 +1634,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9oyvetinmxm3iwqg",
         "feesUsed": false,
@@ -1647,7 +1698,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "9oyvetinmxm3iwqg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1666,7 +1716,6 @@
           "urlName": "micky-van-de-ven",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06ezb",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -1675,10 +1724,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 10, 9:06 AM: van de Ven didn't participate in...",
               "typeId": "8"
@@ -1700,6 +1745,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "z13xfxe2mxkijvgg",
         "feesUsed": false,
@@ -1747,7 +1793,7 @@
             },
             {
               "tooltip": "Dec 18, 9:17 AM: Mitchell (knee) is progressing in his...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -1766,6 +1812,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "z13xfxe2mxkijvgg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1815,7 +1862,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "gjemrftmmxkh71f8",
         "feesUsed": false,
@@ -1883,7 +1929,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "gjemrftmmxkh71f8",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -1935,6 +1980,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "edpixfpmmxj4wmuu",
         "feesUsed": false,
@@ -2002,6 +2048,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "edpixfpmmxj4wmuu",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2054,7 +2101,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "p2pyf4hmmxj4u4vb",
         "feesUsed": false,
@@ -2119,7 +2165,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "p2pyf4hmmxj4u4vb",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2172,6 +2217,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "2dlwqtx0mxh736m9",
         "feesUsed": false,
@@ -2205,7 +2251,6 @@
           "urlName": "jaidon-anthony",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "061vk",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -2216,12 +2261,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 12, 4:55 PM: Anthony scored one goal to go with six...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:59 AM: Anthony registered three shots (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -2241,6 +2282,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "2dlwqtx0mxh736m9",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2288,7 +2330,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "3mmufedpmxgriuyp",
         "feesUsed": false,
@@ -2356,7 +2397,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "3mmufedpmxgriuyp",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2375,7 +2415,6 @@
           "urlName": "jaidon-anthony",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "061vk",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -2386,12 +2425,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 12, 4:55 PM: Anthony scored one goal to go with six...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:59 AM: Anthony registered three shots (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -2411,6 +2446,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "p9zdxy43mxgg9a3w",
         "feesUsed": false,
@@ -2478,6 +2514,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "p9zdxy43mxgg9a3w",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2496,7 +2533,6 @@
           "urlName": "carl-rushworth",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "062ct",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -2505,10 +2541,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 11:06 AM: Rushworth recorded two saves and...",
               "typeId": "9"
@@ -2530,7 +2562,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "zv64ua5emxezqjjd",
         "feesUsed": false,
@@ -2564,7 +2595,6 @@
           "urlName": "djordje-petrovic",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06fuw",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -2573,10 +2603,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:22 AM: Petrovic made four saves and allowed...",
               "typeId": "9"
@@ -2598,7 +2624,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "zv64ua5emxezqjjd",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2651,6 +2676,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "0pt8dtu3mxcoq8lg",
         "feesUsed": false,
@@ -2715,6 +2741,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "0pt8dtu3mxcoq8lg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2733,7 +2760,6 @@
           "urlName": "antonin-kinsky",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06r6s",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -2742,10 +2768,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:54 PM: Kinsky scored an own goal in Monday's...",
               "typeId": "9"
@@ -2767,7 +2789,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "udiv0t9rmxceg8k9",
         "feesUsed": false,
@@ -2835,7 +2856,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "udiv0t9rmxceg8k9",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2888,6 +2908,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "j397sundmxc6smb3",
         "feesUsed": false,
@@ -2950,6 +2971,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "j397sundmxc6smb3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -2997,7 +3019,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1bmuyo3fmxezp1ij",
         "feesUsed": false,
@@ -3031,7 +3052,6 @@
           "urlName": "joe-rodon",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "03yqz",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -3039,16 +3059,6 @@
           "defaultPosId": "703",
           "posShortNames": "D",
           "team": false,
-          "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 2, 5:25 PM: Rodon generated one shot (one on goal)...",
-              "typeId": "8"
-            }
-          ],
           "rookie": false,
           "minorsEligible": false,
           "posIds": [
@@ -3065,7 +3075,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "1bmuyo3fmxezp1ij",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3115,6 +3124,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "6h6s3a8tmxconldv",
         "feesUsed": false,
@@ -3177,6 +3187,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "6h6s3a8tmxconldv",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3195,7 +3206,6 @@
           "urlName": "pedro-porro",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "05n07",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -3204,10 +3214,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 15, 5:41 PM: Porro registered three shots (one on...",
               "typeId": "9"
@@ -3229,7 +3235,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9aqyw8t5mxf11rdx",
         "feesUsed": false,
@@ -3263,7 +3268,6 @@
           "urlName": "nico-elvedi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "078wo",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -3272,10 +3276,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 11:59 AM: Elvedi had three clearances in...",
               "typeId": "9"
@@ -3297,7 +3297,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "9aqyw8t5mxf11rdx",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3350,6 +3349,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4ph8vgoumxadnu0f",
         "feesUsed": false,
@@ -3417,6 +3417,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "4ph8vgoumxadnu0f",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3469,7 +3470,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "58jcagdomxcefbiq",
         "feesUsed": false,
@@ -3532,7 +3532,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "58jcagdomxcefbiq",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3584,6 +3583,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "omkkgr48mxadj21p",
         "feesUsed": false,
@@ -3651,6 +3651,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "omkkgr48mxadj21p",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3703,7 +3704,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "msgrvjhfmxadf73k",
         "feesUsed": false,
@@ -3771,7 +3771,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "msgrvjhfmxadf73k",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3821,6 +3820,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "pa784xz1mxacva6m",
         "feesUsed": false,
@@ -3885,6 +3885,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "pa784xz1mxacva6m",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -3937,7 +3938,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "7tf2xekgmxacsdk2",
         "feesUsed": false,
@@ -4004,7 +4004,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "7tf2xekgmxacsdk2",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4023,7 +4022,6 @@
           "urlName": "dan-burn",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "02lsa",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -4033,12 +4031,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
+              "tooltip": "Ankle - Late fitness test (Game-time decision) - Expected return Dec 26",
+              "typeId": "1"
             },
             {
-              "tooltip": "Dec 13, 1:19 PM: Burn had one shot (zero on goal) in...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:59 AM: Burn was forced off with an ankle...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -4057,6 +4055,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "0ohdnz5umx9f7o07",
         "feesUsed": false,
@@ -4119,6 +4118,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "0ohdnz5umx9f7o07",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4171,7 +4171,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mkrqjhebmx9efa2h",
         "feesUsed": false,
@@ -4234,7 +4233,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "mkrqjhebmx9efa2h",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4291,6 +4289,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "dtzbll9fmx8qurwr",
         "feesUsed": false,
@@ -4324,7 +4323,6 @@
           "urlName": "luca-williams-barnett",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06qq9",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -4334,16 +4332,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
               "tooltip": "Rest - Out for next game - Expected return Dec 26",
               "typeId": "30"
             },
             {
               "tooltip": "Dec 18, 9:03 AM: Williams-Barnett (fatigue) has been...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4362,6 +4356,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "dtzbll9fmx8qurwr",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4409,7 +4404,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "pckbrqzxmx839vzt",
         "feesUsed": false,
@@ -4477,7 +4471,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "pckbrqzxmx839vzt",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4496,7 +4489,6 @@
           "urlName": "djordje-petrovic",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06fuw",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -4505,10 +4497,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:22 AM: Petrovic made four saves and allowed...",
               "typeId": "9"
@@ -4530,6 +4518,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "cx27jqg8mx8qt45d",
         "feesUsed": false,
@@ -4597,6 +4586,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "cx27jqg8mx8qt45d",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4615,7 +4605,6 @@
           "urlName": "nico-elvedi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "078wo",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -4624,10 +4613,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 11:59 AM: Elvedi had three clearances in...",
               "typeId": "9"
@@ -4649,7 +4634,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rjnxmmfsmx7yxbu4",
         "feesUsed": false,
@@ -4716,7 +4700,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "rjnxmmfsmx7yxbu4",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4735,7 +4718,6 @@
           "urlName": "vitaly-janelt",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "05tre",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -4745,12 +4727,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 1:09 AM: Janelt had three crosses (one accurate)...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:33 PM: Janelt recorded two crosses (one...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -4769,6 +4747,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9l42rns1mx837efo",
         "feesUsed": false,
@@ -4802,7 +4781,6 @@
           "urlName": "james-maddison",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "0414o",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -4812,12 +4790,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 10, 9:04 AM: Maddison missed Thursday's team...",
-              "typeId": "8"
+              "tooltip": "Dec 19, 2:32 PM: Maddison scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -4836,6 +4810,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "9l42rns1mx837efo",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -4854,7 +4829,6 @@
           "urlName": "joe-rodon",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "03yqz",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -4862,16 +4836,6 @@
           "defaultPosId": "703",
           "posShortNames": "D",
           "team": false,
-          "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 2, 5:25 PM: Rodon generated one shot (one on goal)...",
-              "typeId": "8"
-            }
-          ],
           "rookie": false,
           "minorsEligible": false,
           "posIds": [
@@ -4888,7 +4852,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "12ogg8kamx8qsv8q",
         "feesUsed": false,
@@ -4922,7 +4885,6 @@
           "urlName": "pedro-porro",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "05n07",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -4931,10 +4893,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 15, 5:41 PM: Porro registered three shots (one on...",
               "typeId": "9"
@@ -4956,7 +4914,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "12ogg8kamx8qsv8q",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5006,6 +4963,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "568td2avmx7yrjh6",
         "feesUsed": false,
@@ -5039,7 +4997,6 @@
           "urlName": "micky-van-de-ven",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06ezb",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -5048,10 +5005,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 10, 9:06 AM: van de Ven didn't participate in...",
               "typeId": "8"
@@ -5073,6 +5026,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "568td2avmx7yrjh6",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5122,7 +5076,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "h7qo994gmx84bhkc",
         "feesUsed": false,
@@ -5156,7 +5109,6 @@
           "urlName": "regan-slater",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Hull_City_3.png",
           "scorerId": "05o2p",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -5165,10 +5117,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 2, 11:11 PM: Slater registered six crosses (three...",
               "typeId": "8"
@@ -5190,7 +5138,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "h7qo994gmx84bhkc",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5209,7 +5156,6 @@
           "urlName": "malick-thiaw",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "0700p",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -5219,12 +5165,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 1:20 PM: Thiaw recorded one cross (one accurate)...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:29 PM: Thiaw recorded one cross (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -5243,6 +5185,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "crbey5bwmx7oud38",
         "feesUsed": false,
@@ -5305,6 +5248,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "crbey5bwmx7oud38",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5323,7 +5267,6 @@
           "urlName": "brandon-thomas-asante",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "076db",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -5333,10 +5276,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 11:01 AM: Thomas-Asante recorded three shots...",
               "typeId": "9"
@@ -5359,7 +5298,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mvsdd65amx53qpm3",
         "feesUsed": false,
@@ -5422,7 +5360,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "mvsdd65amx53qpm3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5470,6 +5407,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "tmbjltpvmx51693q",
         "feesUsed": false,
@@ -5538,6 +5476,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "tmbjltpvmx51693q",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5556,7 +5495,6 @@
           "urlName": "regan-slater",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Hull_City_3.png",
           "scorerId": "05o2p",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -5565,10 +5503,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 2, 11:11 PM: Slater registered six crosses (three...",
               "typeId": "8"
@@ -5590,7 +5524,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "wqvud0qymx50vm90",
         "feesUsed": false,
@@ -5660,7 +5593,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "wqvud0qymx50vm90",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5715,6 +5647,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lcaz8xg6mx50rr81",
         "feesUsed": false,
@@ -5782,6 +5715,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "lcaz8xg6mx50rr81",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5800,7 +5734,6 @@
           "urlName": "tatsuhiro-sakamoto",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "076d4",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -5810,10 +5743,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 11:01 AM: Sakamoto had two shots (zero on goal),...",
               "typeId": "9"
@@ -5836,7 +5765,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mi540z4amx50cymg",
         "feesUsed": false,
@@ -5870,7 +5798,6 @@
           "urlName": "antonin-kinsky",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06r6s",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -5879,10 +5806,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:54 PM: Kinsky scored an own goal in Monday's...",
               "typeId": "9"
@@ -5904,7 +5827,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "mi540z4amx50cymg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -5923,7 +5845,6 @@
           "urlName": "micky-van-de-ven",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06ezb",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -5932,10 +5853,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 10, 9:06 AM: van de Ven didn't participate in...",
               "typeId": "8"
@@ -5957,6 +5874,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9wrmg33rmx4znsaz",
         "feesUsed": false,
@@ -6021,6 +5939,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "9wrmg33rmx4znsaz",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6070,7 +5989,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "c34zapszmx4pvmvh",
         "feesUsed": false,
@@ -6138,7 +6056,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "c34zapszmx4pvmvh",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6191,6 +6108,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "idau240wmx4cp9a4",
         "feesUsed": false,
@@ -6224,7 +6142,6 @@
           "urlName": "adam-smith",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "02lp5",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -6233,10 +6150,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:24 AM: Smith generated one clearance in...",
               "typeId": "9"
@@ -6258,6 +6171,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "idau240wmx4cp9a4",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6276,7 +6190,6 @@
           "urlName": "dango-ouattara",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "068lx",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -6287,12 +6200,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 6, 6:54 PM: Ouattara generated one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Dec 19, 10:17 AM: Ouattara scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -6312,7 +6221,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "45gm28dtmx4cmytg",
         "feesUsed": false,
@@ -6377,7 +6285,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "45gm28dtmx4cmytg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6430,6 +6337,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ia4q3jkymx3rwuur",
         "feesUsed": false,
@@ -6492,6 +6400,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "ia4q3jkymx3rwuur",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6525,7 +6434,7 @@
             },
             {
               "tooltip": "Dec 18, 8:45 AM: Jesus (illness) has recovered and is...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6544,7 +6453,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "a41idewemx3rf31f",
         "feesUsed": false,
@@ -6609,7 +6517,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "a41idewemx3rf31f",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6662,6 +6569,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "g02880ftmx26o181",
         "feesUsed": false,
@@ -6728,6 +6636,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "g02880ftmx26o181",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6780,7 +6689,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "t77nyw71mx34vd69",
         "feesUsed": false,
@@ -6814,7 +6722,6 @@
           "urlName": "djordje-petrovic",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06fuw",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -6823,10 +6730,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:22 AM: Petrovic made four saves and allowed...",
               "typeId": "9"
@@ -6848,7 +6751,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "t77nyw71mx34vd69",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -6900,6 +6802,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1ejmpyramx26mya1",
         "feesUsed": false,
@@ -6962,6 +6865,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "1ejmpyramx26mya1",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7014,7 +6918,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "f5yt691kmx3f9v8t",
         "feesUsed": false,
@@ -7077,7 +6980,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "f5yt691kmx3f9v8t",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7129,6 +7031,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ahrh2eflmx2tvzkr",
         "feesUsed": false,
@@ -7198,6 +7101,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "ahrh2eflmx2tvzkr",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7216,7 +7120,6 @@
           "urlName": "rodrigo-muniz-carvalho",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "061vn",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -7225,10 +7128,6 @@
           "posShortNames": "F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 1:04 AM: Muniz registered five shots (one on...",
               "typeId": "9"
@@ -7250,7 +7149,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lm6swjufmx2f3akp",
         "feesUsed": false,
@@ -7317,7 +7215,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "lm6swjufmx2f3akp",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7336,7 +7233,6 @@
           "urlName": "james-maddison",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "0414o",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -7346,12 +7242,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 10, 9:04 AM: Maddison missed Thursday's team...",
-              "typeId": "8"
+              "tooltip": "Dec 19, 2:32 PM: Maddison scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -7370,6 +7262,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "iriktme9mx26k2m7",
         "feesUsed": false,
@@ -7437,6 +7330,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "iriktme9mx26k2m7",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7455,7 +7349,6 @@
           "urlName": "ayyoub-bouaddi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_City.png",
           "scorerId": "0792s",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -7464,10 +7357,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 7:06 PM: Bouaddi recorded four shots (one on...",
               "typeId": "9"
@@ -7489,7 +7378,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4p52fog8mx2aadi0",
         "feesUsed": false,
@@ -7554,7 +7442,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "4p52fog8mx2aadi0",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7607,6 +7494,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "65t6b9esmwzd4qn3",
         "feesUsed": false,
@@ -7671,6 +7559,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "65t6b9esmwzd4qn3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7723,7 +7612,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xwsrip01mwz80i9f",
         "feesUsed": false,
@@ -7790,7 +7678,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "xwsrip01mwz80i9f",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7809,7 +7696,6 @@
           "urlName": "luca-williams-barnett",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06qq9",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -7819,16 +7705,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
               "tooltip": "Rest - Out for next game - Expected return Dec 26",
               "typeId": "30"
             },
             {
               "tooltip": "Dec 18, 9:03 AM: Williams-Barnett (fatigue) has been...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7847,6 +7729,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4uvhghn7mwz070op",
         "feesUsed": false,
@@ -7914,6 +7797,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "4uvhghn7mwz070op",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -7961,7 +7845,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "gjkw2r8rmwxxwh0b",
         "feesUsed": false,
@@ -7995,7 +7878,6 @@
           "urlName": "abdukodir-khusanov",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_City.png",
           "scorerId": "06r9w",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -8004,10 +7886,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 7:18 PM: Khusanov recorded one cross (zero...",
               "typeId": "9"
@@ -8029,7 +7907,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "gjkw2r8rmwxxwh0b",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8077,6 +7954,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "6tdorfdzmwwiq6as",
         "feesUsed": false,
@@ -8139,6 +8017,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "6tdorfdzmwwiq6as",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8190,7 +8069,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "zhwzyr1tmwsv75x2",
         "feesUsed": false,
@@ -8224,7 +8102,6 @@
           "urlName": "micky-van-de-ven",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06ezb",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -8233,10 +8110,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 10, 9:06 AM: van de Ven didn't participate in...",
               "typeId": "8"
@@ -8258,7 +8131,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "zhwzyr1tmwsv75x2",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8308,6 +8180,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lmyfmc6nmwwin19q",
         "feesUsed": false,
@@ -8375,6 +8248,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "lmyfmc6nmwwin19q",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8428,7 +8302,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "j6ca7h9kmwqnwze8",
         "feesUsed": false,
@@ -8462,7 +8335,6 @@
           "urlName": "mamadou-sangare",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "07877",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -8471,10 +8343,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 1:12 AM: Sangare generated one shot (one on...",
               "typeId": "9"
@@ -8496,7 +8364,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "j6ca7h9kmwqnwze8",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8515,7 +8382,6 @@
           "urlName": "abdukodir-khusanov",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_City.png",
           "scorerId": "06r9w",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -8524,10 +8390,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 7:18 PM: Khusanov recorded one cross (zero...",
               "typeId": "9"
@@ -8549,6 +8411,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "11gmayc2mwqc8ke5",
         "feesUsed": false,
@@ -8616,6 +8479,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "11gmayc2mwqc8ke5",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8668,7 +8532,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "y7ap8gzjmwqc88dx",
         "feesUsed": false,
@@ -8736,7 +8599,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "y7ap8gzjmwqc88dx",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8784,6 +8646,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "m0dkzyqwmworbemn",
         "feesUsed": false,
@@ -8817,7 +8680,6 @@
           "urlName": "gonzalo-garcia",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "07898",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -8825,16 +8687,6 @@
           "defaultPosId": "701",
           "posShortNames": "F",
           "team": false,
-          "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 17, 1:38 PM: Garcia has scored one goal without...",
-              "typeId": "9"
-            }
-          ],
           "rookie": false,
           "minorsEligible": false,
           "posIds": [
@@ -8851,6 +8703,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "m0dkzyqwmworbemn",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -8902,7 +8755,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "hu7xtweamwnfbptl",
         "feesUsed": false,
@@ -8965,7 +8817,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "hu7xtweamwnfbptl",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9013,6 +8864,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "u9llpmlxmwnfalil",
         "feesUsed": false,
@@ -9079,6 +8931,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "u9llpmlxmwnfalil",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9131,7 +8984,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ropkxqnnmwntjdg9",
         "feesUsed": false,
@@ -9198,7 +9050,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "ropkxqnnmwntjdg9",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9217,7 +9068,6 @@
           "urlName": "jacob-murphy",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "03am7",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -9228,12 +9078,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 15, 7:32 AM: Murphy has signed a one-year contract...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:04 PM: Murphy assisted once to go with four...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9253,6 +9099,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "2uythrdcmwnkkq72",
         "feesUsed": false,
@@ -9320,6 +9167,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "2uythrdcmwnkkq72",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9367,7 +9215,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "gqdrhkuxmwlpwfu8",
         "feesUsed": false,
@@ -9401,7 +9248,6 @@
           "urlName": "tyler-adams",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "062h7",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -9410,10 +9256,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:24 AM: Adams recorded one tackle (one won),...",
               "typeId": "9"
@@ -9435,7 +9277,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "gqdrhkuxmwlpwfu8",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9454,7 +9295,6 @@
           "urlName": "kristoffer-ajer",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "05uel",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -9464,12 +9304,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9488,6 +9324,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "hetzcixvmw9lg3ik",
         "feesUsed": false,
@@ -9550,6 +9387,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "hetzcixvmw9lg3ik",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9568,7 +9406,6 @@
           "urlName": "tyler-adams",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "062h7",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -9577,10 +9414,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:24 AM: Adams recorded one tackle (one won),...",
               "typeId": "9"
@@ -9602,7 +9435,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "vegq2io2mw9r6c2j",
         "feesUsed": false,
@@ -9667,7 +9499,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "vegq2io2mw9r6c2j",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9715,6 +9546,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "8c41zqgwmw8btj42",
         "feesUsed": false,
@@ -9779,6 +9611,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "8c41zqgwmw8btj42",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9831,7 +9664,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "blu9xp0rmw5dxacl",
         "feesUsed": false,
@@ -9899,7 +9731,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "blu9xp0rmw5dxacl",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -9947,6 +9778,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "yoaszi8lmw5c53wu",
         "feesUsed": false,
@@ -10009,6 +9841,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "yoaszi8lmw5c53wu",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10056,7 +9889,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "tujzv23mmw5c382u",
         "feesUsed": false,
@@ -10099,8 +9931,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 13, 1:21 PM: Wissa recorded no stats in Saturday's...",
-              "typeId": "9"
+              "tooltip": "Suspended",
+              "typeId": "6"
+            },
+            {
+              "tooltip": "Dec 19, 9:34 AM: Wissa played 20 minutes off the bench...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10119,7 +9955,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "tujzv23mmw5c382u",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10169,6 +10004,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "qcj3eopcmw59ppmd",
         "feesUsed": false,
@@ -10211,12 +10047,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Hip - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 17, 8:40 AM: Stach (hip) has trained with the team...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 8:54 AM: Stach (hip) is on the bench for...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10235,6 +10067,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "qcj3eopcmw59ppmd",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10253,7 +10086,6 @@
           "urlName": "antonee-robinson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "03rzp",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -10263,12 +10095,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
+              "tooltip": "Suspended",
+              "typeId": "6"
             },
             {
-              "tooltip": "Dec 13, 1:03 AM: Robinson had one shot (one on goal),...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 10:54 AM: Robinson was sent off after receiving...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10287,7 +10119,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "98vgx1jemw4zbs55",
         "feesUsed": false,
@@ -10336,7 +10167,7 @@
             },
             {
               "tooltip": "Dec 12, 11:26 AM: Lacroix (hamstring) is among the...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -10355,7 +10186,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "98vgx1jemw4zbs55",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10408,6 +10238,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1tekvw5wmw43stfp",
         "feesUsed": false,
@@ -10441,7 +10272,6 @@
           "urlName": "vitaly-janelt",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "05tre",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -10451,12 +10281,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 1:09 AM: Janelt had three crosses (one accurate)...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:33 PM: Janelt recorded two crosses (one...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10475,6 +10301,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "1tekvw5wmw43stfp",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10526,7 +10353,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mx7w022fmw43pbaw",
         "feesUsed": false,
@@ -10560,7 +10386,6 @@
           "urlName": "dango-ouattara",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "068lx",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -10571,12 +10396,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 6, 6:54 PM: Ouattara generated one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Dec 19, 10:17 AM: Ouattara scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10596,7 +10417,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "mx7w022fmw43pbaw",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10615,7 +10435,6 @@
           "urlName": "gonzalo-garcia",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "07898",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -10623,16 +10442,6 @@
           "defaultPosId": "701",
           "posShortNames": "F",
           "team": false,
-          "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 17, 1:38 PM: Garcia has scored one goal without...",
-              "typeId": "9"
-            }
-          ],
           "rookie": false,
           "minorsEligible": false,
           "posIds": [
@@ -10649,6 +10458,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "x3s5zcb4mw43g4oq",
         "feesUsed": false,
@@ -10711,6 +10521,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "x3s5zcb4mw43g4oq",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10729,7 +10540,6 @@
           "urlName": "adam-smith",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "02lp5",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -10738,10 +10548,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:24 AM: Smith generated one clearance in...",
               "typeId": "9"
@@ -10763,7 +10569,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "r0if4352mw2hkn0b",
         "feesUsed": false,
@@ -10797,7 +10602,6 @@
           "urlName": "jaidon-anthony",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "061vk",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -10808,12 +10612,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 12, 4:55 PM: Anthony scored one goal to go with six...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:59 AM: Anthony registered three shots (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10833,7 +10633,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "r0if4352mw2hkn0b",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10886,6 +10685,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "3rlyruk9mvzotezz",
         "feesUsed": false,
@@ -10953,6 +10753,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "3rlyruk9mvzotezz",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -10971,7 +10772,6 @@
           "urlName": "jack-rudoni",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "076d3",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -10980,10 +10780,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 10:59 AM: Rudoni generated three shots (zero on...",
               "typeId": "9"
@@ -11005,7 +10801,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lgami8l0mw2cs4y3",
         "feesUsed": false,
@@ -11073,7 +10868,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "lgami8l0mw2cs4y3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11121,6 +10915,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1lae0uckmvzosci1",
         "feesUsed": false,
@@ -11183,6 +10978,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "1lae0uckmvzosci1",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11237,7 +11033,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "j1dspm1qmw09x7b5",
         "feesUsed": false,
@@ -11309,7 +11104,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "j1dspm1qmw09x7b5",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11359,6 +11153,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "uwt7eyyumw25rkff",
         "feesUsed": false,
@@ -11421,6 +11216,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "uwt7eyyumw25rkff",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11439,7 +11235,6 @@
           "urlName": "dango-ouattara",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "068lx",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -11450,12 +11245,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 6, 6:54 PM: Ouattara generated one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Dec 19, 10:17 AM: Ouattara scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11475,7 +11266,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "8rbwt4obmvve1464",
         "feesUsed": false,
@@ -11538,7 +11328,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "8rbwt4obmvve1464",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11591,6 +11380,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "f8aah1cimvv75ts5",
         "feesUsed": false,
@@ -11658,6 +11448,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "f8aah1cimvv75ts5",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11676,7 +11467,6 @@
           "urlName": "djordje-petrovic",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06fuw",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -11685,10 +11475,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:22 AM: Petrovic made four saves and allowed...",
               "typeId": "9"
@@ -11710,7 +11496,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "fqelot9tmvttz0sg",
         "feesUsed": false,
@@ -11744,7 +11529,6 @@
           "urlName": "lukas-hornicek",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "0788g",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -11754,12 +11538,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 1:18 PM: Hornicek had two saves and allowed zero...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:19 PM: Hornicek registered two saves and...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11778,7 +11558,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "fqelot9tmvttz0sg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11797,7 +11576,6 @@
           "urlName": "vitaly-janelt",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "05tre",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -11807,12 +11585,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 1:09 AM: Janelt had three crosses (one accurate)...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:33 PM: Janelt recorded two crosses (one...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11831,6 +11605,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "06wey7w7mvttgblo",
         "feesUsed": false,
@@ -11893,6 +11668,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "06wey7w7mvttgblo",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -11945,7 +11721,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "fz14l4zvmvttfd7g",
         "feesUsed": false,
@@ -11994,7 +11769,7 @@
             },
             {
               "tooltip": "Dec 18, 9:23 AM: Sarr (groin) has resumed running but...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12014,7 +11789,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "fz14l4zvmvttfd7g",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12047,7 +11821,7 @@
             },
             {
               "tooltip": "Dec 18, 9:22 AM: Lindelof (hamstring) has been ruled out...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12066,6 +11840,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "d0a8qh5tmvtd9to3",
         "feesUsed": false,
@@ -12132,6 +11907,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "d0a8qh5tmvtd9to3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12150,7 +11926,6 @@
           "urlName": "antonin-kinsky",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06r6s",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -12159,10 +11934,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:54 PM: Kinsky scored an own goal in Monday's...",
               "typeId": "9"
@@ -12184,7 +11955,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "0cneji21mvtc77xe",
         "feesUsed": false,
@@ -12218,7 +11988,6 @@
           "urlName": "david-affengruber",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "0794f",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -12227,10 +11996,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 1:01 AM: Affengruber generated one shot (one on...",
               "typeId": "9"
@@ -12252,7 +12017,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "0cneji21mvtc77xe",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12271,7 +12035,6 @@
           "urlName": "antonio-joao-pereira-de-albuquerque-tavares-da-silva",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "0787y",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -12280,10 +12043,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:23 AM: Silva generated two shots (zero on...",
               "typeId": "9"
@@ -12305,6 +12064,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "zrud5pszmvsm78sz",
         "feesUsed": false,
@@ -12369,6 +12129,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "zrud5pszmvsm78sz",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12416,7 +12177,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "n3deh10tmvqufu32",
         "feesUsed": false,
@@ -12450,7 +12210,6 @@
           "urlName": "james-maddison",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "0414o",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -12460,12 +12219,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 10, 9:04 AM: Maddison missed Thursday's team...",
-              "typeId": "8"
+              "tooltip": "Dec 19, 2:32 PM: Maddison scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -12484,7 +12239,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "n3deh10tmvqufu32",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12537,6 +12291,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9n2poti8mvr4yn4o",
         "feesUsed": false,
@@ -12601,6 +12356,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "9n2poti8mvr4yn4o",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12655,7 +12411,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "w407exvimvru4jya",
         "feesUsed": false,
@@ -12725,7 +12480,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "w407exvimvru4jya",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12744,7 +12498,6 @@
           "urlName": "andrew-robertson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "03gu5",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -12753,10 +12506,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 7, 11:02 AM: Robertson assisted once to go with six...",
               "typeId": "8"
@@ -12778,6 +12527,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "b86xcv0xmvoxd9po",
         "feesUsed": false,
@@ -12845,6 +12595,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "b86xcv0xmvoxd9po",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -12863,7 +12614,6 @@
           "urlName": "alex-scott",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06f8y",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -12873,12 +12623,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
+              "tooltip": "Head - Out for next game - Expected return Dec 26",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 16, 6:07 PM: Scott (undisclosed) was named among the...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:23 AM: Scott was forced off with a head injury...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -12897,7 +12647,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "p21og71nmvqu4afc",
         "feesUsed": false,
@@ -12960,7 +12709,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "p21og71nmvqu4afc",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13008,6 +12756,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "w5o3xdoomvo7qh0r",
         "feesUsed": false,
@@ -13041,7 +12790,6 @@
           "urlName": "kristoffer-ajer",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "05uel",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -13051,12 +12799,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13075,6 +12819,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "w5o3xdoomvo7qh0r",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13122,7 +12867,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "11rhm7ikmvrqzfsl",
         "feesUsed": false,
@@ -13156,7 +12900,6 @@
           "urlName": "jack-rudoni",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "076d3",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -13165,10 +12908,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 10:59 AM: Rudoni generated three shots (zero on...",
               "typeId": "9"
@@ -13190,7 +12929,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "11rhm7ikmvrqzfsl",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13243,6 +12981,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "m1z8raq8mvr3d7mi",
         "feesUsed": false,
@@ -13276,7 +13015,6 @@
           "urlName": "antonee-robinson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "03rzp",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -13286,12 +13024,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
+              "tooltip": "Suspended",
+              "typeId": "6"
             },
             {
-              "tooltip": "Dec 13, 1:03 AM: Robinson had one shot (one on goal),...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 10:54 AM: Robinson was sent off after receiving...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -13310,6 +13048,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "m1z8raq8mvr3d7mi",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13359,7 +13098,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1tm80lfdmvmq90ix",
         "feesUsed": false,
@@ -13427,7 +13165,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "1tm80lfdmvmq90ix",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13475,6 +13212,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lhg4i2jmmvqu5ch3",
         "feesUsed": false,
@@ -13508,7 +13246,6 @@
           "urlName": "gonzalo-garcia",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "07898",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -13516,16 +13253,6 @@
           "defaultPosId": "701",
           "posShortNames": "F",
           "team": false,
-          "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 17, 1:38 PM: Garcia has scored one goal without...",
-              "typeId": "9"
-            }
-          ],
           "rookie": false,
           "minorsEligible": false,
           "posIds": [
@@ -13542,6 +13269,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "lhg4i2jmmvqu5ch3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13594,7 +13322,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "gonm9u3hmvo7q7l2",
         "feesUsed": false,
@@ -13628,7 +13355,6 @@
           "urlName": "bobby-thomas",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "05l2z",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -13637,10 +13363,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 11:05 AM: Thomas registered one cross (zero...",
               "typeId": "9"
@@ -13662,7 +13384,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "gonm9u3hmvo7q7l2",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13681,7 +13402,6 @@
           "urlName": "micky-van-de-ven",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06ezb",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -13690,10 +13410,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 10, 9:06 AM: van de Ven didn't participate in...",
               "typeId": "8"
@@ -13715,6 +13431,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "8j2s5f2hmvocexkm",
         "feesUsed": false,
@@ -13782,6 +13499,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "8j2s5f2hmvocexkm",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13800,7 +13518,6 @@
           "urlName": "lukas-hornicek",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "0788g",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -13810,12 +13527,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 1:18 PM: Hornicek had two saves and allowed zero...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:19 PM: Hornicek registered two saves and...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -13834,7 +13547,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ifyhr3vgmvl9fb94",
         "feesUsed": false,
@@ -13868,7 +13580,6 @@
           "urlName": "bernd-leno",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "04qor",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -13877,10 +13588,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 12:56 AM: Leno registered two saves and allowed...",
               "typeId": "9"
@@ -13902,7 +13609,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "ifyhr3vgmvl9fb94",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -13952,6 +13658,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "fh4ybmk5mvl8jc91",
         "feesUsed": false,
@@ -14021,6 +13728,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "fh4ybmk5mvl8jc91",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14073,7 +13781,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "s5cr5nybmvl69ls0",
         "feesUsed": false,
@@ -14141,7 +13848,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "s5cr5nybmvl69ls0",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14160,7 +13866,6 @@
           "urlName": "jack-rudoni",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "076d3",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -14169,10 +13874,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 10:59 AM: Rudoni generated three shots (zero on...",
               "typeId": "9"
@@ -14194,6 +13895,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "mc1athqpmvl3qay0",
         "feesUsed": false,
@@ -14258,6 +13960,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "mc1athqpmvl3qay0",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14276,7 +13979,6 @@
           "urlName": "justin-kluivert",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06clt",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -14285,10 +13987,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:22 AM: Kluivert assisted once to go with one...",
               "typeId": "9"
@@ -14310,7 +14008,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "0kll8gqhmvk1p6vt",
         "feesUsed": false,
@@ -14378,7 +14075,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "0kll8gqhmvk1p6vt",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14426,6 +14122,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "2a627yh4mvjz7lv7",
         "feesUsed": false,
@@ -14493,6 +14190,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "2a627yh4mvjz7lv7",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14511,7 +14209,6 @@
           "urlName": "antonee-robinson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "03rzp",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -14521,12 +14218,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
+              "tooltip": "Suspended",
+              "typeId": "6"
             },
             {
-              "tooltip": "Dec 13, 1:03 AM: Robinson had one shot (one on goal),...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 10:54 AM: Robinson was sent off after receiving...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14545,7 +14242,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "w1wnbl03mvjsnx3j",
         "feesUsed": false,
@@ -14613,7 +14309,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "w1wnbl03mvjsnx3j",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14661,6 +14356,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ku6i1zfimvitbn4d",
         "feesUsed": false,
@@ -14694,7 +14390,6 @@
           "urlName": "alex-scott",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06f8y",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -14704,12 +14399,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
+              "tooltip": "Head - Out for next game - Expected return Dec 26",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 16, 6:07 PM: Scott (undisclosed) was named among the...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:23 AM: Scott was forced off with a head injury...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14728,6 +14423,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "ku6i1zfimvitbn4d",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14746,7 +14442,6 @@
           "urlName": "jan-paul-van-hecke",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "05oh0",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -14755,10 +14450,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 17, 6:20 AM: van Hecke (illness) was spotted back in...",
               "typeId": "9"
@@ -14780,7 +14471,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1uvt7g5mmvifnjv0",
         "feesUsed": false,
@@ -14848,7 +14538,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "1uvt7g5mmvifnjv0",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14903,6 +14592,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "pyroycssmvihv9be",
         "feesUsed": false,
@@ -14965,6 +14655,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "pyroycssmvihv9be",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -14983,7 +14674,6 @@
           "urlName": "james-maddison",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "0414o",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -14993,12 +14683,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 10, 9:04 AM: Maddison missed Thursday's team...",
-              "typeId": "8"
+              "tooltip": "Dec 19, 2:32 PM: Maddison scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -15017,7 +14703,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "a98euprtmvihob97",
         "feesUsed": false,
@@ -15080,7 +14765,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "a98euprtmvihob97",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -15099,7 +14783,6 @@
           "urlName": "alex-scott",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06f8y",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -15109,12 +14792,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
+              "tooltip": "Head - Out for next game - Expected return Dec 26",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 16, 6:07 PM: Scott (undisclosed) was named among the...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:23 AM: Scott was forced off with a head injury...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -15133,6 +14816,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "it70ykm1mvi13ol7",
         "feesUsed": false,
@@ -15166,7 +14850,6 @@
           "urlName": "jan-paul-van-hecke",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "05oh0",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -15175,10 +14858,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 17, 6:20 AM: van Hecke (illness) was spotted back in...",
               "typeId": "9"
@@ -15200,6 +14879,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "it70ykm1mvi13ol7",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -15218,7 +14898,6 @@
           "urlName": "pedro-porro",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "05n07",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -15227,10 +14906,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 15, 5:41 PM: Porro registered three shots (one on...",
               "typeId": "9"
@@ -15252,7 +14927,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "o7nw7we1mvgg3w4r",
         "feesUsed": false,
@@ -15286,7 +14960,6 @@
           "urlName": "antonio-joao-pereira-de-albuquerque-tavares-da-silva",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "0787y",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -15295,10 +14968,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:23 AM: Silva generated two shots (zero on...",
               "typeId": "9"
@@ -15320,7 +14989,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "o7nw7we1mvgg3w4r",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -15373,6 +15041,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "afhqpx2mmvcl3nj3",
         "feesUsed": false,
@@ -15439,6 +15108,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "afhqpx2mmvcl3nj3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -15488,7 +15158,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "nhgtw4yfmvebe4gf",
         "feesUsed": false,
@@ -15522,7 +15191,6 @@
           "urlName": "matias-fernandez-pardo",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "07942",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -15532,12 +15200,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 12, 5:08 PM: Fernandez-Pardo scored two goals to go...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:44 AM: Fernandez-Pardo scored one goal to go...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -15556,7 +15220,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "nhgtw4yfmvebe4gf",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -15575,7 +15238,6 @@
           "urlName": "konstantinos-tzolakis",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Hull_City_3.png",
           "scorerId": "078az",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -15584,10 +15246,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 15, 5:48 PM: Tzolakis made five saves and secured a...",
               "typeId": "9"
@@ -15609,6 +15267,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9pd803upmvdw285v",
         "feesUsed": false,
@@ -15676,6 +15335,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "9pd803upmvdw285v",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -15723,7 +15383,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "vbgm9yt8mvgfxvb8",
         "feesUsed": false,
@@ -15786,7 +15445,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "vbgm9yt8mvgfxvb8",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -15805,7 +15463,6 @@
           "urlName": "sandro-tonali",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06cms",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -15815,15 +15472,7 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Undisclosed - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 18, 9:01 AM: Tonali (undisclosed) is available for...",
+              "tooltip": "Dec 19, 11:19 AM: Tonali (undisclosed) is in the starting...",
               "typeId": "14"
             }
           ],
@@ -15843,6 +15492,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "0iagsg2xmvfrnv1f",
         "feesUsed": false,
@@ -15910,6 +15560,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "0iagsg2xmvfrnv1f",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -15962,7 +15613,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rja9bikdmvh3v4ll",
         "feesUsed": false,
@@ -15996,7 +15646,6 @@
           "urlName": "antonin-kinsky",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06r6s",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -16005,10 +15654,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:54 PM: Kinsky scored an own goal in Monday's...",
               "typeId": "9"
@@ -16030,7 +15675,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "rja9bikdmvh3v4ll",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -16080,6 +15724,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9n7lnmr4mve2d4j3",
         "feesUsed": false,
@@ -16142,6 +15787,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "9n7lnmr4mve2d4j3",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -16194,7 +15840,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xrmp74z9mvcl24ej",
         "feesUsed": false,
@@ -16261,7 +15906,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "xrmp74z9mvcl24ej",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -16314,6 +15958,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "6bsgny3dmvbiin2y",
         "feesUsed": false,
@@ -16347,7 +15992,6 @@
           "urlName": "harry-wilson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "03rxs",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -16357,10 +16001,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 11:24 AM: Wilson registered three shots (zero on...",
               "typeId": "9"
@@ -16383,6 +16023,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "6bsgny3dmvbiin2y",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -16401,7 +16042,6 @@
           "urlName": "bobby-thomas",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Coventry_City.png",
           "scorerId": "05l2z",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -16410,10 +16050,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 11:05 AM: Thomas registered one cross (zero...",
               "typeId": "9"
@@ -16435,7 +16071,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ct6qif0gmvbg0udi",
         "feesUsed": false,
@@ -16503,7 +16138,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "ct6qif0gmvbg0udi",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -16556,6 +16190,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "8mmuth9lmvbfwj3r",
         "feesUsed": false,
@@ -16589,7 +16224,6 @@
           "urlName": "sandro-tonali",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06cms",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -16599,15 +16233,7 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Undisclosed - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 18, 9:01 AM: Tonali (undisclosed) is available for...",
+              "tooltip": "Dec 19, 11:19 AM: Tonali (undisclosed) is in the starting...",
               "typeId": "14"
             }
           ],
@@ -16627,6 +16253,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "8mmuth9lmvbfwj3r",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -16678,7 +16305,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "k4xegzd2mvbf7pvs",
         "feesUsed": false,
@@ -16712,7 +16338,6 @@
           "urlName": "dango-ouattara",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "068lx",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -16723,12 +16348,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 6, 6:54 PM: Ouattara generated one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Dec 19, 10:17 AM: Ouattara scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -16748,7 +16369,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "k4xegzd2mvbf7pvs",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -16767,7 +16387,6 @@
           "urlName": "dango-ouattara",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "068lx",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -16778,12 +16397,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 6, 6:54 PM: Ouattara generated one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Dec 19, 10:17 AM: Ouattara scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -16803,6 +16418,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "tv071d9emvbevf47",
         "feesUsed": false,
@@ -16865,6 +16481,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "tv071d9emvbevf47",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -16916,7 +16533,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5wkr7zq1mvbese9v",
         "feesUsed": false,
@@ -16950,7 +16566,6 @@
           "urlName": "omar-khaled-mohamed-abd-elsala-marmoush",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06rf9",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -16959,10 +16574,6 @@
           "posShortNames": "F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 3, 6:51 PM: Marmoush delivered one assist to go...",
               "typeId": "8"
@@ -16984,7 +16595,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "5wkr7zq1mvbese9v",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -17003,7 +16613,6 @@
           "urlName": "mamadou-sangare",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "07877",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -17012,10 +16621,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 1:12 AM: Sangare generated one shot (one on...",
               "typeId": "9"
@@ -17037,6 +16642,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "khj8xqrhmv9rgw5v",
         "feesUsed": false,
@@ -17103,6 +16709,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "khj8xqrhmv9rgw5v",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -17155,7 +16762,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "q8d93x4jmvaxy6q2",
         "feesUsed": false,
@@ -17220,7 +16826,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "q8d93x4jmvaxy6q2",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -17270,6 +16875,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4sje1rofmvaxb2pj",
         "feesUsed": false,
@@ -17334,6 +16940,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "4sje1rofmvaxb2pj",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -17352,7 +16959,6 @@
           "urlName": "semi-ajayi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Hull_City_3.png",
           "scorerId": "03ksl",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -17361,10 +16967,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 15, 5:55 PM: Ajayi registered one cross (zero...",
               "typeId": "9"
@@ -17386,7 +16988,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "m3w26fntmvau2ok1",
         "feesUsed": false,
@@ -17453,7 +17054,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "m3w26fntmvau2ok1",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -17472,7 +17072,6 @@
           "urlName": "harry-wilson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "03rxs",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -17482,10 +17081,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 11:24 AM: Wilson registered three shots (zero on...",
               "typeId": "9"
@@ -17508,6 +17103,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "19ahr1kzmva0ydb9",
         "feesUsed": false,
@@ -17577,6 +17173,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "19ahr1kzmva0ydb9",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -17624,7 +17221,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "xgwjt9g7mv9ug86j",
         "feesUsed": false,
@@ -17692,7 +17288,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "xgwjt9g7mv9ug86j",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -17711,7 +17306,6 @@
           "urlName": "kristoffer-ajer",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "05uel",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -17721,12 +17315,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17745,6 +17335,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "6vcln2eamv9uft2t",
         "feesUsed": false,
@@ -17787,8 +17378,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 13, 1:21 PM: Botman recorded no stats in Saturday's...",
-              "typeId": "9"
+              "tooltip": "Back - Late fitness test (Game-time decision) - Expected return Dec 26",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 19, 11:08 AM: Botman (back) only suffered a knock and...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -17807,6 +17402,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "6vcln2eamv9uft2t",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -17854,7 +17450,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "h970brermv9uf55a",
         "feesUsed": false,
@@ -17888,7 +17483,6 @@
           "urlName": "malick-thiaw",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "0700p",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -17898,12 +17492,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 1:20 PM: Thiaw recorded one cross (one accurate)...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:29 PM: Thiaw recorded one cross (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -17922,7 +17512,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "h970brermv9uf55a",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -17941,7 +17530,6 @@
           "urlName": "antonin-kinsky",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06r6s",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -17950,10 +17538,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:54 PM: Kinsky scored an own goal in Monday's...",
               "typeId": "9"
@@ -17975,6 +17559,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "l0qbmie6mv9rbci9",
         "feesUsed": false,
@@ -18042,6 +17627,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "l0qbmie6mv9rbci9",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -18094,7 +17680,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "ny3lfbc3mv8jrmw2",
         "feesUsed": false,
@@ -18163,7 +17748,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "ny3lfbc3mv8jrmw2",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -18182,7 +17766,6 @@
           "urlName": "antonio-joao-pereira-de-albuquerque-tavares-da-silva",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "0787y",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -18191,10 +17774,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:23 AM: Silva generated two shots (zero on...",
               "typeId": "9"
@@ -18216,6 +17795,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5j5857rymv8i73xn",
         "feesUsed": false,
@@ -18249,7 +17829,6 @@
           "urlName": "mamadou-sangare",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "07877",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -18258,10 +17837,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 1:12 AM: Sangare generated one shot (one on...",
               "typeId": "9"
@@ -18283,6 +17858,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "5j5857rymv8i73xn",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -18301,7 +17877,6 @@
           "urlName": "bernd-leno",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "04qor",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -18310,10 +17885,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 12:56 AM: Leno registered two saves and allowed...",
               "typeId": "9"
@@ -18335,7 +17906,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rhl57auymv6i1b4y",
         "feesUsed": false,
@@ -18403,7 +17973,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "rhl57auymv6i1b4y",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -18456,6 +18025,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "o6q1xwplmv735129",
         "feesUsed": false,
@@ -18523,6 +18093,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "o6q1xwplmv735129",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -18541,7 +18112,6 @@
           "urlName": "jan-paul-van-hecke",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "05oh0",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -18550,10 +18120,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 17, 6:20 AM: van Hecke (illness) was spotted back in...",
               "typeId": "9"
@@ -18575,7 +18141,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "c0g0uqd5mv6i0lsv",
         "feesUsed": false,
@@ -18643,7 +18208,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "c0g0uqd5mv6i0lsv",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -18691,6 +18255,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "bb8wop7dmv40h9x2",
         "feesUsed": false,
@@ -18755,6 +18320,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "bb8wop7dmv40h9x2",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -18802,7 +18368,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "d246685wmv6hcxl6",
         "feesUsed": false,
@@ -18870,7 +18435,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "d246685wmv6hcxl6",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -18889,7 +18453,6 @@
           "urlName": "gabriel-gudmundsson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "06yb7",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -18899,16 +18462,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Undisclosed - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 17, 9:09 AM: Gudmundsson (knock) is expected to be...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 8:53 AM: Gudmundsson (knock) is in the starting...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -18927,6 +18482,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lcsq4v2imv5kgbzb",
         "feesUsed": false,
@@ -18960,7 +18516,6 @@
           "urlName": "calvin-bassey",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "0554g",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -18970,12 +18525,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
               "tooltip": "Dec 12, 12:10 PM: Bassey served his one-match suspension...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -18994,6 +18545,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "lcsq4v2imv5kgbzb",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -19012,7 +18564,6 @@
           "urlName": "dominic-solanke",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "03fgo",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -19021,10 +18572,6 @@
           "posShortNames": "F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 10, 9:36 AM: Solanke has struggled with injuries and...",
               "typeId": "8"
@@ -19046,7 +18593,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "9j6eci7kmv3ln7jw",
         "feesUsed": false,
@@ -19080,7 +18626,6 @@
           "urlName": "antonee-robinson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "03rzp",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -19090,12 +18635,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
+              "tooltip": "Suspended",
+              "typeId": "6"
             },
             {
-              "tooltip": "Dec 13, 1:03 AM: Robinson had one shot (one on goal),...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 10:54 AM: Robinson was sent off after receiving...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -19114,7 +18659,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "9j6eci7kmv3ln7jw",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -19133,7 +18677,6 @@
           "urlName": "jeremy-doku",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_City.png",
           "scorerId": "06fup",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -19143,10 +18686,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 7:04 PM: Doku assisted once to go with two...",
               "typeId": "9"
@@ -19169,6 +18708,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "k1rbotgomv8atdaa",
         "feesUsed": false,
@@ -19202,7 +18742,6 @@
           "urlName": "vitaly-janelt",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "05tre",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -19212,12 +18751,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 1:09 AM: Janelt had three crosses (one accurate)...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:33 PM: Janelt recorded two crosses (one...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -19236,6 +18771,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "k1rbotgomv8atdaa",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -19263,8 +18799,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 13, 1:21 PM: Botman recorded no stats in Saturday's...",
-              "typeId": "9"
+              "tooltip": "Back - Late fitness test (Game-time decision) - Expected return Dec 26",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 19, 11:08 AM: Botman (back) only suffered a knock and...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -19283,7 +18823,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "amos0diemv5pxzeo",
         "feesUsed": false,
@@ -19331,7 +18870,7 @@
             },
             {
               "tooltip": "Dec 18, 9:24 AM: Ruggeri (hamstring) is training...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -19350,7 +18889,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "amos0diemv5pxzeo",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -19369,7 +18907,6 @@
           "urlName": "david-affengruber",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
           "scorerId": "0794f",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -19378,10 +18915,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 1:01 AM: Affengruber generated one shot (one on...",
               "typeId": "9"
@@ -19403,6 +18936,7 @@
           "content": "Executed"
         },
         "claimType": "WW",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "czgyob4gmv2jxbq4",
         "feesUsed": false,
@@ -19465,6 +18999,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "czgyob4gmv2jxbq4",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -19483,7 +19018,6 @@
           "urlName": "james-justin",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "0521z",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -19493,16 +19027,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Undisclosed - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 17, 9:10 AM: Justin (knock) is dealing with a minor...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 8:53 AM: Justin (knock) is in the starting XI...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -19521,7 +19047,6 @@
           "content": "Executed"
         },
         "claimType": "WW",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "adm4nw0cmv4cdmcg",
         "feesUsed": false,
@@ -19589,7 +19114,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "adm4nw0cmv4cdmcg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -19637,6 +19161,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "txcbu2lvmv28txh7",
         "feesUsed": false,
@@ -19704,6 +19229,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "txcbu2lvmv28txh7",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -19758,7 +19284,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "b9e5vpfmmv28sk54",
         "feesUsed": false,
@@ -19821,7 +19346,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "b9e5vpfmmv28sk54",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -19874,6 +19398,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "4wd5tsbfmv26injp",
         "feesUsed": false,
@@ -19941,6 +19466,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "4wd5tsbfmv26injp",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -19993,7 +19519,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "lv5yjne8mv23zlgv",
         "feesUsed": false,
@@ -20027,7 +19552,6 @@
           "urlName": "alex-scott",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06f8y",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -20037,12 +19561,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
+              "tooltip": "Head - Out for next game - Expected return Dec 26",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 16, 6:07 PM: Scott (undisclosed) was named among the...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:23 AM: Scott was forced off with a head injury...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -20061,7 +19585,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "lv5yjne8mv23zlgv",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -20080,7 +19603,6 @@
           "urlName": "malick-thiaw",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "0700p",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -20090,12 +19612,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 1:20 PM: Thiaw recorded one cross (one accurate)...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:29 PM: Thiaw recorded one cross (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -20114,6 +19632,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "l2uv5gq8mv1e1qig",
         "feesUsed": false,
@@ -20181,6 +19700,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "l2uv5gq8mv1e1qig",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -20199,7 +19719,6 @@
           "urlName": "omar-khaled-mohamed-abd-elsala-marmoush",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06rf9",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -20208,10 +19727,6 @@
           "posShortNames": "F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 3, 6:51 PM: Marmoush delivered one assist to go...",
               "typeId": "8"
@@ -20233,7 +19748,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "imp4lvqzmv1dvndb",
         "feesUsed": false,
@@ -20301,7 +19815,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "imp4lvqzmv1dvndb",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -20354,6 +19867,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "duwsewq6mv1bpcct",
         "feesUsed": false,
@@ -20387,7 +19901,6 @@
           "urlName": "james-justin",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
           "scorerId": "0521z",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -20397,16 +19910,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Undisclosed - Late fitness test (Game-time decision) - Expected return Dec 19",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 17, 9:10 AM: Justin (knock) is dealing with a minor...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 8:53 AM: Justin (knock) is in the starting XI...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -20425,6 +19930,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "duwsewq6mv1bpcct",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -20478,7 +19984,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1u8uac2lmv14pwax",
         "feesUsed": false,
@@ -20512,7 +20017,6 @@
           "urlName": "justin-kluivert",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06clt",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -20521,10 +20025,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:22 AM: Kluivert assisted once to go with one...",
               "typeId": "9"
@@ -20546,7 +20046,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "1u8uac2lmv14pwax",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -20565,7 +20064,6 @@
           "urlName": "mamadou-sangare",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "07877",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -20574,10 +20072,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 1:12 AM: Sangare generated one shot (one on...",
               "typeId": "9"
@@ -20599,6 +20093,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "1i1qusgdmv047usg",
         "feesUsed": false,
@@ -20661,6 +20156,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "1i1qusgdmv047usg",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -20693,7 +20189,7 @@
             },
             {
               "tooltip": "Dec 18, 9:24 AM: Ruggeri (hamstring) is training...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20712,7 +20208,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "5sgkobkamuykiclt",
         "feesUsed": false,
@@ -20746,7 +20241,6 @@
           "urlName": "pedro-porro",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "05n07",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -20755,10 +20249,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 15, 5:41 PM: Porro registered three shots (one on...",
               "typeId": "9"
@@ -20780,7 +20270,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "5sgkobkamuykiclt",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -20830,6 +20319,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "vsb6aesmmuykhrxy",
         "feesUsed": false,
@@ -20863,7 +20353,6 @@
           "urlName": "jeremy-doku",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_City.png",
           "scorerId": "06fup",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -20873,10 +20362,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 7:04 PM: Doku assisted once to go with two...",
               "typeId": "9"
@@ -20899,6 +20384,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "vsb6aesmmuykhrxy",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -20951,7 +20437,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "f2xv4fu8muykgqgj",
         "feesUsed": false,
@@ -21014,7 +20499,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "f2xv4fu8muykgqgj",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -21033,7 +20517,6 @@
           "urlName": "jaidon-anthony",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brentford.png",
           "scorerId": "061vk",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -21044,12 +20527,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 12, 4:55 PM: Anthony scored one goal to go with six...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 11:59 AM: Anthony registered three shots (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -21069,6 +20548,7 @@
           "content": "Executed"
         },
         "claimType": "FA",
+        "disabled": true,
         "numInGroup": 2,
         "txSetId": "rgdjun8qmuyiai32",
         "feesUsed": false,
@@ -21116,7 +20596,7 @@
             },
             {
               "tooltip": "Dec 18, 8:47 AM: Wood has suffered a hamstring injury...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -21135,6 +20615,7 @@
           "content": "Executed"
         },
         "claimType": "",
+        "disabled": true,
         "txSetId": "rgdjun8qmuyiai32",
         "feesUsed": false,
         "transactionCode": "DROP",
@@ -21187,7 +20668,6 @@
           "content": "Executed"
         },
         "claimType": "FA",
-        "disabled": true,
         "numInGroup": 2,
         "txSetId": "w4p75wlpmuyhytci",
         "feesUsed": false,
@@ -21250,7 +20730,6 @@
           "content": "Executed"
         },
         "claimType": "",
-        "disabled": true,
         "txSetId": "w4p75wlpmuyhytci",
         "feesUsed": false,
         "transactionCode": "DROP",

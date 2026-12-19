@@ -247,7 +247,6 @@
           "urlName": "gianluigi-donnarumma",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_City.png",
           "scorerId": "070hs",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -256,10 +255,6 @@
           "posShortNames": "G",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 13, 6:59 PM: Donnarumma registered no saves and...",
               "typeId": "9"
@@ -317,7 +312,6 @@
           "urlName": "lukas-hornicek",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
           "scorerId": "0788g",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -327,12 +321,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 1:18 PM: Hornicek had two saves and allowed zero...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 12:19 PM: Hornicek registered two saves and...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -590,8 +580,8 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 17, 7:54 AM: Ballard (hamstring) will resume...",
-              "typeId": "9"
+              "tooltip": "Dec 19, 6:03 AM: Ballard (hamstring) was spotted...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
