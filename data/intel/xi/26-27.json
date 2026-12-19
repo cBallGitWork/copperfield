@@ -2,7 +2,7 @@
   "manifest": {
     "season": "26-27",
     "gameweek": 16,
-    "exportedAt": "2026-12-19T17:51:36.432Z",
+    "exportedAt": "2026-12-19T22:31:00.869Z",
     "rows": 20,
     "sources": [
       {
@@ -11,7 +11,7 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-19T17:51:36.432Z",
+  "fetchedAt": "2026-12-19T22:31:00.869Z",
   "source": "rotowire",
   "clubs": {
     "BRE": {
@@ -466,6 +466,10 @@
           "status": "OUT"
         },
         {
+          "code": 463210,
+          "status": "OUT"
+        },
+        {
           "code": 477555,
           "status": "OUT"
         },
@@ -690,6 +694,10 @@
       ],
       "lineup": "confirmed",
       "absent": [
+        {
+          "code": 445087,
+          "status": "OUT"
+        },
         {
           "code": 492777,
           "status": "OUT"
