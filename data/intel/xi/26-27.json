@@ -2,7 +2,7 @@
   "manifest": {
     "season": "26-27",
     "gameweek": 16,
-    "exportedAt": "2026-12-18T23:01:52.024Z",
+    "exportedAt": "2026-12-19T13:31:57.120Z",
     "rows": 20,
     "sources": [
       {
@@ -11,7 +11,7 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-18T23:01:52.024Z",
+  "fetchedAt": "2026-12-19T13:31:57.120Z",
   "source": "rotowire",
   "clubs": {
     "BRE": {
@@ -26,51 +26,55 @@
       "starters": [
         {
           "code": 200720,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 607464,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 191866,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 444765,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 249231,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 204580,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 513545,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 533463,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 440089,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 444180,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 502500,
-          "prob": 0.9
+          "prob": 1
         }
       ],
-      "lineup": "predicted",
+      "lineup": "confirmed",
       "absent": [
+        {
+          "code": 200720,
+          "status": "OUT"
+        },
         {
           "code": 432830,
           "status": "OUT"
@@ -109,50 +113,50 @@
       "starters": [
         {
           "code": 470551,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 547719,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 465642,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 78916,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 487838,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 465694,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 232653,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 114243,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 180974,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 201666,
-          "prob": 0.9
+          "prob": 1
         },
         {
           "code": 613221,
-          "prob": 0.9
+          "prob": 1
         }
       ],
-      "lineup": "predicted",
+      "lineup": "confirmed",
       "absent": [
         {
           "code": 554578,
@@ -1177,12 +1181,12 @@
           "status": "QUES"
         },
         {
-          "code": 83299,
+          "code": 608181,
           "status": "QUES"
         },
         {
-          "code": 608181,
-          "status": "QUES"
+          "code": 83299,
+          "status": "OUT"
         },
         {
           "code": 487117,
