@@ -2,12 +2,12 @@
  "manifest": {
   "season": "26-27",
   "gameweek": null,
-  "exportedAt": "2026-12-15T14:00:40.268Z",
-  "rows": 123,
+  "exportedAt": "2026-12-22T08:29:04.727Z",
+  "rows": 129,
   "sources": [
    {
     "path": "data/match_logs/team_match_log/season=26-27/team_match_log.parquet",
-    "mtime": "2026-12-15T13:22:34.322Z"
+    "mtime": "2026-12-18T12:30:42.935Z"
    }
   ]
  },
@@ -574,6 +574,15 @@
      "for": 3,
      "against": 1
     }
+   },
+   {
+    "competition": "efl_cup",
+    "kickoff": "2026-12-17T20:00:00Z",
+    "home": false,
+    "neutral": false,
+    "opponentCode": null,
+    "opponentName": "Fleetwood Town",
+    "score": null
    }
   ],
   "14": [
@@ -670,6 +679,18 @@
     "opponentName": "FC Porto",
     "score": {
      "for": 1,
+     "against": 2
+    }
+   },
+   {
+    "competition": "efl_cup",
+    "kickoff": "2026-12-16T20:00:00Z",
+    "home": true,
+    "neutral": false,
+    "opponentCode": 91,
+    "opponentName": "AFC Bournemouth",
+    "score": {
+     "for": 4,
      "against": 2
     }
    },
@@ -810,7 +831,22 @@
     "neutral": false,
     "opponentCode": null,
     "opponentName": "Jagiellonia Białystok",
-    "score": null
+    "score": {
+     "for": 2,
+     "against": 2
+    }
+   },
+   {
+    "competition": "efl_cup",
+    "kickoff": "2026-12-16T19:30:00Z",
+    "home": true,
+    "neutral": false,
+    "opponentCode": 56,
+    "opponentName": "Sunderland",
+    "score": {
+     "for": 1,
+     "against": 0
+    }
    },
    {
     "competition": "europa_league",
@@ -1110,6 +1146,18 @@
     }
    },
    {
+    "competition": "efl_cup",
+    "kickoff": "2026-12-15T20:00:00Z",
+    "home": true,
+    "neutral": false,
+    "opponentCode": null,
+    "opponentName": null,
+    "score": {
+     "for": 5,
+     "against": 0
+    }
+   },
+   {
     "competition": "champions_league",
     "kickoff": "2027-01-20T20:00:00Z",
     "home": false,
@@ -1276,6 +1324,18 @@
     }
    },
    {
+    "competition": "efl_cup",
+    "kickoff": "2026-12-16T19:30:00Z",
+    "home": false,
+    "neutral": false,
+    "opponentCode": 31,
+    "opponentName": "Crystal Palace",
+    "score": {
+     "for": 0,
+     "against": 1
+    }
+   },
+   {
     "competition": "europa_league",
     "kickoff": "2027-01-21T20:00:00Z",
     "home": false,
@@ -1415,6 +1475,18 @@
     "score": {
      "for": 2,
      "against": 3
+    }
+   },
+   {
+    "competition": "efl_cup",
+    "kickoff": "2026-12-16T20:00:00Z",
+    "home": false,
+    "neutral": false,
+    "opponentCode": 14,
+    "opponentName": "Liverpool",
+    "score": {
+     "for": 2,
+     "against": 4
     }
    },
    {
