@@ -3,7 +3,7 @@
     "totalNumPages": 4,
     "pageNumber": 1,
     "maxResultsPerPage": 100,
-    "totalNumResults": 314
+    "totalNumResults": 316
   },
   "filterSettings": {
     "positionOrGroup": "ALL",
@@ -248,6 +248,259 @@
       ]
     },
     "rows": [
+      {
+        "scorer": {
+          "teamName": "Aston Villa",
+          "urlName": "joao-victor-gomes-da-silva",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Aston_Villa.png",
+          "scorerId": "068yd",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Suspended",
+              "typeId": "6"
+            },
+            {
+              "tooltip": "Dec 22, 6:30 AM: Gomes will serve a two-match suspension...",
+              "typeId": "14"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110011",
+          "name": "Joao Gomes",
+          "teamShortName": "AVL",
+          "shortName": "Joao Gomes"
+        },
+        "executed": true,
+        "numInGroup": 2,
+        "txSetId": "zmgci8r1mxyy7ubh",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "AtleticoTimHortons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "uexqrijomu8l5asi"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 22, 2026, 11:59AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Tottenham Hotspur",
+          "urlName": "sandro-tonali",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
+          "scorerId": "06cms",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 19, 11:19 AM: Tonali (undisclosed) is in the starting...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110160",
+          "name": "Sandro Tonali",
+          "teamShortName": "TOT",
+          "shortName": "S. Tonali"
+        },
+        "executed": true,
+        "txSetId": "zmgci8r1mxyy7ubh",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "AtleticoTimHortons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "uexqrijomu8l5asi"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Fulham",
+          "urlName": "antonee-robinson",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Fulham.png",
+          "scorerId": "03rzp",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Suspended",
+              "typeId": "6"
+            },
+            {
+              "tooltip": "Dec 19, 10:54 AM: Robinson was sent off after receiving...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110063",
+          "name": "Antonee Robinson",
+          "teamShortName": "FUL",
+          "shortName": "Antonee Robinson"
+        },
+        "executed": true,
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "e5yt3fj1mxyy7j04",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "AtleticoTimHortons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "uexqrijomu8l5asi"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 22, 2026, 11:58AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Arsenal",
+          "urlName": "riccardo-calafiori",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
+          "scorerId": "06nu7",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 14, 5:26 AM: Calafiori recorded one tackle (one won)...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110000",
+          "name": "Riccardo Calafiori",
+          "teamShortName": "ARS",
+          "shortName": "R. Calafiori"
+        },
+        "executed": true,
+        "disabled": true,
+        "txSetId": "e5yt3fj1mxyy7j04",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "AtleticoTimHortons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "uexqrijomu8l5asi"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
       {
         "scorer": {
           "teamName": "Brentford",
@@ -1043,8 +1296,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 6:35 PM: Neto assisted twice to go with one shot...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 9:05 AM: Neto registered two shots (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -5060,8 +5313,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 6:35 PM: Neto assisted twice to go with one shot...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 9:05 AM: Neto registered two shots (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -6860,8 +7113,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 6:35 PM: Neto assisted twice to go with one shot...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 9:05 AM: Neto registered two shots (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -8801,8 +9054,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 2:59 AM: Konsa recorded no stats in Wednesday's...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 1:21 PM: Konsa has recorded five clean sheets,...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -8922,8 +9175,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 10:58 AM: Suzuki had no saves and secured a clean...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 8:48 AM: Suzuki recorded five saves and secured...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -8991,8 +9244,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 6:33 PM: Martinez registered four saves and...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 8:57 AM: Martinez made one save and allowed two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11145,8 +11398,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 2:59 AM: Konsa recorded no stats in Wednesday's...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 1:21 PM: Konsa has recorded five clean sheets,...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -12424,12 +12677,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Rest - Late fitness test (Game-time decision) - Expected return Dec 26",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 18, 9:03 AM: Williams-Barnett (fatigue) has been...",
-              "typeId": "9"
+              "tooltip": "Dec 22, 12:01 PM: Williams-Barnett (rest) is fit and an...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -12870,12 +13119,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Rest - Late fitness test (Game-time decision) - Expected return Dec 26",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 18, 9:03 AM: Williams-Barnett (fatigue) has been...",
-              "typeId": "9"
+              "tooltip": "Dec 22, 12:01 PM: Williams-Barnett (rest) is fit and an...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14309,8 +14554,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 6, 10:47 AM: Cash generated three tackles (two won)...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 1:58 PM: Cash has recorded one clean sheet, 26...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14702,8 +14947,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 13, 6:53 PM: Estevao had one tackle (zero won) and...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 9:00 AM: Estevao had five shots (one on goal),...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -15291,12 +15536,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Rest - Late fitness test (Game-time decision) - Expected return Dec 26",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 18, 9:03 AM: Williams-Barnett (fatigue) has been...",
-              "typeId": "9"
+              "tooltip": "Dec 22, 12:01 PM: Williams-Barnett (rest) is fit and an...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -16183,8 +16424,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 6:33 PM: Martinez registered four saves and...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 8:57 AM: Martinez made one save and allowed two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -16251,8 +16492,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 10:58 AM: Suzuki had no saves and secured a clean...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 8:48 AM: Suzuki recorded five saves and secured...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -18315,6 +18556,7 @@
           "urlName": "alysson-edward-franco-da-rocha-dos-santos",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Aston_Villa.png",
           "scorerId": "072j3",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -18323,6 +18565,10 @@
           "posShortNames": "F",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 21, 5:23 PM: Alysson scored two goals to go with...",
               "typeId": "14"
@@ -18769,8 +19015,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 6, 10:47 AM: Cash generated three tackles (two won)...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 1:58 PM: Cash has recorded one clean sheet, 26...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -25511,8 +25757,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 6, 10:47 AM: Cash generated three tackles (two won)...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 1:58 PM: Cash has recorded one clean sheet, 26...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -26551,8 +26797,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 6, 10:47 AM: Cash generated three tackles (two won)...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 1:58 PM: Cash has recorded one clean sheet, 26...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -28173,8 +28419,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 6:33 PM: Martinez registered four saves and...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 8:57 AM: Martinez made one save and allowed two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -28244,8 +28490,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 6, 10:47 AM: Cash generated three tackles (two won)...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 1:58 PM: Cash has recorded one clean sheet, 26...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -28948,8 +29194,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 3:03 AM: Schade registered three shots (two on...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 2:54 PM: Schade generated one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -33089,8 +33335,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 6, 10:47 AM: Cash generated three tackles (two won)...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 1:58 PM: Cash has recorded one clean sheet, 26...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -33208,8 +33454,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 3:03 AM: Schade registered three shots (two on...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 2:54 PM: Schade generated one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -38118,8 +38364,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 14, 10:58 AM: Suzuki had no saves and secured a clean...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 8:48 AM: Suzuki recorded five saves and secured...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -38951,8 +39197,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 10, 9:39 AM: Lewis-Skelly assisted once to go with...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 1:05 PM: Lewis-Skelly has recorded no goal...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -40960,8 +41206,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 6, 10:47 AM: Cash generated three tackles (two won)...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 1:58 PM: Cash has recorded one clean sheet, 26...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -41023,8 +41269,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 3, 2:59 AM: Konsa recorded no stats in Wednesday's...",
-              "typeId": "8"
+              "tooltip": "Dec 22, 1:21 PM: Konsa has recorded five clean sheets,...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
