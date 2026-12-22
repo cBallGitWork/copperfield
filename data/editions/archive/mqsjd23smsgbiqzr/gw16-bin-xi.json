@@ -1,0 +1,135 @@
+{
+  "slug": "gw16-bin-xi",
+  "kind": "bin-xi",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 16,
+  "gameweek": 16,
+  "filedAt": "2026-12-22T02:53:26.378Z",
+  "expiresAt": null,
+  "edition": "Bins Out",
+  "byline": "Top Bins",
+  "headline": "Osorio does it by halves",
+  "deck": "Dario Osorio's 10 points led a Bin XI that scored 78, more than any side in the league.",
+  "body": "Dario Osorio needed 45 minutes. Two shots, both on target, both goals, and Crystal Palace's 2-2 draw with Sunderland came entirely from him. He is here again, with a chance created alongside the brace.\n\nThe defence is largely Aston Villa's. Pau Torres, Taylor Harwood-Bellis, again, and Matty Cash kept a clean sheet in a 2-0 win over Chelsea. Adam Smith had one of his own for AFC Bournemouth, and Kevin Danso scored for Sunderland in that Palace draw with ten clearances behind it. Bernd Leno made four saves for a Fulham side beaten 3-0 by Leeds United. In midfield, Jefferson Lerma, Gustavo Hamer and Ibrahim Sangare each provided an assist, Sangare with four tackles won in Nottingham Forest's 2-1 win over Everton. Dan Ndoye scored in the same match up front. AtleticoTimHortons drafted him and dropped him ahead of gameweek 11.",
+  "subjects": [
+    "bin-xi:gw16"
+  ],
+  "image": null,
+  "face": {
+    "code": 533646,
+    "name": "Dario Osorio",
+    "clubId": 8,
+    "position": "M"
+  },
+  "ties": [],
+  "extras": {
+    "bin": {
+      "shape": "5-4-1",
+      "total": 78,
+      "xi": [
+        {
+          "name": "Bernd Leno",
+          "code": 80201,
+          "slot": "G",
+          "club": "FUL",
+          "points": 8,
+          "minutes": 90
+        },
+        {
+          "name": "Pau Torres",
+          "code": 244954,
+          "slot": "D",
+          "club": "AVL",
+          "points": 7,
+          "minutes": 90
+        },
+        {
+          "name": "Adam Smith",
+          "code": 54469,
+          "slot": "D",
+          "club": "BOU",
+          "points": 6,
+          "minutes": 65
+        },
+        {
+          "name": "Taylor Harwood-Bellis",
+          "code": 245719,
+          "slot": "D",
+          "club": "AVL",
+          "points": 6,
+          "minutes": 90
+        },
+        {
+          "name": "Matty Cash",
+          "code": 199796,
+          "slot": "D",
+          "club": "AVL",
+          "points": 6,
+          "minutes": 77
+        },
+        {
+          "name": "Kevin Danso",
+          "code": 135720,
+          "slot": "D",
+          "club": "SUN",
+          "points": 8,
+          "minutes": 90
+        },
+        {
+          "name": "Dario Osorio",
+          "code": 533646,
+          "slot": "M",
+          "club": "CRY",
+          "points": 10,
+          "minutes": 45
+        },
+        {
+          "name": "Gustavo Hamer",
+          "code": 196100,
+          "slot": "M",
+          "club": "COV",
+          "points": 7,
+          "minutes": 90
+        },
+        {
+          "name": "Jefferson Lerma",
+          "code": 152551,
+          "slot": "M",
+          "club": "CRY",
+          "points": 7,
+          "minutes": 90
+        },
+        {
+          "name": "Ibrahim Sangare",
+          "code": 210462,
+          "slot": "M",
+          "club": "NFO",
+          "points": 7,
+          "minutes": 90
+        },
+        {
+          "name": "Dan Ndoye",
+          "code": 456512,
+          "slot": "F",
+          "club": "NFO",
+          "points": 6,
+          "minutes": 76
+        }
+      ],
+      "keyStats": [
+        {
+          "label": "Most shots",
+          "value": "Ndoye 5 (2 on target)"
+        },
+        {
+          "label": "Chances created",
+          "value": "Hamer 2"
+        },
+        {
+          "label": "Top xG",
+          "value": "Ndoye 0.92, Osorio 0.55"
+        }
+      ]
+    }
+  }
+}

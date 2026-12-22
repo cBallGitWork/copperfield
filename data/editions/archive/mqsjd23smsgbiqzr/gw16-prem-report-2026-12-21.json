@@ -1,0 +1,481 @@
+{
+  "slug": "gw16-prem-report-2026-12-21",
+  "kind": "match-report",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 16,
+  "gameweek": 16,
+  "filedAt": "2026-12-22T02:53:26.378Z",
+  "expiresAt": null,
+  "edition": "Monday Prem Report",
+  "byline": "The Back Page",
+  "headline": "Hosts screened out twice",
+  "deck": "Aston Villa won 2-0 at Chelsea",
+  "body": "",
+  "subjects": [
+    "match-report:gw16:2026-12-21"
+  ],
+  "image": null,
+  "face": {
+    "code": 653481,
+    "name": "Alysson",
+    "clubId": 2,
+    "position": null
+  },
+  "ties": [],
+  "extras": {
+    "reports": [
+      {
+        "fixtureCode": 2645349,
+        "kickoff": "2026-12-21T20:00:00Z",
+        "home": {
+          "code": 8,
+          "score": 0,
+          "goals": [],
+          "assists": [],
+          "manager": null,
+          "lineup": {
+            "formation": "4-2-3-1",
+            "lines": [
+              [
+                {
+                  "name": "Martínez",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3.5
+                }
+              ],
+              [
+                {
+                  "name": "Gusto",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Palmer",
+                    "minute": "62",
+                    "booked": false,
+                    "mark": 3.4
+                  },
+                  "mark": 4.1
+                },
+                {
+                  "name": "Acheampong",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3.5
+                },
+                {
+                  "name": "Colwill",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 2.3
+                },
+                {
+                  "name": "Chavarría",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Barco",
+                    "minute": "80",
+                    "booked": true,
+                    "mark": 2.1
+                  },
+                  "mark": 3.5
+                }
+              ],
+              [
+                {
+                  "name": "Caicedo",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.4
+                },
+                {
+                  "name": "Lavia",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "João Pedro",
+                    "minute": "62",
+                    "booked": false,
+                    "mark": 3.4
+                  },
+                  "mark": 4.5
+                }
+              ],
+              [
+                {
+                  "name": "Estêvão",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.4
+                },
+                {
+                  "name": "Rogers",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.1
+                },
+                {
+                  "name": "Neto",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3.5
+                }
+              ],
+              [
+                {
+                  "name": "Welbeck",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3.5
+                }
+              ]
+            ],
+            "unused": [
+              "Henderson",
+              "Fofana",
+              "Lacroix",
+              "Quenda",
+              "Palestra",
+              "Penders"
+            ]
+          },
+          "next": "Coventry City (a)"
+        },
+        "away": {
+          "code": 7,
+          "score": 2,
+          "goals": [
+            "Alysson 09",
+            "Alysson 37"
+          ],
+          "assists": [
+            "Manzambi 09",
+            "Manzambi 37"
+          ],
+          "manager": "Unai Emery",
+          "lineup": {
+            "formation": "4-2-3-1",
+            "lines": [
+              [
+                {
+                  "name": "Suzuki",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7.4
+                }
+              ],
+              [
+                {
+                  "name": "Cash",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Mings",
+                    "minute": "78",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 7
+                },
+                {
+                  "name": "Harwood-Bellis",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7
+                },
+                {
+                  "name": "Torres",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7.4
+                },
+                {
+                  "name": "Maatsen",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 6.9
+                }
+              ],
+              [
+                {
+                  "name": "Kamara",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.1
+                },
+                {
+                  "name": "Gomes",
+                  "booked": true,
+                  "sentOff": true,
+                  "replacedBy": null,
+                  "mark": 2.1
+                }
+              ],
+              [
+                {
+                  "name": "Alysson",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Mbaye",
+                    "minute": "73",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 7.6
+                },
+                {
+                  "name": "McGinn",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Barkley",
+                    "minute": "88",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 4.5
+                },
+                {
+                  "name": "Manzambi",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Buendía",
+                    "minute": "78",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 7.6
+                }
+              ],
+              [
+                {
+                  "name": "Jackson",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Wan-Bissaka",
+                    "minute": "88",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 4.2
+                }
+              ]
+            ],
+            "unused": [
+              "Ruggeri",
+              "Madjo",
+              "Cissé",
+              "Bizot"
+            ]
+          },
+          "next": "Leeds United (h)"
+        },
+        "halfTime": {
+          "home": 0,
+          "away": 2
+        },
+        "venue": "Stamford Bridge",
+        "attendance": 39699,
+        "referee": "John Brooks",
+        "standfirst": "Aston Villa beat Chelsea 2-0 to stretch their unbeaten run to 12 league matches.",
+        "account": "Alysson gave Villa the lead after nine minutes, heading in a cross from Johan Manzambi to open the scoring at Chelsea. The same two combined for the next goal in the 37th minute, Manzambi finding Alysson on the break for a left-footed finish into the middle of the goal.\nDanny Welbeck had the ball in the net for Chelsea early in the second half, set up by Pedro Neto, but a video review took the goal away. João Gomes was sent off after 55 minutes for a second booking, leaving Villa with 10 men. Chelsea then had João Pedro's effort, made by Pep Chavarría, struck off after another video review with 16 minutes left.",
+        "sections": [
+          {
+            "head": "Maatsen's defensive point",
+            "pitch": "Ian Maatsen kept a clean sheet for Villa away to Chelsea in gameweek 16, and his defensive points for the match came to one.",
+            "stake": "AtleticoTimHortons have him on the bench, for seven points, and lost 34-33 to The Raccoons."
+          },
+          {
+            "head": "Manzambi creates, Suzuki saves",
+            "pitch": "Johan Manzambi finished with two assists for Villa, both before half-time. In goal, Zion Suzuki made five saves in all and went right through to the final whistle unbeaten, with no Chelsea effort that reached him counting against his name on the scoresheet.",
+            "stake": "Cowthenbeef have Manzambi, for nine points; its_ohi have Suzuki, for seven points, and lost 63-30 to Cowthenbeef."
+          },
+          {
+            "head": "Alysson reaches eight",
+            "pitch": "Alysson took his league total for the season to eight with the pair, and needed only three shots for both goals.",
+            "stake": "Bayern Bru have him, for nine points, and lost 50-40 to GlengarryHearts."
+          }
+        ],
+        "keyStats": [
+          {
+            "label": "Points",
+            "value": "Alysson 9 (Bayern Bru), Manzambi 9 (Cowthenbeef), Suzuki 7 (its_ohi), Torres 7"
+          },
+          {
+            "label": "Shots",
+            "value": "19 (5 on target) v 8 (3)"
+          },
+          {
+            "label": "xG",
+            "value": "Chelsea 1.13, Villa 1.56"
+          },
+          {
+            "label": "Saves",
+            "value": "Suzuki 5"
+          },
+          {
+            "label": "DefCon",
+            "value": "Caicedo 2, Gusto 1, Gomes 1"
+          },
+          {
+            "label": "Clean sheet, full match",
+            "value": "Suzuki, Torres, Harwood-Bellis, Maatsen"
+          },
+          {
+            "label": "Most shots",
+            "value": "Estêvão 5 (1 on target)"
+          },
+          {
+            "label": "Chances created",
+            "value": "Neto 3, Chavarría 3, Jackson 3"
+          },
+          {
+            "label": "Top xG",
+            "value": "Alysson 1.05"
+          }
+        ],
+        "star": {
+          "name": "Manzambi",
+          "club": "Villa",
+          "holder": "Cowthenbeef",
+          "mark": 7.6,
+          "did": "2 assists"
+        },
+        "rows": [
+          {
+            "minute": "09",
+            "kind": "Goal",
+            "side": "away",
+            "text": "Alysson (Manzambi)"
+          },
+          {
+            "minute": "21",
+            "kind": "Booked",
+            "side": "away",
+            "text": "McGinn"
+          },
+          {
+            "minute": "36",
+            "kind": "Booked",
+            "side": "home",
+            "text": "Colwill"
+          },
+          {
+            "minute": "36",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Suzuki"
+          },
+          {
+            "minute": "37",
+            "kind": "Goal",
+            "side": "away",
+            "text": "Alysson (Manzambi)"
+          },
+          {
+            "minute": "42",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Gomes"
+          },
+          {
+            "minute": "48",
+            "kind": "VAR",
+            "side": "home",
+            "text": "Welbeck goal ruled out"
+          },
+          {
+            "minute": "55",
+            "kind": "Sent off",
+            "side": "away",
+            "text": "Gomes, second booking"
+          },
+          {
+            "minute": "62",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Palmer for Gusto"
+          },
+          {
+            "minute": "62",
+            "kind": "Sub",
+            "side": "home",
+            "text": "João Pedro for Lavia"
+          },
+          {
+            "minute": "68",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Alysson"
+          },
+          {
+            "minute": "73",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Mbaye for Alysson"
+          },
+          {
+            "minute": "74",
+            "kind": "VAR",
+            "side": "home",
+            "text": "João Pedro goal ruled out"
+          },
+          {
+            "minute": "78",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Mings for Cash"
+          },
+          {
+            "minute": "78",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Buendía for Manzambi"
+          },
+          {
+            "minute": "80",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Barco for Chavarría"
+          },
+          {
+            "minute": "88",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Barkley for McGinn"
+          },
+          {
+            "minute": "88",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Wan-Bissaka for Jackson"
+          },
+          {
+            "minute": "90+7",
+            "kind": "Booked",
+            "side": "home",
+            "text": "Barco"
+          }
+        ],
+        "video": "RZPvOMSgzcA"
+      }
+    ]
+  }
+}
