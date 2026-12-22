@@ -1,0 +1,45 @@
+{
+  "capturedAt": "2026-12-22T12:35:28.539Z",
+  "leagueId": "zbn1z3ukmsgb36sz",
+  "reads": [
+    {
+      "method": "getLeagueInfo",
+      "ok": false,
+      "code": "WARNING",
+      "message": "Fantrax getLeagueInfo: WARNING — This API key does not cover this league. Request a key for it at https://www.fantrax.com/developer"
+    },
+    {
+      "method": "getTeamRosters",
+      "ok": false,
+      "code": "WARNING",
+      "message": "Fantrax getTeamRosters: WARNING — This API key does not cover this league. Request a key for it at https://www.fantrax.com/developer"
+    },
+    {
+      "method": "getStandings",
+      "ok": false,
+      "code": "WARNING",
+      "message": "Fantrax getStandings: WARNING — This API key does not cover this league. Request a key for it at https://www.fantrax.com/developer"
+    },
+    {
+      "method": "getDraftResults",
+      "ok": false,
+      "code": "WARNING",
+      "message": "Fantrax getDraftResults: WARNING — This API key does not cover this league. Request a key for it at https://www.fantrax.com/developer"
+    },
+    {
+      "method": "getTransactionDetailsHistory-CLAIM_DROP",
+      "ok": true,
+      "bytes": 9444
+    },
+    {
+      "method": "getTransactionDetailsHistory-TRADE",
+      "ok": true,
+      "bytes": 5673
+    },
+    {
+      "method": "getTransactionDetailsHistory-LINEUP_CHANGE",
+      "ok": true,
+      "bytes": 14355
+    }
+  ]
+}
