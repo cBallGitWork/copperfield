@@ -2,7 +2,7 @@
   "manifest": {
     "season": "26-27",
     "gameweek": 17,
-    "exportedAt": "2026-12-24T15:04:59.045Z",
+    "exportedAt": "2026-12-24T20:49:35.742Z",
     "rows": 20,
     "sources": [
       {
@@ -15,7 +15,7 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-24T15:04:59.045Z",
+  "fetchedAt": "2026-12-24T20:49:35.742Z",
   "source": "rotowire+ffscout",
   "clubs": {
     "AVL": {
@@ -376,19 +376,11 @@
       "lineup": "predicted",
       "absent": [
         {
-          "code": 455084,
-          "status": "QUES"
-        },
-        {
           "code": 176420,
           "status": "QUES"
         },
         {
           "code": 218543,
-          "status": "QUES"
-        },
-        {
-          "code": 481624,
           "status": "QUES"
         }
       ]
@@ -537,14 +529,6 @@
       ],
       "lineup": "predicted",
       "absent": [
-        {
-          "code": 551050,
-          "status": "QUES"
-        },
-        {
-          "code": 209289,
-          "status": "QUES"
-        },
         {
           "code": 463210,
           "status": "OUT"
@@ -1249,11 +1233,11 @@
           "prob": 0.9
         },
         {
-          "code": 176297,
+          "code": 430871,
           "prob": 0.9
         },
         {
-          "code": 430871,
+          "code": 176297,
           "prob": 0.9
         }
       ],
@@ -1300,7 +1284,7 @@
           "prob": 0.9
         },
         {
-          "code": 227444,
+          "code": 575458,
           "prob": 0.9
         },
         {
@@ -1308,7 +1292,7 @@
           "prob": 0.9
         },
         {
-          "code": 575458,
+          "code": 227444,
           "prob": 0.9
         },
         {
@@ -1422,6 +1406,10 @@
           "status": "QUES"
         },
         {
+          "code": 247412,
+          "status": "QUES"
+        },
+        {
           "code": 605972,
           "status": "OUT"
         },
@@ -1443,10 +1431,6 @@
         },
         {
           "code": 232185,
-          "status": "OUT"
-        },
-        {
-          "code": 247412,
           "status": "OUT"
         },
         {
