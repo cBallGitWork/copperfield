@@ -2,7 +2,7 @@
   "manifest": {
     "season": "26-27",
     "gameweek": 17,
-    "exportedAt": "2026-12-23T14:17:08.892Z",
+    "exportedAt": "2026-12-24T15:04:59.045Z",
     "rows": 20,
     "sources": [
       {
@@ -15,7 +15,7 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-23T14:17:08.892Z",
+  "fetchedAt": "2026-12-24T15:04:59.045Z",
   "source": "rotowire+ffscout",
   "clubs": {
     "AVL": {
@@ -37,11 +37,11 @@
           "prob": 0.9
         },
         {
-          "code": 244954,
+          "code": 245719,
           "prob": 0.9
         },
         {
-          "code": 245719,
+          "code": 244954,
           "prob": 0.9
         },
         {
@@ -124,23 +124,23 @@
           "prob": 0.9
         },
         {
-          "code": 466525,
-          "prob": 0.9
-        },
-        {
           "code": 248056,
           "prob": 0.9
         },
         {
-          "code": 243526,
+          "code": 486520,
           "prob": 0.9
         },
         {
-          "code": 180135,
+          "code": 437497,
           "prob": 0.9
         },
         {
           "code": 153682,
+          "prob": 0.9
+        },
+        {
+          "code": 180135,
           "prob": 0.9
         },
         {
@@ -151,19 +151,19 @@
       "lineup": "predicted",
       "absent": [
         {
-          "code": 243526,
-          "status": "QUES"
-        },
-        {
-          "code": 466525,
-          "status": "QUES"
-        },
-        {
           "code": 587982,
           "status": "QUES"
         },
         {
+          "code": 243526,
+          "status": "QUES"
+        },
+        {
           "code": 435997,
+          "status": "QUES"
+        },
+        {
+          "code": 466525,
           "status": "QUES"
         },
         {
@@ -313,10 +313,6 @@
       "lineup": "predicted",
       "absent": [
         {
-          "code": 503139,
-          "status": "QUES"
-        },
-        {
           "code": 614574,
           "status": "OUT"
         }
@@ -428,11 +424,11 @@
           "prob": 0.9
         },
         {
-          "code": 513545,
+          "code": 204580,
           "prob": 0.9
         },
         {
-          "code": 204580,
+          "code": 513545,
           "prob": 0.9
         },
         {
@@ -455,18 +451,6 @@
       "lineup": "predicted",
       "absent": [
         {
-          "code": 249231,
-          "status": "QUES"
-        },
-        {
-          "code": 194010,
-          "status": "QUES"
-        },
-        {
-          "code": 75115,
-          "status": "QUES"
-        },
-        {
           "code": 200720,
           "status": "OUT"
         },
@@ -479,11 +463,19 @@
           "status": "OUT"
         },
         {
+          "code": 194010,
+          "status": "OUT"
+        },
+        {
           "code": 472713,
           "status": "OUT"
         },
         {
           "code": 513086,
+          "status": "OUT"
+        },
+        {
+          "code": 75115,
           "status": "OUT"
         }
       ]
@@ -507,11 +499,11 @@
           "prob": 0.9
         },
         {
-          "code": 442299,
+          "code": 174874,
           "prob": 0.9
         },
         {
-          "code": 174874,
+          "code": 442299,
           "prob": 0.9
         },
         {
@@ -610,11 +602,11 @@
           "prob": 0.9
         },
         {
-          "code": 592984,
+          "code": 60307,
           "prob": 0.9
         },
         {
-          "code": 60307,
+          "code": 592984,
           "prob": 0.9
         },
         {
@@ -881,19 +873,11 @@
           "status": "QUES"
         },
         {
-          "code": 424876,
-          "status": "QUES"
-        },
-        {
           "code": 441266,
           "status": "QUES"
         },
         {
           "code": 647681,
-          "status": "QUES"
-        },
-        {
-          "code": 551499,
           "status": "QUES"
         },
         {
@@ -1075,15 +1059,15 @@
           "prob": 0.9
         },
         {
-          "code": 539142,
-          "prob": 0.9
-        },
-        {
           "code": 461102,
           "prob": 0.9
         },
         {
           "code": 231065,
+          "prob": 0.9
+        },
+        {
+          "code": 539142,
           "prob": 0.9
         },
         {
@@ -1103,11 +1087,11 @@
           "prob": 0.9
         },
         {
-          "code": 480457,
+          "code": 501459,
           "prob": 0.9
         },
         {
-          "code": 501459,
+          "code": 480457,
           "prob": 0.9
         },
         {
@@ -1118,7 +1102,7 @@
       "lineup": "predicted",
       "absent": [
         {
-          "code": 176412,
+          "code": 480457,
           "status": "QUES"
         },
         {
@@ -1127,6 +1111,10 @@
         },
         {
           "code": 439668,
+          "status": "OUT"
+        },
+        {
+          "code": 176412,
           "status": "OUT"
         }
       ]
@@ -1150,11 +1138,11 @@
           "prob": 0.9
         },
         {
-          "code": 577016,
+          "code": 437499,
           "prob": 0.9
         },
         {
-          "code": 437499,
+          "code": 577016,
           "prob": 0.9
         },
         {
@@ -1312,7 +1300,7 @@
           "prob": 0.9
         },
         {
-          "code": 575458,
+          "code": 227444,
           "prob": 0.9
         },
         {
@@ -1320,7 +1308,7 @@
           "prob": 0.9
         },
         {
-          "code": 227444,
+          "code": 575458,
           "prob": 0.9
         },
         {
@@ -1359,11 +1347,11 @@
           "status": "QUES"
         },
         {
-          "code": 500151,
+          "code": 432714,
           "status": "QUES"
         },
         {
-          "code": 432714,
+          "code": 500151,
           "status": "OUT"
         },
         {
@@ -1399,11 +1387,7 @@
           "prob": 0.9
         },
         {
-          "code": 242313,
-          "prob": 0.9
-        },
-        {
-          "code": 496221,
+          "code": 570794,
           "prob": 0.9
         },
         {
@@ -1411,7 +1395,11 @@
           "prob": 0.9
         },
         {
-          "code": 172850,
+          "code": 496221,
+          "prob": 0.9
+        },
+        {
+          "code": 242313,
           "prob": 0.9
         },
         {
@@ -1430,23 +1418,7 @@
       "lineup": "predicted",
       "absent": [
         {
-          "code": 651426,
-          "status": "QUES"
-        },
-        {
-          "code": 172850,
-          "status": "QUES"
-        },
-        {
-          "code": 231747,
-          "status": "QUES"
-        },
-        {
           "code": 244723,
-          "status": "QUES"
-        },
-        {
-          "code": 247412,
           "status": "QUES"
         },
         {
@@ -1454,7 +1426,15 @@
           "status": "OUT"
         },
         {
+          "code": 172850,
+          "status": "OUT"
+        },
+        {
           "code": 438464,
+          "status": "OUT"
+        },
+        {
+          "code": 231747,
           "status": "OUT"
         },
         {
@@ -1463,6 +1443,10 @@
         },
         {
           "code": 232185,
+          "status": "OUT"
+        },
+        {
+          "code": 247412,
           "status": "OUT"
         },
         {
@@ -1561,15 +1545,15 @@
           "prob": 0.9
         },
         {
-          "code": 93605,
-          "prob": 0.9
-        },
-        {
           "code": 487676,
           "prob": 0.9
         },
         {
           "code": 696104,
+          "prob": 0.9
+        },
+        {
+          "code": 577669,
           "prob": 0.9
         },
         {
@@ -1585,7 +1569,7 @@
           "prob": 0.9
         },
         {
-          "code": 441264,
+          "code": 437505,
           "prob": 0.9
         }
       ]
