@@ -3,7 +3,7 @@
     "totalNumPages": 4,
     "pageNumber": 1,
     "maxResultsPerPage": 100,
-    "totalNumResults": 318
+    "totalNumResults": 322
   },
   "filterSettings": {
     "positionOrGroup": "ALL",
@@ -248,6 +248,533 @@
       ]
     },
     "rows": [
+      {
+        "scorer": {
+          "teamName": "Aston Villa",
+          "urlName": "ian-maatsen",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Aston_Villa.png",
+          "scorerId": "052cb",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 14, 10:56 AM: Maatsen had one shot (zero on goal) and...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110011",
+          "name": "Ian Maatsen",
+          "teamShortName": "AVL",
+          "shortName": "I. Maatsen"
+        },
+        "executed": true,
+        "numInGroup": 2,
+        "txSetId": "mqfpoch2my1r93jx",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "AtleticoTimHortons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "uexqrijomu8l5asi"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Thu Dec 24, 2026, 11:07AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Nottingham Forest",
+          "urlName": "murillo-santiago-costa-dos-santos",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Nottingham_Forest.png",
+          "scorerId": "06fwz",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 3:28 PM: Murillo is back from his suspension and...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110105",
+          "name": "Murillo",
+          "teamShortName": "NOT",
+          "shortName": "Murillo"
+        },
+        "executed": true,
+        "txSetId": "mqfpoch2my1r93jx",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "AtleticoTimHortons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "uexqrijomu8l5asi"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Leeds United",
+          "urlName": "gabriel-gudmundsson",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
+          "scorerId": "06yb7",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Groin - Late fitness test (Game-time decision) - Expected return Dec 26",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 23, 8:40 AM: Gudmundsson is struggling with an...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110261",
+          "name": "Gabriel Gudmundsson",
+          "teamShortName": "LEE",
+          "shortName": "G. Gudmundsson"
+        },
+        "executed": true,
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "17wv98chmy1msf6c",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Thu Dec 24, 2026, 9:02AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Chelsea",
+          "urlName": "joao-pedro-junqueira-de-jesus",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Chelsea.png",
+          "scorerId": "05g2o",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 23, 8:54 AM: Pedro (thigh) could return to the...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "701"
+          ],
+          "teamId": "110040",
+          "name": "Joao Pedro",
+          "teamShortName": "CHE",
+          "shortName": "Joao Pedro"
+        },
+        "executed": true,
+        "disabled": true,
+        "txSetId": "17wv98chmy1msf6c",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Sunderland",
+          "urlName": "trai-hume",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Sunderland.png",
+          "scorerId": "06v0g",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 8:05 PM: Hume assisted twice to go with four...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110141",
+          "name": "Trai Hume",
+          "teamShortName": "SUN",
+          "shortName": "T. Hume"
+        },
+        "executed": true,
+        "numInGroup": 2,
+        "txSetId": "3efyx8k1my1lx1bj",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Truffle Pigs",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "aekx2715mtzgcl3f"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Thu Dec 24, 2026, 8:38AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Tottenham Hotspur",
+          "urlName": "mohammed-kudus",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
+          "scorerId": "06fv8",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 7:28 PM: Kudus assisted once to go with four...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110160",
+          "name": "Mohammed Kudus",
+          "teamShortName": "TOT",
+          "shortName": "M. Kudus"
+        },
+        "executed": true,
+        "txSetId": "3efyx8k1my1lx1bj",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Truffle Pigs",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "aekx2715mtzgcl3f"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench, F",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active, M",
+            "key": "to"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Arsenal",
+          "urlName": "christos-tzolis",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
+          "scorerId": "05uox",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 9:53 PM: Tzolis scored one goal to go with two...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110000",
+          "name": "Christos Tzolis",
+          "teamShortName": "ARS",
+          "shortName": "C. Tzolis"
+        },
+        "executed": true,
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "il3srub9my1ltpv6",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Truffle Pigs",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "aekx2715mtzgcl3f"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench, F",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active, M",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Thu Dec 24, 2026, 8:35AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Liverpool",
+          "urlName": "ronald-araujo",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
+          "scorerId": "078i7",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Suspended",
+              "typeId": "6"
+            },
+            {
+              "tooltip": "Dec 19, 4:21 PM: Araujo picked up his fifth yellow card...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110070",
+          "name": "Ronald Araujo",
+          "teamShortName": "LIV",
+          "shortName": "R. Araujo"
+        },
+        "executed": true,
+        "disabled": true,
+        "txSetId": "il3srub9my1ltpv6",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Truffle Pigs",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "aekx2715mtzgcl3f"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
       {
         "scorer": {
           "teamName": "Arsenal",
@@ -1171,7 +1698,7 @@
             },
             {
               "tooltip": "Dec 23, 8:19 AM: McBurnie (quadriceps) is expected to...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -1434,7 +1961,7 @@
             },
             {
               "tooltip": "Dec 23, 2:48 PM: Robertson has started each of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -1755,10 +2282,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -2142,7 +2665,7 @@
             },
             {
               "tooltip": "Dec 23, 8:54 AM: Pedro (thigh) could return to the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2333,10 +2856,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Truffert generated one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -2392,12 +2911,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Hamstring - Out for next game - Expected return Jan 2",
+              "tooltip": "Hamstring - Out for next game - Expected return Dec 30",
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 18, 9:22 AM: Lindelof (hamstring) has been ruled out...",
-              "typeId": "9"
+              "tooltip": "Dec 24, 11:47 AM: Lindelof (hamstring) is nearing a...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -2650,10 +3169,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 19, 12:04 PM: Murphy assisted once to go with four...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -3093,7 +3608,7 @@
             },
             {
               "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -3539,7 +4054,7 @@
             },
             {
               "tooltip": "Dec 23, 8:54 AM: Pedro (thigh) could return to the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -3666,10 +4181,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 11:59 AM: Elvedi had three clearances in...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -4510,7 +5021,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 9:15 AM: Munoz is battling an illness ahead of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -5102,10 +5613,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -5235,10 +5742,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 15, 5:55 PM: Ajayi registered one cross (zero...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -5371,7 +5874,7 @@
             },
             {
               "tooltip": "Dec 23, 9:51 AM: Lewis-Potter (leg) was not on the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -5503,7 +6006,7 @@
             },
             {
               "tooltip": "Dec 23, 9:51 AM: Lewis-Potter (leg) was not on the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -5765,7 +6268,7 @@
             },
             {
               "tooltip": "Dec 23, 11:53 AM: Mitchell (knee) could make his return...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -5824,10 +6327,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -5896,7 +6395,7 @@
             },
             {
               "tooltip": "Dec 23, 8:19 AM: McBurnie (quadriceps) is expected to...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6152,10 +6651,6 @@
             {
               "tooltip": "Knee - Late fitness test (Game-time decision) - Expected return Dec 26",
               "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 23, 9:12 AM: van Dijk (knee) has yet to resume team...",
-              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -6408,7 +6903,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 9:15 AM: Munoz is battling an illness ahead of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6722,10 +7217,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 19, 3:10 PM: Silva scored one goal to go with four...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -6846,10 +7337,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Truffert generated one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -7172,7 +7659,7 @@
             },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7233,7 +7720,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -7611,10 +8098,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 19, 3:10 PM: Silva scored one goal to go with four...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7687,7 +8170,7 @@
             },
             {
               "tooltip": "Dec 23, 8:40 AM: Gudmundsson is struggling with an...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7815,10 +8298,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -8011,7 +8490,7 @@
             },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8263,7 +8742,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -8382,7 +8861,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 9:15 AM: Munoz is battling an illness ahead of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8645,7 +9124,7 @@
             },
             {
               "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -8778,7 +9257,7 @@
             },
             {
               "tooltip": "Dec 23, 9:51 AM: Lewis-Potter (leg) was not on the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9111,7 +9590,7 @@
             },
             {
               "tooltip": "Dec 23, 8:19 AM: McBurnie (quadriceps) is expected to...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9239,10 +9718,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -9359,7 +9834,7 @@
             },
             {
               "tooltip": "Dec 23, 11:53 AM: Mitchell (knee) could make his return...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9417,10 +9892,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 22, 8:48 AM: Suzuki recorded five saves and secured...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9486,10 +9957,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 22, 8:57 AM: Martinez made one save and allowed two...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9616,10 +10083,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 11:53 AM: Muharemovic had one shot (one on goal)...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -9752,7 +10215,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -9821,10 +10284,6 @@
             {
               "tooltip": "Ankle - Late fitness test (Game-time decision) - Expected return Dec 26",
               "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 23, 9:39 AM: Burn (ankle) remains doubtful for...",
-              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10144,10 +10603,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 19, 12:04 PM: Murphy assisted once to go with four...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -10282,10 +10737,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -10545,7 +10996,7 @@
             },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11000,7 +11451,7 @@
             },
             {
               "tooltip": "Dec 17, 12:17 PM: Fernandes has failed to register a goal...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -11057,7 +11508,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:43 PM: O'Reilly has started in six of his 13...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11448,7 +11899,7 @@
             },
             {
               "tooltip": "Dec 23, 8:40 AM: Gudmundsson is struggling with an...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11705,7 +12156,7 @@
             },
             {
               "tooltip": "Dec 23, 9:51 AM: Lewis-Potter (leg) was not on the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11775,7 +12226,7 @@
             },
             {
               "tooltip": "Dec 23, 2:48 PM: Robertson has started each of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12085,10 +12536,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 20, 5:51 PM: Grealish registered two crosses (zero...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12156,10 +12603,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -12288,12 +12731,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Ankle - Out for next game - Expected return Dec 30",
-              "typeId": "30"
+              "tooltip": "Ankle - Late fitness test (Game-time decision) - Expected return Dec 27",
+              "typeId": "1"
             },
             {
               "tooltip": "Dec 23, 11:43 AM: Strand Larsen is out for Sunday's match...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12492,7 +12935,7 @@
             },
             {
               "tooltip": "Dec 23, 8:40 AM: Gudmundsson is struggling with an...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12732,7 +13175,7 @@
             },
             {
               "tooltip": "Dec 23, 11:39 AM: Mateta (hamstring) is out for Sunday's...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12798,10 +13241,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 11:53 AM: Muharemovic had one shot (one on goal)...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -12982,7 +13421,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:24 PM: Foden has gone unused in three of the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13109,7 +13548,7 @@
             },
             {
               "tooltip": "Dec 17, 1:35 PM: Iwobi has recorded one goal and no...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -13177,7 +13616,7 @@
             },
             {
               "tooltip": "Dec 23, 9:10 AM: Le Fee (strain) is still recovering and...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13307,7 +13746,7 @@
             },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13885,7 +14324,7 @@
             },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -14213,12 +14652,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Undisclosed - Late fitness test (Game-time decision) - Expected return Dec 26",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 20, 9:29 AM: Davis was forced off in the 20th minute...",
-              "typeId": "9"
+              "tooltip": "Dec 24, 11:19 AM: Davis (illness) appears to be an option...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14283,7 +14718,7 @@
             },
             {
               "tooltip": "Dec 23, 8:40 AM: Gudmundsson is struggling with an...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -14351,7 +14786,7 @@
             },
             {
               "tooltip": "Dec 17, 8:56 AM: Emegha (hamstring) will remain...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -15586,7 +16021,7 @@
             },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -16672,10 +17107,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 22, 8:57 AM: Martinez made one save and allowed two...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -16740,10 +17171,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 22, 8:48 AM: Suzuki recorded five saves and secured...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17001,10 +17428,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -17205,10 +17628,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 19, 12:04 PM: Murphy assisted once to go with four...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17664,10 +18083,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 15, 5:55 PM: Ajayi registered one cross (zero...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -17923,7 +18338,7 @@
             },
             {
               "tooltip": "Dec 17, 1:35 PM: Iwobi has recorded one goal and no...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -18375,7 +18790,7 @@
             },
             {
               "tooltip": "Dec 23, 8:40 AM: Gudmundsson is struggling with an...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -18628,7 +19043,7 @@
             },
             {
               "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -18704,7 +19119,7 @@
             },
             {
               "tooltip": "Dec 23, 9:57 AM: Rudoni is being monitored after...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -18761,7 +19176,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:43 PM: O'Reilly has started in six of his 13...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -18826,10 +19241,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 21, 5:23 PM: Alysson scored two goals to go with...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -19140,10 +19551,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 20, 7:04 PM: Kinsky recorded five saves and allowed...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -19923,7 +20330,7 @@
             },
             {
               "tooltip": "Dec 23, 8:40 AM: Gudmundsson is struggling with an...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -19983,7 +20390,7 @@
             },
             {
               "tooltip": "Dec 23, 9:02 AM: Brobbey appears to be set for another...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20304,7 +20711,7 @@
             },
             {
               "tooltip": "Dec 23, 9:14 AM: Szoboszlai will hopefully recover fully...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20431,7 +20838,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 9:15 AM: Munoz is battling an illness ahead of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20501,7 +20908,7 @@
             },
             {
               "tooltip": "Dec 23, 9:51 AM: Lewis-Potter (leg) was not on the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20629,7 +21036,7 @@
             },
             {
               "tooltip": "Dec 17, 12:17 PM: Fernandes has failed to register a goal...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -21147,7 +21554,7 @@
             },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -21207,7 +21614,7 @@
             },
             {
               "tooltip": "Dec 23, 11:39 AM: Mateta (hamstring) is out for Sunday's...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -21472,7 +21879,7 @@
             },
             {
               "tooltip": "Dec 23, 2:48 PM: Robertson has started each of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -21542,7 +21949,7 @@
             },
             {
               "tooltip": "Dec 23, 9:51 AM: Lewis-Potter (leg) was not on the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -21602,10 +22009,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 20, 7:04 PM: Kinsky recorded five saves and allowed...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -22902,7 +23305,7 @@
             },
             {
               "tooltip": "Dec 23, 9:57 AM: Rudoni is being monitored after...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -22968,7 +23371,7 @@
             },
             {
               "tooltip": "Dec 23, 9:57 AM: Rudoni is being monitored after...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -23170,7 +23573,7 @@
             },
             {
               "tooltip": "Dec 23, 8:44 AM: Stach is dealing with a rib injury and...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -23302,7 +23705,7 @@
             },
             {
               "tooltip": "Dec 17, 12:17 PM: Fernandes has failed to register a goal...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -23557,7 +23960,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -24144,10 +24547,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 15, 5:55 PM: Ajayi registered one cross (zero...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -24209,7 +24608,7 @@
             },
             {
               "tooltip": "Dec 23, 2:28 PM: Tel had two shots on target in 71...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -24267,7 +24666,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 9:15 AM: Munoz is battling an illness ahead of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -24329,7 +24728,7 @@
             },
             {
               "tooltip": "Dec 23, 2:48 PM: Robertson has started each of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -24390,7 +24789,7 @@
             },
             {
               "tooltip": "Dec 23, 9:14 AM: Szoboszlai will hopefully recover fully...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -25096,7 +25495,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:43 PM: O'Reilly has started in six of his 13...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -25157,7 +25556,7 @@
             },
             {
               "tooltip": "Dec 23, 2:48 PM: Robertson has started each of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -25545,7 +25944,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:43 PM: O'Reilly has started in six of his 13...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -25676,10 +26075,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -25741,7 +26136,7 @@
             },
             {
               "tooltip": "Dec 23, 8:54 AM: Pedro (thigh) could return to the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -25944,10 +26339,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -26079,7 +26470,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 12:22 PM: Aina has made seven Premier League...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -26141,7 +26532,7 @@
             },
             {
               "tooltip": "Dec 23, 9:14 AM: Szoboszlai will hopefully recover fully...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -26265,7 +26656,7 @@
             },
             {
               "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -26468,7 +26859,7 @@
             },
             {
               "tooltip": "Dec 23, 8:44 AM: Stach is dealing with a rib injury and...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -26602,7 +26993,7 @@
             },
             {
               "tooltip": "Dec 23, 8:44 AM: Stach is dealing with a rib injury and...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -26793,7 +27184,7 @@
             },
             {
               "tooltip": "Dec 23, 2:28 PM: Tel had two shots on target in 71...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -26931,10 +27322,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 20, 7:04 PM: Kinsky recorded five saves and allowed...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -26992,10 +27379,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Truffert generated one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -27123,10 +27506,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -27184,7 +27563,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 12:22 PM: Aina has made seven Premier League...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -27305,10 +27684,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 19, 3:10 PM: Silva scored one goal to go with four...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -27431,8 +27806,8 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 18, 9:23 AM: Sarr (groin) has resumed running but...",
-              "typeId": "9"
+              "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -27807,7 +28182,7 @@
             },
             {
               "tooltip": "Dec 23, 9:02 AM: Brobbey appears to be set for another...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -28250,7 +28625,7 @@
             },
             {
               "tooltip": "Dec 17, 1:38 PM: Garcia has scored one goal without...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -28497,7 +28872,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:43 PM: O'Reilly has started in six of his 13...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -28618,10 +28993,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 12:54 PM: Maguire recorded seven shots (one on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -28680,10 +29051,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 22, 8:57 AM: Martinez made one save and allowed two...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -28818,7 +29185,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 12:22 PM: Aina has made seven Premier League...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -28884,7 +29251,7 @@
             },
             {
               "tooltip": "Dec 23, 8:44 AM: Stach is dealing with a rib injury and...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -28948,7 +29315,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 9:15 AM: Munoz is battling an illness ahead of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -29014,7 +29381,7 @@
             },
             {
               "tooltip": "Dec 23, 8:44 AM: Stach is dealing with a rib injury and...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -29079,7 +29446,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 9:15 AM: Munoz is battling an illness ahead of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -29141,7 +29508,7 @@
             },
             {
               "tooltip": "Dec 23, 11:39 AM: Mateta (hamstring) is out for Sunday's...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -29273,7 +29640,7 @@
             },
             {
               "tooltip": "Dec 23, 8:44 AM: Stach is dealing with a rib injury and...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -29733,7 +30100,7 @@
             },
             {
               "tooltip": "Dec 23, 9:46 AM: Saka (quadriceps) has entered the final...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -29992,7 +30359,7 @@
             },
             {
               "tooltip": "Dec 23, 8:40 AM: Gudmundsson is struggling with an...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -30189,7 +30556,7 @@
             },
             {
               "tooltip": "Dec 23, 8:40 AM: Gudmundsson is struggling with an...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -30565,12 +30932,12 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Ankle - Out for next game - Expected return Dec 30",
-              "typeId": "30"
+              "tooltip": "Ankle - Late fitness test (Game-time decision) - Expected return Dec 27",
+              "typeId": "1"
             },
             {
               "tooltip": "Dec 23, 11:43 AM: Strand Larsen is out for Sunday's match...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -30641,8 +31008,8 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 18, 9:23 AM: Sarr (groin) has resumed running but...",
-              "typeId": "9"
+              "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -30832,10 +31199,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Truffert generated one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -31022,7 +31385,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:43 PM: O'Reilly has started in six of his 13...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -31214,8 +31577,8 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 18, 9:23 AM: Sarr (groin) has resumed running but...",
-              "typeId": "9"
+              "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -31409,8 +31772,8 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 18, 9:23 AM: Sarr (groin) has resumed running but...",
-              "typeId": "9"
+              "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -32011,7 +32374,7 @@
             },
             {
               "tooltip": "Dec 23, 9:02 AM: Brobbey appears to be set for another...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -32071,10 +32434,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -32202,10 +32561,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -32919,7 +33274,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:43 PM: O'Reilly has started in six of his 13...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -33047,10 +33402,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 20, 5:51 PM: Grealish registered two crosses (zero...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -33179,10 +33530,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 20, 5:51 PM: Grealish registered two crosses (zero...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -33242,10 +33589,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 15, 5:55 PM: Ajayi registered one cross (zero...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -33436,7 +33779,7 @@
             },
             {
               "tooltip": "Dec 23, 9:51 AM: Lewis-Potter (leg) was not on the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -33562,7 +33905,7 @@
           "icons": [
             {
               "tooltip": "Dec 17, 12:22 PM: Aina has made seven Premier League...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -33685,7 +34028,7 @@
             },
             {
               "tooltip": "Dec 23, 9:02 AM: Brobbey appears to be set for another...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -34316,7 +34659,7 @@
             },
             {
               "tooltip": "Dec 23, 9:14 AM: Szoboszlai will hopefully recover fully...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -34576,7 +34919,7 @@
             },
             {
               "tooltip": "Dec 23, 9:14 AM: Szoboszlai will hopefully recover fully...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -35221,7 +35564,7 @@
             },
             {
               "tooltip": "Dec 23, 9:14 AM: Szoboszlai will hopefully recover fully...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -35283,7 +35626,7 @@
             },
             {
               "tooltip": "Dec 23, 9:14 AM: Szoboszlai will hopefully recover fully...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -35409,7 +35752,7 @@
             },
             {
               "tooltip": "Dec 23, 9:14 AM: Szoboszlai will hopefully recover fully...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -36522,7 +36865,7 @@
             },
             {
               "tooltip": "Dec 23, 9:14 AM: Szoboszlai will hopefully recover fully...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -36970,7 +37313,7 @@
             },
             {
               "tooltip": "Dec 23, 8:37 AM: Okafor (groin) resumed team training...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -37414,7 +37757,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:24 PM: Foden has gone unused in three of the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -37731,7 +38074,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:24 PM: Foden has gone unused in three of the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -37856,7 +38199,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:24 PM: Foden has gone unused in three of the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -38117,7 +38460,7 @@
             },
             {
               "tooltip": "Dec 23, 9:51 AM: Lewis-Potter (leg) was not on the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -38178,10 +38521,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 20, 5:51 PM: Grealish registered two crosses (zero...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -38239,7 +38578,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 1:43 PM: O'Reilly has started in six of his 13...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -38622,10 +38961,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 22, 8:48 AM: Suzuki recorded five saves and secured...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -38827,7 +39162,7 @@
             },
             {
               "tooltip": "Dec 23, 8:44 AM: Stach is dealing with a rib injury and...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -38892,7 +39227,7 @@
             },
             {
               "tooltip": "Dec 23, 8:44 AM: Stach is dealing with a rib injury and...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -39161,10 +39496,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 19, 3:10 PM: Silva scored one goal to go with four...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -40045,7 +40376,7 @@
             },
             {
               "tooltip": "Dec 23, 9:14 AM: Szoboszlai will hopefully recover fully...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -40104,10 +40435,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 11:53 AM: Muharemovic had one shot (one on goal)...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -40178,7 +40505,7 @@
             },
             {
               "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -40375,7 +40702,7 @@
             },
             {
               "tooltip": "Dec 23, 9:17 AM: Jacquet is ill but still hopeful to...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -40501,10 +40828,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 20, 10:20 PM: Rashford assisted once to go with three...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -40829,10 +41152,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -40889,7 +41208,7 @@
           "icons": [
             {
               "tooltip": "Dec 23, 2:12 PM: Marmoush, who has been benched for the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -41345,7 +41664,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -42819,7 +43138,7 @@
             },
             {
               "tooltip": "Dec 23, 8:52 AM: James (knee) is expected to remain...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -42878,10 +43197,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 12:13 PM: Shaw had one cross (zero accurate) and...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -42944,7 +43259,7 @@
             },
             {
               "tooltip": "Dec 23, 9:51 AM: Lewis-Potter (leg) was not on the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -43633,12 +43948,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Undisclosed - Late fitness test (Game-time decision) - Expected return Dec 26",
-              "typeId": "1"
-            },
-            {
-              "tooltip": "Dec 20, 9:29 AM: Davis was forced off in the 20th minute...",
-              "typeId": "9"
+              "tooltip": "Dec 24, 11:19 AM: Davis (illness) appears to be an option...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -43765,10 +44076,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 20, 10:20 PM: Rashford assisted once to go with three...",
-              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -43830,7 +44137,7 @@
             },
             {
               "tooltip": "Dec 23, 9:17 AM: Jacquet is ill but still hopeful to...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -44090,7 +44397,7 @@
             },
             {
               "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -44782,10 +45089,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Truffert generated one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -44851,10 +45154,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 13, 11:53 AM: Muharemovic had one shot (one on goal)...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -44913,10 +45212,6 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 14, 5:23 AM: Truffert generated one shot (zero on...",
-              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -45045,7 +45340,7 @@
             },
             {
               "tooltip": "Dec 17, 1:34 PM: Castagne has recorded one assist across...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -45166,7 +45461,7 @@
             },
             {
               "tooltip": "Dec 23, 9:02 AM: Brobbey appears to be set for another...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
