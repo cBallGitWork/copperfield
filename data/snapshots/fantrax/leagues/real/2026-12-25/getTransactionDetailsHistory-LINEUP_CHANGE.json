@@ -3,7 +3,7 @@
     "totalNumPages": 4,
     "pageNumber": 1,
     "maxResultsPerPage": 100,
-    "totalNumResults": 324
+    "totalNumResults": 328
   },
   "filterSettings": {
     "positionOrGroup": "ALL",
@@ -248,6 +248,521 @@
       ]
     },
     "rows": [
+      {
+        "scorer": {
+          "teamName": "Arsenal",
+          "urlName": "riccardo-calafiori",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
+          "scorerId": "06nu7",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 14, 5:26 AM: Calafiori recorded one tackle (one won)...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110000",
+          "name": "Riccardo Calafiori",
+          "teamShortName": "ARS",
+          "shortName": "R. Calafiori"
+        },
+        "executed": true,
+        "numInGroup": 2,
+        "txSetId": "vl52hu2tmy3i2yq3",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "AtleticoTimHortons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "uexqrijomu8l5asi"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Fri Dec 25, 2026, 4:26PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Aston Villa",
+          "urlName": "ian-maatsen",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Aston_Villa.png",
+          "scorerId": "052cb",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 14, 10:56 AM: Maatsen had one shot (zero on goal) and...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110011",
+          "name": "Ian Maatsen",
+          "teamShortName": "AVL",
+          "shortName": "I. Maatsen"
+        },
+        "executed": true,
+        "txSetId": "vl52hu2tmy3i2yq3",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "AtleticoTimHortons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "uexqrijomu8l5asi"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Sunderland",
+          "urlName": "robin-roefs",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Sunderland.png",
+          "scorerId": "06znb",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "704"
+          ],
+          "defaultPosId": "704",
+          "posShortNames": "G",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 7:40 PM: Roefs had two saves and allowed two...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "704"
+          ],
+          "teamId": "110141",
+          "name": "Robin Roefs",
+          "teamShortName": "SUN",
+          "shortName": "R. Roefs"
+        },
+        "executed": true,
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "tlrhbpvcmy3gikrs",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "domeitalycoach",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "0g0j5mkomuqqwsbu"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Fri Dec 25, 2026, 3:42PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Manchester City",
+          "urlName": "gianluigi-donnarumma",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_City.png",
+          "scorerId": "070hs",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "704"
+          ],
+          "defaultPosId": "704",
+          "posShortNames": "G",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 2:55 PM: Donnarumma made three saves and allowed...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "704"
+          ],
+          "teamId": "110080",
+          "name": "Gianluigi Donnarumma",
+          "teamShortName": "MCI",
+          "shortName": "G. Donnarumma"
+        },
+        "executed": true,
+        "disabled": true,
+        "txSetId": "tlrhbpvcmy3gikrs",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "domeitalycoach",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "0g0j5mkomuqqwsbu"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Sunderland",
+          "urlName": "trai-hume",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Sunderland.png",
+          "scorerId": "06v0g",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 8:05 PM: Hume assisted twice to go with four...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110141",
+          "name": "Trai Hume",
+          "teamShortName": "SUN",
+          "shortName": "T. Hume"
+        },
+        "executed": true,
+        "numInGroup": 2,
+        "txSetId": "bhdzwo5mmy3cmnfh",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Truffle Pigs",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "aekx2715mtzgcl3f"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Fri Dec 25, 2026, 1:53PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Crystal Palace",
+          "urlName": "dario-osorio",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
+          "scorerId": "0794e",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 8:36 PM: Osorio scored two goals to go with two...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110045",
+          "name": "Dario Osorio",
+          "teamShortName": "CRY",
+          "shortName": "D. Osorio"
+        },
+        "executed": true,
+        "txSetId": "bhdzwo5mmy3cmnfh",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Truffle Pigs",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "aekx2715mtzgcl3f"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Brighton",
+          "urlName": "jack-hinshelwood",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brighton_and_Hove_Albion.png",
+          "scorerId": "067ys",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 5:20 PM: Hinshelwood recorded six shots (three...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110240",
+          "name": "Jack Hinshelwood",
+          "teamShortName": "BHA",
+          "shortName": "J. Hinshelwood"
+        },
+        "executed": true,
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "1z96xcm1my3bpjq2",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Fri Dec 25, 2026, 1:27PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Chelsea",
+          "urlName": "moises-caicedo",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Chelsea.png",
+          "scorerId": "05rb8",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 17, 8:57 AM: Caicedo (knock) is available for...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110040",
+          "name": "Moises Caicedo",
+          "teamShortName": "CHE",
+          "shortName": "Moises Caicedo"
+        },
+        "executed": true,
+        "disabled": true,
+        "txSetId": "1z96xcm1my3bpjq2",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "17",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
       {
         "scorer": {
           "teamName": "Manchester City",
@@ -2793,7 +3308,7 @@
             },
             {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -3180,7 +3695,7 @@
             },
             {
               "tooltip": "Dec 24, 11:47 AM: Lindelof (hamstring) is nearing a...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -3494,7 +4009,7 @@
           "icons": [
             {
               "tooltip": "Dec 18, 8:45 AM: Jesus (illness) has recovered and is...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -5626,7 +6141,7 @@
           "icons": [
             {
               "tooltip": "Dec 18, 8:45 AM: Jesus (illness) has recovered and is...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -6481,7 +6996,7 @@
             },
             {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -13829,7 +14344,7 @@
           "icons": [
             {
               "tooltip": "Dec 18, 8:45 AM: Jesus (illness) has recovered and is...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -14997,7 +15512,7 @@
             },
             {
               "tooltip": "Dec 24, 11:19 AM: Davis (illness) appears to be an option...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20121,7 +20636,7 @@
             },
             {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -22647,7 +23162,7 @@
             },
             {
               "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -22708,7 +23223,7 @@
             },
             {
               "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -25689,7 +26204,7 @@
             },
             {
               "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -26386,7 +26901,7 @@
             },
             {
               "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -28211,7 +28726,7 @@
             },
             {
               "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -31421,7 +31936,7 @@
             },
             {
               "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -31994,7 +32509,7 @@
             },
             {
               "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -32189,7 +32704,7 @@
             },
             {
               "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -32395,7 +32910,7 @@
             },
             {
               "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -33186,7 +33701,7 @@
             },
             {
               "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -35156,7 +35671,7 @@
             },
             {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -36701,7 +37216,7 @@
             },
             {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -36902,7 +37417,7 @@
             },
             {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -37554,7 +38069,7 @@
             },
             {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -38130,7 +38645,7 @@
             },
             {
               "tooltip": "Dec 18, 7:27 AM: Branthwaite was rested for Thursday's...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -43212,7 +43727,7 @@
           "icons": [
             {
               "tooltip": "Dec 18, 9:24 AM: Ruggeri (hamstring) is training...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -43529,7 +44044,7 @@
           "icons": [
             {
               "tooltip": "Dec 18, 3:32 PM: Maeda has been an unused substitute in...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -44413,7 +44928,7 @@
             },
             {
               "tooltip": "Dec 24, 11:19 AM: Davis (illness) appears to be an option...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,

@@ -3,7 +3,7 @@
     "totalNumPages": 2,
     "pageNumber": 1,
     "maxResultsPerPage": 100,
-    "totalNumResults": 185
+    "totalNumResults": 187
   },
   "filterSettings": {
     "positionOrGroup": "ALL",
@@ -234,6 +234,243 @@
       ]
     },
     "rows": [
+      {
+        "scorer": {
+          "teamName": "Crystal Palace",
+          "urlName": "dario-osorio",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
+          "scorerId": "0794e",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 8:36 PM: Osorio scored two goals to go with two...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110045",
+          "name": "Dario Osorio",
+          "teamShortName": "CRY",
+          "shortName": "D. Osorio"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "numInGroup": 2,
+        "txSetId": "eiqw98rzmy3ckybu",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Truffle Pigs",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "aekx2715mtzgcl3f"
+          },
+          {
+            "align": "LEFT",
+            "content": "Fri Dec 25, 2026, 1:52PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Arsenal",
+          "urlName": "noni-madueke",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
+          "scorerId": "068n8",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 14, 5:25 AM: Madueke registered two shots (zero on...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110000",
+          "name": "Noni Madueke",
+          "teamShortName": "ARS",
+          "shortName": "N. Madueke"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "txSetId": "eiqw98rzmy3ckybu",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "17",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Liverpool",
+          "urlName": "treymaurice-nyoni",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
+          "scorerId": "06hze",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 16, 7:38 PM: Nyoni produced one goal from two shots...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110070",
+          "name": "Treymaurice Nyoni",
+          "teamShortName": "LIV",
+          "shortName": "T. Nyoni"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "o4m28mcnmy3bp632",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Fri Dec 25, 2026, 1:27PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "17",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Bournemouth",
+          "urlName": "alex-scott",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
+          "scorerId": "06f8y",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110034",
+          "name": "Alex Scott",
+          "teamShortName": "BOU",
+          "shortName": "A. Scott"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "disabled": true,
+        "txSetId": "o4m28mcnmy3bp632",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "17",
+            "key": "week"
+          }
+        ]
+      },
       {
         "scorer": {
           "teamName": "Everton",
@@ -6609,7 +6846,7 @@
             },
             {
               "tooltip": "Dec 24, 11:19 AM: Davis (illness) appears to be an option...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7256,7 +7493,7 @@
             },
             {
               "tooltip": "Dec 24, 11:19 AM: Davis (illness) appears to be an option...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7367,7 +7604,7 @@
           "icons": [
             {
               "tooltip": "Dec 18, 8:45 AM: Jesus (illness) has recovered and is...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -10316,7 +10553,7 @@
             },
             {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -12846,7 +13083,7 @@
             },
             {
               "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12898,7 +13135,7 @@
             },
             {
               "tooltip": "Dec 24, 11:47 AM: Lindelof (hamstring) is nearing a...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13918,7 +14155,7 @@
             },
             {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -18584,7 +18821,7 @@
             },
             {
               "tooltip": "Dec 18, 9:30 AM: Ajer (illness) is available for...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -19487,7 +19724,7 @@
             },
             {
               "tooltip": "Dec 24, 11:19 AM: Davis (illness) appears to be an option...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -19598,7 +19835,7 @@
           "icons": [
             {
               "tooltip": "Dec 18, 3:32 PM: Maeda has been an unused substitute in...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -20192,7 +20429,7 @@
           "icons": [
             {
               "tooltip": "Dec 18, 9:24 AM: Ruggeri (hamstring) is training...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -21533,7 +21770,7 @@
           "icons": [
             {
               "tooltip": "Dec 18, 9:24 AM: Ruggeri (hamstring) is training...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,

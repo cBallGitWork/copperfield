@@ -113,7 +113,7 @@
         {
           "id": "06v0g",
           "position": "D",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "06xzd",
@@ -126,11 +126,6 @@
           "status": "ACTIVE"
         },
         {
-          "id": "068n8",
-          "position": "M",
-          "status": "ACTIVE"
-        },
-        {
           "id": "07942",
           "position": "F",
           "status": "RESERVE"
@@ -139,6 +134,11 @@
           "id": "05gcr",
           "position": "M",
           "status": "ACTIVE"
+        },
+        {
+          "id": "0794e",
+          "position": "M",
+          "status": "RESERVE"
         },
         {
           "id": "06fv8",
@@ -432,7 +432,7 @@
         {
           "id": "052cb",
           "position": "D",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "0639x",
@@ -447,7 +447,7 @@
         {
           "id": "06nu7",
           "position": "D",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "06cms",
@@ -481,6 +481,11 @@
           "status": "RESERVE"
         },
         {
+          "id": "06hze",
+          "position": "M",
+          "status": "ACTIVE"
+        },
+        {
           "id": "078wo",
           "position": "D",
           "status": "ACTIVE"
@@ -493,7 +498,7 @@
         {
           "id": "067ys",
           "position": "M",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "032f9",
@@ -516,11 +521,6 @@
           "status": "ACTIVE"
         },
         {
-          "id": "06f8y",
-          "position": "M",
-          "status": "ACTIVE"
-        },
-        {
           "id": "05l8q",
           "position": "M",
           "status": "ACTIVE"
@@ -528,7 +528,7 @@
         {
           "id": "05rb8",
           "position": "M",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         }
       ],
       "salaryCap": 200
@@ -741,7 +741,7 @@
         {
           "id": "06znb",
           "position": "G",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "05o2p",
@@ -756,7 +756,7 @@
         {
           "id": "070hs",
           "position": "G",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         }
       ],
       "salaryCap": 200
