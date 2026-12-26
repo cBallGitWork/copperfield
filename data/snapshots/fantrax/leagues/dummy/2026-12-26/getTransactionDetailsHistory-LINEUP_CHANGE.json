@@ -266,6 +266,10 @@
             {
               "tooltip": "Expected to play in upcoming/current game",
               "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 8:12 PM: Henderson made three saves and allowed...",
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -318,7 +322,6 @@
           "urlName": "merlin-rohl",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Everton.png",
           "scorerId": "070hi",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -327,10 +330,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 20, 5:54 PM: Rohl registered three tackles (zero...",
               "typeId": "9"
