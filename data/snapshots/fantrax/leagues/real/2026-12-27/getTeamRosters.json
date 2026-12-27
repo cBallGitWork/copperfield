@@ -1,5 +1,5 @@
 {
-  "period": 17,
+  "period": 18,
   "rosters": {
     "qgucu9dgmufwva1x": {
       "teamName": "its_ohi",
@@ -544,12 +544,12 @@
         {
           "id": "0793q",
           "position": "F",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "0792s",
           "position": "M",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "056iy",
@@ -563,7 +563,7 @@
         },
         {
           "id": "062p3",
-          "position": "M",
+          "position": "F",
           "status": "ACTIVE"
         },
         {
@@ -574,7 +574,7 @@
         {
           "id": "03ksl",
           "position": "D",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "05r9b",
@@ -599,7 +599,7 @@
         {
           "id": "072j3",
           "position": "F",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "06y26",
@@ -689,9 +689,9 @@
       "teamName": "domeitalycoach",
       "rosterItems": [
         {
-          "id": "05o4c",
-          "position": "D",
-          "status": "RESERVE"
+          "id": "062h7",
+          "position": "M",
+          "status": "ACTIVE"
         },
         {
           "id": "076d3",
@@ -711,7 +711,7 @@
         {
           "id": "06cmm",
           "position": "M",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "06fup",
@@ -739,6 +739,11 @@
           "status": "ACTIVE"
         },
         {
+          "id": "02m5l",
+          "position": "D",
+          "status": "RESERVE"
+        },
+        {
           "id": "06znb",
           "position": "G",
           "status": "ACTIVE"
@@ -752,11 +757,6 @@
           "id": "068yc",
           "position": "M",
           "status": "ACTIVE"
-        },
-        {
-          "id": "070hs",
-          "position": "G",
-          "status": "RESERVE"
         }
       ],
       "salaryCap": 200

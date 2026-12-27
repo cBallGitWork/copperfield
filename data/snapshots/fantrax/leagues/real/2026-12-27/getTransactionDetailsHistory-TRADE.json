@@ -247,7 +247,6 @@
           "urlName": "declan-rice",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "04agz",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -256,10 +255,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 20, 10:41 PM: Rice had one cross (one accurate), two...",
               "typeId": "9"
@@ -317,7 +312,6 @@
           "urlName": "bruno-miguel-borges-fernandes",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_United.png",
           "scorerId": "05gcr",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -327,12 +321,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
-            {
-              "tooltip": "Dec 20, 10:13 PM: Fernandes scored two goals to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 27, 3:55 PM: Fernandes assisted once to go with...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -458,7 +448,7 @@
           "icons": [
             {
               "tooltip": "Dec 26, 3:28 PM: Barry registered three shots (none on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
