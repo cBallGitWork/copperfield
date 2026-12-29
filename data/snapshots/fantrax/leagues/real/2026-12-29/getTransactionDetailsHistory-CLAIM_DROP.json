@@ -1,9 +1,9 @@
 {
   "paginatedResultSet": {
-    "totalNumPages": 2,
+    "totalNumPages": 3,
     "pageNumber": 1,
     "maxResultsPerPage": 100,
-    "totalNumResults": 193
+    "totalNumResults": 201
   },
   "filterSettings": {
     "positionOrGroup": "ALL",
@@ -234,6 +234,961 @@
       ]
     },
     "rows": [
+      {
+        "scorer": {
+          "teamName": "Newcastle United",
+          "urlName": "dan-burn",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
+          "scorerId": "02lsa",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 26, 1:51 PM: Burn (ankle) is available and in the...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110101",
+          "name": "Dan Burn",
+          "teamShortName": "NEW",
+          "shortName": "D. Burn"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "numInGroup": 2,
+        "txSetId": "z2fncsormy8pdpxg",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "If anyone can, Bannan can",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "7to6xosimu8hyyw5"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 29, 2026, 7:49AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Nottingham Forest",
+          "urlName": "neco-williams",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Nottingham_Forest.png",
+          "scorerId": "05a6e",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 27, 3:01 PM: Williams generated five crosses (two...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110105",
+          "name": "Neco Williams",
+          "teamShortName": "NOT",
+          "shortName": "N. Williams"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "txSetId": "z2fncsormy8pdpxg",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Chelsea",
+          "urlName": "malo-gusto",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Chelsea.png",
+          "scorerId": "06clz",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 27, 11:14 AM: Gusto assisted once to go with one...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110040",
+          "name": "Malo Gusto",
+          "teamShortName": "CHE",
+          "shortName": "M. Gusto"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "FA",
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "fax7wdb9my8p8wr0",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "If anyone can, Bannan can",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "7to6xosimu8hyyw5"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 29, 2026, 7:45AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Everton",
+          "urlName": "tyler-dibling",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Everton.png",
+          "scorerId": "06195",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 14, 1:48 AM: Dibling scored one goal to go with five...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110050",
+          "name": "Tyler Dibling",
+          "teamShortName": "EVE",
+          "shortName": "T. Dibling"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "disabled": true,
+        "txSetId": "fax7wdb9my8p8wr0",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Leeds United",
+          "urlName": "nico-elvedi",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Leeds_United2.png",
+          "scorerId": "078wo",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 26, 3:40 PM: Elvedi recorded three tackles (one...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110261",
+          "name": "Nico Elvedi",
+          "teamShortName": "LEE",
+          "shortName": "N. Elvedi"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "WW",
+        "numInGroup": 2,
+        "txSetId": "28izv29vmy6s4dmf",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Cowthenbeef",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "7z8fy0pnmuogbtdw"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 29, 2026, 7:00AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Nottingham Forest",
+          "urlName": "daniel-munoz",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Nottingham_Forest.png",
+          "scorerId": "06jgi",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Knee - Late fitness test (Game-time decision) - Expected return Dec 30",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 28, 9:15 AM: Munoz has been struggling with a knee...",
+              "typeId": "14"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110105",
+          "name": "Daniel Munoz",
+          "teamShortName": "NOT",
+          "shortName": "D. Munoz"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "txSetId": "28izv29vmy6s4dmf",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Nottingham Forest",
+          "urlName": "dan-ndoye",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Nottingham_Forest.png",
+          "scorerId": "06zna",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "F",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Dec 27, 2:52 PM: Ndoye generated one shot (one on goal),...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "701"
+          ],
+          "teamId": "110105",
+          "name": "Dan Ndoye",
+          "teamShortName": "NOT",
+          "shortName": "D. Ndoye"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "WW",
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "komh4wlrmy5y94yz",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "domeitalycoach",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "0g0j5mkomuqqwsbu"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 29, 2026, 7:00AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Hull City",
+          "urlName": "regan-slater",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Hull_City_3.png",
+          "scorerId": "05o2p",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 3:13 PM: Slater recorded two crosses (zero...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110067",
+          "name": "Regan Slater",
+          "teamShortName": "HUL",
+          "shortName": "R. Slater"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "disabled": true,
+        "txSetId": "komh4wlrmy5y94yz",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Tottenham Hotspur",
+          "urlName": "pedro-porro",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
+          "scorerId": "05n07",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 15, 5:41 PM: Porro registered three shots (one on...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110160",
+          "name": "Pedro Porro",
+          "teamShortName": "TOT",
+          "shortName": "P. Porro"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "WW",
+        "numInGroup": 2,
+        "txSetId": "hk2l1plvmy72waat",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Bayern Bru",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "kpj0z744muh1qwtd"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 29, 2026, 7:00AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Newcastle United",
+          "urlName": "malick-thiaw",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
+          "scorerId": "0700p",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Head - Late fitness test (Game-time decision) - Expected return Dec 30",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 26, 7:13 PM: Thiaw (head) sustained a cut during...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110101",
+          "name": "Malick Thiaw",
+          "teamShortName": "NEW",
+          "shortName": "M. Thiaw"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "txSetId": "hk2l1plvmy72waat",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Manchester United",
+          "urlName": "youri-tielemans",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_United.png",
+          "scorerId": "04yo7",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 27, 3:49 PM: Tielemans scored one goal to go with...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110090",
+          "name": "Youri Tielemans",
+          "teamShortName": "MUN",
+          "shortName": "Y. Tielemans"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "WW",
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "5igjtrqfmy8iowaq",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "GlengarryHearts",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "syjkob6cmuobagfu"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 29, 2026, 7:00AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Chelsea",
+          "urlName": "emiliano-martinez",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Chelsea.png",
+          "scorerId": "02lz0",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "704"
+          ],
+          "defaultPosId": "704",
+          "posShortNames": "G",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 27, 11:08 AM: Martinez registered four saves and...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "704"
+          ],
+          "teamId": "110040",
+          "name": "Emiliano Martinez",
+          "teamShortName": "CHE",
+          "shortName": "Emiliano Martinez"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "disabled": true,
+        "txSetId": "5igjtrqfmy8iowaq",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Chelsea",
+          "urlName": "levi-colwill",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Chelsea.png",
+          "scorerId": "062p5",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 27, 12:14 PM: Colwill is available for Wednesday's...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110040",
+          "name": "Levi Colwill",
+          "teamShortName": "CHE",
+          "shortName": "L. Colwill"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "WW",
+        "numInGroup": 2,
+        "txSetId": "mhgmcu0emy7h9use",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "AtleticoTimHortons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "uexqrijomu8l5asi"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 29, 2026, 7:00AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Everton",
+          "urlName": "vitalii-mykolenko",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Everton.png",
+          "scorerId": "05ybq",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 20, 5:49 PM: Mykolenko recorded two crosses (one...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110050",
+          "name": "Vitalii Mykolenko",
+          "teamShortName": "EVE",
+          "shortName": "V. Mykolenko"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "txSetId": "mhgmcu0emy7h9use",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Newcastle United",
+          "urlName": "lukas-hornicek",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Newcastle_United.png",
+          "scorerId": "0788g",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "704"
+          ],
+          "defaultPosId": "704",
+          "posShortNames": "G",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 19, 12:19 PM: Hornicek registered two saves and...",
+              "typeId": "8"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "704"
+          ],
+          "teamId": "110101",
+          "name": "Lukas Hornícek",
+          "teamShortName": "NEW",
+          "shortName": "L. Hornícek"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "WW",
+        "disabled": true,
+        "numInGroup": 2,
+        "txSetId": "hacnadaumy7hoqgf",
+        "feesUsed": false,
+        "transactionCode": "CLAIM",
+        "transactionType": "Claim",
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Hazza Maguazza's Redempshazza",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "rowspan": 2,
+            "key": "team",
+            "teamId": "ipnp5y4mmu9j7kop"
+          },
+          {
+            "align": "LEFT",
+            "content": "Tue Dec 29, 2026, 7:00AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Tottenham Hotspur",
+          "urlName": "antonin-kinsky",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
+          "scorerId": "06r6s",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "704"
+          ],
+          "defaultPosId": "704",
+          "posShortNames": "G",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 26, 4:50 PM: Kinsky made three saves and kept a...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "704"
+          ],
+          "teamId": "110160",
+          "name": "Antonin Kinsky",
+          "teamShortName": "TOT",
+          "shortName": "A. Kinsky"
+        },
+        "resultCode": "EXECUTED",
+        "executed": true,
+        "result": {
+          "content": "Executed"
+        },
+        "claimType": "",
+        "disabled": true,
+        "txSetId": "hacnadaumy7hoqgf",
+        "feesUsed": false,
+        "transactionCode": "DROP",
+        "transactionType": "Drop",
+        "deleted": false,
+        "cells": [
+          {
+            "content": "18",
+            "key": "week"
+          }
+        ]
+      },
       {
         "scorer": {
           "teamName": "Hull City",
@@ -547,7 +1502,6 @@
           "urlName": "viktor-gyokeres",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "04tsb",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -556,10 +1510,6 @@
           "posShortNames": "F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Gyokeres generated one shot (one on...",
               "typeId": "8"
@@ -613,7 +1563,7 @@
             },
             {
               "tooltip": "Dec 28, 7:25 AM: Mendy (hamstring) is a doubt for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -666,7 +1616,6 @@
           "urlName": "adam-wharton",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06jgs",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -675,10 +1624,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 27, 4:47 PM: Wharton recorded one cross (zero...",
               "typeId": "9"
@@ -954,7 +1899,6 @@
           "urlName": "dario-osorio",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "0794e",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -963,10 +1907,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 27, 5:02 PM: Osorio recorded one shot (zero on goal)...",
               "typeId": "9"
@@ -1021,7 +1961,6 @@
           "urlName": "noni-madueke",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "068n8",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -1031,10 +1970,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Madueke registered two shots (zero on...",
               "typeId": "8"
@@ -2701,7 +3636,6 @@
           "urlName": "eberechi-eze",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "05nt6",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -2710,10 +3644,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Eze registered one shot (one on goal),...",
               "typeId": "8"
@@ -3539,7 +4469,6 @@
           "urlName": "tyrick-mitchell",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "05akv",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -3548,10 +4477,6 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 27, 12:56 PM: Mitchell (knee) is in the starting XI...",
               "typeId": "9"
@@ -4737,7 +5662,6 @@
           "urlName": "jorgen-strand-larsen",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06mow",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -4746,10 +5670,6 @@
           "posShortNames": "F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 27, 1:01 PM: Strand Larsen (ankle) is on the bench...",
               "typeId": "9"
@@ -4790,7 +5710,6 @@
           "urlName": "eberechi-eze",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "05nt6",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -4799,10 +5718,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Eze registered one shot (one on goal),...",
               "typeId": "8"
@@ -5141,7 +6056,6 @@
           "urlName": "adam-wharton",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06jgs",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -5150,10 +6064,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 27, 4:47 PM: Wharton recorded one cross (zero...",
               "typeId": "9"
@@ -5262,7 +6172,6 @@
           "urlName": "yeremy-pino",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "070f9",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -5271,10 +6180,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 20, 8:28 PM: Pino assisted once to go with one shot...",
               "typeId": "8"
@@ -5338,8 +6243,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 12:54 PM: Zirkzee had one shot (zero on goal),...",
-              "typeId": "8"
+              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 30",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 29, 6:58 AM: Zirkzee (illness) was absent from...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -5496,7 +6405,6 @@
           "urlName": "daichi-kamada",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06mnc",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -5505,10 +6413,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 27, 4:55 PM: Kamada assisted once to go with one...",
               "typeId": "9"
@@ -5984,7 +6888,7 @@
             },
             {
               "tooltip": "Dec 22, 6:30 AM: Gomes will serve a two-match suspension...",
-              "typeId": "9"
+              "typeId": "8"
             }
           ],
           "rookie": false,
@@ -6208,8 +7112,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 12:54 PM: Zirkzee had one shot (zero on goal),...",
-              "typeId": "8"
+              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Dec 30",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 29, 6:58 AM: Zirkzee (illness) was absent from...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -7464,7 +8372,7 @@
             },
             {
               "tooltip": "Dec 28, 1:16 AM: Grealish is ineligible to face his...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7517,7 +8425,7 @@
             },
             {
               "tooltip": "Dec 28, 1:16 AM: Grealish is ineligible to face his...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8299,8 +9207,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 27, 1:12 PM: Dorgu would ask for a substitute and be...",
-              "typeId": "9"
+              "tooltip": "Dec 29, 6:49 AM: Dorgu (undisclosed) participated in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9121,7 +10029,7 @@
           "icons": [
             {
               "tooltip": "Dec 28, 7:08 AM: Okafor is progressing well in his...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9856,7 +10764,6 @@
           "urlName": "jorgen-strand-larsen",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06mow",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -9865,10 +10772,6 @@
           "posShortNames": "F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 27, 1:01 PM: Strand Larsen (ankle) is on the bench...",
               "typeId": "9"
@@ -9982,7 +10885,7 @@
           "icons": [
             {
               "tooltip": "Dec 28, 7:08 AM: Okafor is progressing well in his...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11161,8 +12064,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 27, 1:12 PM: Dorgu would ask for a substitute and be...",
-              "typeId": "9"
+              "tooltip": "Dec 29, 6:49 AM: Dorgu (undisclosed) participated in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -12056,7 +12959,7 @@
             },
             {
               "tooltip": "Dec 28, 7:07 AM: Stach (ribs) is questionable for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13041,7 +13944,6 @@
           "urlName": "noni-madueke",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "068n8",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -13051,10 +13953,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Madueke registered two shots (zero on...",
               "typeId": "8"
@@ -13698,7 +14596,6 @@
           "urlName": "eberechi-eze",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "05nt6",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -13707,10 +14604,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Eze registered one shot (one on goal),...",
               "typeId": "8"
@@ -14523,7 +15416,6 @@
           "urlName": "noni-madueke",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "068n8",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -14533,10 +15425,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Madueke registered two shots (zero on...",
               "typeId": "8"
@@ -15245,7 +16133,6 @@
           "urlName": "adam-wharton",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06jgs",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -15254,10 +16141,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 27, 4:47 PM: Wharton recorded one cross (zero...",
               "typeId": "9"
@@ -15600,7 +16483,6 @@
           "urlName": "daichi-kamada",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06mnc",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -15609,10 +16491,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 27, 4:55 PM: Kamada assisted once to go with one...",
               "typeId": "9"
@@ -15857,7 +16735,7 @@
             },
             {
               "tooltip": "Dec 28, 1:16 AM: Grealish is ineligible to face his...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -16494,7 +17372,6 @@
           "urlName": "eberechi-eze",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "05nt6",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -16503,10 +17380,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Eze registered one shot (one on goal),...",
               "typeId": "8"
@@ -16734,7 +17607,6 @@
           "urlName": "noni-madueke",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "068n8",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -16744,10 +17616,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Madueke registered two shots (zero on...",
               "typeId": "8"
@@ -16914,7 +17782,6 @@
           "urlName": "jorgen-strand-larsen",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06mow",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -16923,10 +17790,6 @@
           "posShortNames": "F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 27, 1:01 PM: Strand Larsen (ankle) is on the bench...",
               "typeId": "9"
@@ -17284,7 +18147,7 @@
           "icons": [
             {
               "tooltip": "Dec 28, 7:08 AM: Okafor is progressing well in his...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17559,7 +18422,6 @@
           "urlName": "jorgen-strand-larsen",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06mow",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -17568,10 +18430,6 @@
           "posShortNames": "F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 27, 1:01 PM: Strand Larsen (ankle) is on the bench...",
               "typeId": "9"
@@ -17983,7 +18841,6 @@
           "urlName": "eberechi-eze",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "05nt6",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -17992,10 +18849,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Eze registered one shot (one on goal),...",
               "typeId": "8"
@@ -18353,8 +19206,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 13, 6:38 PM: Palestra registered one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Undisclosed - Out for next game",
+              "typeId": "30"
+            },
+            {
+              "tooltip": "Dec 29, 8:04 AM: Palestra (undisclosed) will be...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -18745,7 +19602,7 @@
           "icons": [
             {
               "tooltip": "Dec 28, 7:08 AM: Okafor is progressing well in his...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -19271,12 +20128,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Knee - Late fitness test (Game-time decision) - Expected return Dec 30",
-              "typeId": "1"
+              "tooltip": "Knee - Out for next game - Expected return Jan 6",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 23, 8:52 AM: James (knee) is expected to remain...",
-              "typeId": "9"
+              "tooltip": "Dec 29, 8:05 AM: James (knee) will remain unavailable...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -19383,7 +20240,6 @@
           "urlName": "noni-madueke",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "068n8",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -19393,10 +20249,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Madueke registered two shots (zero on...",
               "typeId": "8"
@@ -19438,7 +20290,6 @@
           "urlName": "eberechi-eze",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "05nt6",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -19447,10 +20298,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Eze registered one shot (one on goal),...",
               "typeId": "8"
@@ -19505,7 +20352,6 @@
           "urlName": "yeremy-pino",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "070f9",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -19514,10 +20360,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 20, 8:28 PM: Pino assisted once to go with one shot...",
               "typeId": "8"
@@ -20758,7 +21600,7 @@
             },
             {
               "tooltip": "Dec 28, 7:06 AM: Gudmundsson (adductor) is questionable...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -21571,7 +22413,6 @@
           "urlName": "noni-madueke",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "068n8",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -21581,10 +22422,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Madueke registered two shots (zero on...",
               "typeId": "8"
@@ -21640,7 +22477,6 @@
           "urlName": "eberechi-eze",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "05nt6",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -21649,10 +22485,6 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 14, 5:25 AM: Eze registered one shot (one on goal),...",
               "typeId": "8"
@@ -21701,8 +22533,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 13, 6:38 PM: Palestra registered one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Undisclosed - Out for next game",
+              "typeId": "30"
+            },
+            {
+              "tooltip": "Dec 29, 8:04 AM: Palestra (undisclosed) will be...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -22007,8 +22843,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 13, 6:38 PM: Palestra registered one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Undisclosed - Out for next game",
+              "typeId": "30"
+            },
+            {
+              "tooltip": "Dec 29, 8:04 AM: Palestra (undisclosed) will be...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -22995,8 +23835,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 13, 6:38 PM: Palestra registered one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Undisclosed - Out for next game",
+              "typeId": "30"
+            },
+            {
+              "tooltip": "Dec 29, 8:04 AM: Palestra (undisclosed) will be...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -23066,8 +23910,8 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 27, 1:12 PM: Dorgu would ask for a substitute and be...",
-              "typeId": "9"
+              "tooltip": "Dec 29, 6:49 AM: Dorgu (undisclosed) participated in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
