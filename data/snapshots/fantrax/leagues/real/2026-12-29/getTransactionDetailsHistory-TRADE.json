@@ -247,6 +247,7 @@
           "urlName": "declan-rice",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "04agz",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -255,6 +256,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 27, 6:00 PM: Rice had one shot (one on goal), nine...",
               "typeId": "9"
@@ -375,7 +380,6 @@
           "urlName": "mohammed-kudus",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
           "scorerId": "06fv8",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -386,12 +390,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
+              "tooltip": "Knee - Late fitness test (Game-time decision) - Expected return Jan 3",
+              "typeId": "1"
             },
             {
-              "tooltip": "Dec 26, 4:43 PM: Kudus registered three shots (one on...",
-              "typeId": "9"
+              "tooltip": "Dec 29, 2:06 PM: Kudus is out for Tuesday's match...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -448,7 +452,6 @@
           "urlName": "thierno-barry",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Everton.png",
           "scorerId": "06ybp",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -457,10 +460,6 @@
           "posShortNames": "F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 26, 3:28 PM: Barry registered three shots (none on...",
               "typeId": "9"
@@ -512,7 +511,6 @@
           "urlName": "jeremy-doku",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Manchester_City.png",
           "scorerId": "06fup",
-          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -522,10 +520,6 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
-            {
-              "tooltip": "Expected to play in upcoming/current game",
-              "typeId": "32"
-            },
             {
               "tooltip": "Dec 26, 6:54 PM: Doku scored one goal to go with one...",
               "typeId": "9"
@@ -584,6 +578,7 @@
           "urlName": "eberechi-eze",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
           "scorerId": "05nt6",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -592,6 +587,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 14, 5:25 AM: Eze registered one shot (one on goal),...",
               "typeId": "8"
