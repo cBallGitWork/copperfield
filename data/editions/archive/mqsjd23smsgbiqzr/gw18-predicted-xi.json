@@ -4,7 +4,7 @@
   "leagueId": "mqsjd23smsgbiqzr",
   "period": 18,
   "gameweek": 18,
-  "filedAt": "2026-12-28T20:22:03.187Z",
+  "filedAt": "2026-12-29T15:45:27.318Z",
   "expiresAt": "2026-12-29T19:30:00Z",
   "leadsUntil": "2026-12-29T19:15:00.000Z",
   "edition": "The Form Guide",
@@ -13,7 +13,7 @@
   "deck": "Every club's expected starting eleven for the gameweek.",
   "body": "",
   "subjects": [
-    "predicted-xi:gw18:6efeef8e"
+    "predicted-xi:gw18:b8cd5a55"
   ],
   "image": null,
   "face": null,
@@ -54,14 +54,14 @@
               "xMins": 88
             },
             {
-              "name": "Boubacar Kamara",
-              "position": "DM",
-              "xMins": 83
-            },
-            {
               "name": "Ross Barkley",
               "position": "DM",
               "xMins": 7
+            },
+            {
+              "name": "Boubacar Kamara",
+              "position": "DM",
+              "xMins": 83
             },
             {
               "name": "John McGinn",
@@ -135,15 +135,16 @@
               "xMins": 79
             },
             {
-              "name": "Joe Gomez",
-              "position": "RB",
-              "xMins": 2
-            },
-            {
               "name": "Jeremy Jacquet",
               "position": "CB",
               "owner": "aekx2715mtzgcl3f",
               "xMins": 90
+            },
+            {
+              "name": "Ronald Araujo",
+              "position": "RB",
+              "owner": "aekx2715mtzgcl3f",
+              "xMins": 71
             },
             {
               "name": "Kostas Tsimikas",
@@ -316,12 +317,12 @@
             },
             {
               "name": "Josh Eccles",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Ankle"
             },
             {
               "name": "Haji Wright",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Lack of match fitness"
             }
           ]
@@ -398,8 +399,13 @@
           ],
           "news": [
             {
+              "name": "Mathias Jensen",
+              "status": "OUT",
+              "note": "Knock"
+            },
+            {
               "name": "Aaron Hickey",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Hamstring"
             },
             {
@@ -409,22 +415,22 @@
             },
             {
               "name": "Nathan Collins",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Knee"
             },
             {
               "name": "Callum Wilson",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Hamstring"
             },
             {
               "name": "Rico Henry",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Hip"
             },
             {
               "name": "Kaye Furo",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Foot"
             }
           ]
@@ -530,7 +536,7 @@
             },
             {
               "name": "Cheick Doucouré",
-              "status": "OUT"
+              "status": "Doubt"
             }
           ]
         },
@@ -829,15 +835,15 @@
               "xMins": 86
             },
             {
-              "name": "Gonzalo",
-              "position": "ST",
-              "xMins": 35
-            },
-            {
               "name": "Alex Iwobi",
               "position": "LW",
               "owner": "syjkob6cmuobagfu",
               "xMins": 76
+            },
+            {
+              "name": "Tom Cairney",
+              "position": "DM",
+              "xMins": 16
             },
             {
               "name": "Rodrigo Muniz",
@@ -1246,12 +1252,12 @@
             },
             {
               "name": "Exequiel Palacios",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Hamstring"
             },
             {
               "name": "Darnell Furlong",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Knee"
             }
           ]
@@ -1336,8 +1342,12 @@
               "note": "Back"
             },
             {
+              "name": "Marco Palestra",
+              "status": "OUT"
+            },
+            {
               "name": "Reece James",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Knee"
             },
             {
@@ -1381,10 +1391,9 @@
               "xMins": 79
             },
             {
-              "name": "Patrick Dorgu",
-              "position": "LW",
-              "status": "Doubt",
-              "xMins": 24
+              "name": "Diogo Dalot",
+              "position": "RB",
+              "xMins": 86
             },
             {
               "name": "Youri Tielemans",
@@ -1409,9 +1418,10 @@
               "xMins": 89
             },
             {
-              "name": "Mason Mount",
+              "name": "Patrick Dorgu",
               "position": "LW",
-              "xMins": 38
+              "status": "Doubt",
+              "xMins": 24
             },
             {
               "name": "Marcus Rashford",
@@ -1424,7 +1434,7 @@
             {
               "name": "Matheus Cunha",
               "owner": "qgucu9dgmufwva1x",
-              "status": "Doubt"
+              "status": "OUT"
             },
             {
               "name": "Lisandro Martínez",
@@ -1432,12 +1442,20 @@
             },
             {
               "name": "Leny Yoro",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Hamstring"
             },
             {
-              "name": "Matthijs de Ligt",
+              "name": "Mason Mount",
               "status": "Doubt"
+            },
+            {
+              "name": "Joshua Zirkzee",
+              "status": "Doubt"
+            },
+            {
+              "name": "Matthijs de Ligt",
+              "status": "OUT"
             },
             {
               "name": "Carlos Baleba",
@@ -1557,12 +1575,12 @@
             },
             {
               "name": "Omar Alderete",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Illness"
             },
             {
               "name": "Romaine Mundle",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Knee"
             },
             {
@@ -1654,7 +1672,7 @@
             },
             {
               "name": "Ewen Jaouen",
-              "status": "Doubt",
+              "status": "OUT",
               "note": "Hamstring"
             }
           ]
@@ -1844,7 +1862,8 @@
             },
             {
               "name": "Martin Dubravka",
-              "status": "OUT"
+              "status": "OUT",
+              "note": "Knee"
             },
             {
               "name": "Xavi",
@@ -1911,10 +1930,10 @@
               "xMins": 82
             },
             {
-              "name": "Jack Hinshelwood",
+              "name": "Yasin Ayari",
               "position": "AM",
-              "owner": "l5kunst8msgbirdf",
-              "xMins": 60
+              "owner": "0g0j5mkomuqqwsbu",
+              "xMins": 34
             },
             {
               "name": "Maxim De Cuyper",
