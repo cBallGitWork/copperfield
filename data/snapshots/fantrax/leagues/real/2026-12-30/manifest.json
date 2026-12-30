@@ -1,11 +1,11 @@
 {
-  "capturedAt": "2026-12-30T12:49:18.257Z",
+  "capturedAt": "2026-12-30T22:45:18.757Z",
   "leagueId": "mqsjd23smsgbiqzr",
   "reads": [
     {
       "method": "getLeagueInfo",
       "ok": true,
-      "bytes": 116225
+      "bytes": 116363
     },
     {
       "method": "getTeamRosters",
@@ -15,7 +15,7 @@
     {
       "method": "getStandings",
       "ok": true,
-      "bytes": 1919
+      "bytes": 1917
     },
     {
       "method": "getDraftResults",
@@ -25,17 +25,17 @@
     {
       "method": "getTransactionDetailsHistory-CLAIM_DROP",
       "ok": true,
-      "bytes": 662350
+      "bytes": 626898
     },
     {
       "method": "getTransactionDetailsHistory-TRADE",
       "ok": true,
-      "bytes": 25882
+      "bytes": 25378
     },
     {
       "method": "getTransactionDetailsHistory-LINEUP_CHANGE",
       "ok": true,
-      "bytes": 1359996
+      "bytes": 1310813
     }
   ]
 }
