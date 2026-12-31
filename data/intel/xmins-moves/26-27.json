@@ -1,13 +1,13 @@
 {
   "manifest": {
     "season": "26-27",
-    "gameweek": 16,
-    "exportedAt": "2026-12-18T17:45:59.098Z",
-    "rows": 27,
+    "gameweek": 18,
+    "exportedAt": "2026-12-31T16:14:46.429Z",
+    "rows": 28,
     "sources": [
       {
         "path": "data/intel/projections/26-27.json",
-        "mtime": "2026-12-18T17:45:15.159973+00:00"
+        "mtime": "2026-12-31T16:07:53.139900+00:00"
       }
     ]
   },
@@ -10698,6 +10698,963 @@
           "code": 616077,
           "before": 16,
           "after": 5
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T16:07:53.139Z",
+      "since": "2026-12-18T17:45:15.159Z",
+      "gameweek": 18,
+      "moves": [
+        {
+          "code": 97032,
+          "before": 89,
+          "after": 1
+        },
+        {
+          "code": 544877,
+          "before": 87,
+          "after": 0
+        },
+        {
+          "code": 184667,
+          "before": 86,
+          "after": 0
+        },
+        {
+          "code": 494521,
+          "before": 80,
+          "after": 0
+        },
+        {
+          "code": 441264,
+          "before": 77,
+          "after": 0
+        },
+        {
+          "code": 210462,
+          "before": 16,
+          "after": 88
+        },
+        {
+          "code": 469266,
+          "before": 71,
+          "after": 0
+        },
+        {
+          "code": 661888,
+          "before": 71,
+          "after": 0
+        },
+        {
+          "code": 231747,
+          "before": 70,
+          "after": 0
+        },
+        {
+          "code": 551226,
+          "before": 2,
+          "after": 71
+        },
+        {
+          "code": 243298,
+          "before": 80,
+          "after": 14
+        },
+        {
+          "code": 540324,
+          "before": 13,
+          "after": 79
+        },
+        {
+          "code": 230001,
+          "before": 1,
+          "after": 66
+        },
+        {
+          "code": 223340,
+          "before": 63,
+          "after": 0
+        },
+        {
+          "code": 432714,
+          "before": 0,
+          "after": 63
+        },
+        {
+          "code": 218543,
+          "before": 60,
+          "after": 0
+        },
+        {
+          "code": 437499,
+          "before": 28,
+          "after": 88
+        },
+        {
+          "code": 448089,
+          "before": 60,
+          "after": 0
+        },
+        {
+          "code": 171287,
+          "before": 2,
+          "after": 61
+        },
+        {
+          "code": 196100,
+          "before": 23,
+          "after": 82
+        },
+        {
+          "code": 591386,
+          "before": 15,
+          "after": 74
+        },
+        {
+          "code": 470315,
+          "before": 5,
+          "after": 63
+        },
+        {
+          "code": 547701,
+          "before": 82,
+          "after": 26
+        },
+        {
+          "code": 88894,
+          "before": 7,
+          "after": 62
+        },
+        {
+          "code": 93605,
+          "before": 76,
+          "after": 21
+        },
+        {
+          "code": 199796,
+          "before": 18,
+          "after": 73
+        },
+        {
+          "code": 432422,
+          "before": 33,
+          "after": 86
+        },
+        {
+          "code": 620109,
+          "before": 52,
+          "after": 0
+        },
+        {
+          "code": 466052,
+          "before": 7,
+          "after": 55
+        },
+        {
+          "code": 550864,
+          "before": 48,
+          "after": 0
+        },
+        {
+          "code": 570794,
+          "before": 41,
+          "after": 89
+        },
+        {
+          "code": 604211,
+          "before": 2,
+          "after": 49
+        },
+        {
+          "code": 184341,
+          "before": 38,
+          "after": 84
+        },
+        {
+          "code": 84450,
+          "before": 45,
+          "after": 0
+        },
+        {
+          "code": 204968,
+          "before": 59,
+          "after": 14
+        },
+        {
+          "code": 227444,
+          "before": 20,
+          "after": 65
+        },
+        {
+          "code": 482609,
+          "before": 13,
+          "after": 58
+        },
+        {
+          "code": 199798,
+          "before": 25,
+          "after": 69
+        },
+        {
+          "code": 575901,
+          "before": 0,
+          "after": 44
+        },
+        {
+          "code": 241117,
+          "before": 12,
+          "after": 55
+        },
+        {
+          "code": 435997,
+          "before": 0,
+          "after": 43
+        },
+        {
+          "code": 613221,
+          "before": 26,
+          "after": 69
+        },
+        {
+          "code": 216094,
+          "before": 4,
+          "after": 46
+        },
+        {
+          "code": 437730,
+          "before": 24,
+          "after": 66
+        },
+        {
+          "code": 547027,
+          "before": 6,
+          "after": 48
+        },
+        {
+          "code": 551499,
+          "before": 13,
+          "after": 55
+        },
+        {
+          "code": 437505,
+          "before": 13,
+          "after": 54
+        },
+        {
+          "code": 611922,
+          "before": 13,
+          "after": 54
+        },
+        {
+          "code": 202993,
+          "before": 73,
+          "after": 33
+        },
+        {
+          "code": 149484,
+          "before": 20,
+          "after": 59
+        },
+        {
+          "code": 247412,
+          "before": 9,
+          "after": 48
+        },
+        {
+          "code": 496661,
+          "before": 71,
+          "after": 32
+        },
+        {
+          "code": 609873,
+          "before": 50,
+          "after": 89
+        },
+        {
+          "code": 626751,
+          "before": 17,
+          "after": 56
+        },
+        {
+          "code": 56979,
+          "before": 16,
+          "after": 54
+        },
+        {
+          "code": 200720,
+          "before": 90,
+          "after": 53
+        },
+        {
+          "code": 539142,
+          "before": 34,
+          "after": 71
+        },
+        {
+          "code": 235448,
+          "before": 0,
+          "after": 36
+        },
+        {
+          "code": 458249,
+          "before": 52,
+          "after": 16
+        },
+        {
+          "code": 538207,
+          "before": 57,
+          "after": 21
+        },
+        {
+          "code": 431639,
+          "before": 18,
+          "after": 53
+        },
+        {
+          "code": 223827,
+          "before": 0,
+          "after": 34
+        },
+        {
+          "code": 543968,
+          "before": 66,
+          "after": 32
+        },
+        {
+          "code": 484420,
+          "before": 63,
+          "after": 30
+        },
+        {
+          "code": 597462,
+          "before": 9,
+          "after": 40
+        },
+        {
+          "code": 511499,
+          "before": 59,
+          "after": 29
+        },
+        {
+          "code": 696104,
+          "before": 54,
+          "after": 84
+        },
+        {
+          "code": 119090,
+          "before": 29,
+          "after": 0
+        },
+        {
+          "code": 208706,
+          "before": 74,
+          "after": 45
+        },
+        {
+          "code": 216055,
+          "before": 29,
+          "after": 58
+        },
+        {
+          "code": 514356,
+          "before": 81,
+          "after": 52
+        },
+        {
+          "code": 613804,
+          "before": 8,
+          "after": 37
+        },
+        {
+          "code": 699989,
+          "before": 1,
+          "after": 30
+        },
+        {
+          "code": 122798,
+          "before": 80,
+          "after": 52
+        },
+        {
+          "code": 183015,
+          "before": 29,
+          "after": 1
+        },
+        {
+          "code": 153133,
+          "before": 76,
+          "after": 49
+        },
+        {
+          "code": 443261,
+          "before": 16,
+          "after": 43
+        },
+        {
+          "code": 508395,
+          "before": 14,
+          "after": 41
+        },
+        {
+          "code": 513418,
+          "before": 20,
+          "after": 47
+        },
+        {
+          "code": 516895,
+          "before": 61,
+          "after": 88
+        },
+        {
+          "code": 193278,
+          "before": 77,
+          "after": 51
+        },
+        {
+          "code": 243526,
+          "before": 80,
+          "after": 54
+        },
+        {
+          "code": 449429,
+          "before": 61,
+          "after": 35
+        },
+        {
+          "code": 242313,
+          "before": 43,
+          "after": 18
+        },
+        {
+          "code": 248857,
+          "before": 24,
+          "after": 49
+        },
+        {
+          "code": 637238,
+          "before": 69,
+          "after": 44
+        },
+        {
+          "code": 432830,
+          "before": 24,
+          "after": 0
+        },
+        {
+          "code": 176420,
+          "before": 23,
+          "after": 0
+        },
+        {
+          "code": 195546,
+          "before": 35,
+          "after": 58
+        },
+        {
+          "code": 200089,
+          "before": 45,
+          "after": 22
+        },
+        {
+          "code": 500033,
+          "before": 4,
+          "after": 27
+        },
+        {
+          "code": 512462,
+          "before": 23,
+          "after": 46
+        },
+        {
+          "code": 513545,
+          "before": 74,
+          "after": 51
+        },
+        {
+          "code": 514254,
+          "before": 82,
+          "after": 59
+        },
+        {
+          "code": 536661,
+          "before": 23,
+          "after": 0
+        },
+        {
+          "code": 611917,
+          "before": 26,
+          "after": 49
+        },
+        {
+          "code": 231065,
+          "before": 63,
+          "after": 85
+        },
+        {
+          "code": 496181,
+          "before": 22,
+          "after": 0
+        },
+        {
+          "code": 232351,
+          "before": 76,
+          "after": 55
+        },
+        {
+          "code": 571779,
+          "before": 40,
+          "after": 19
+        },
+        {
+          "code": 205533,
+          "before": 6,
+          "after": 26
+        },
+        {
+          "code": 244860,
+          "before": 73,
+          "after": 53
+        },
+        {
+          "code": 448047,
+          "before": 76,
+          "after": 56
+        },
+        {
+          "code": 481655,
+          "before": 4,
+          "after": 24
+        },
+        {
+          "code": 513466,
+          "before": 84,
+          "after": 64
+        },
+        {
+          "code": 155408,
+          "before": 7,
+          "after": 26
+        },
+        {
+          "code": 191866,
+          "before": 70,
+          "after": 89
+        },
+        {
+          "code": 220237,
+          "before": 1,
+          "after": 20
+        },
+        {
+          "code": 221820,
+          "before": 34,
+          "after": 15
+        },
+        {
+          "code": 442967,
+          "before": 5,
+          "after": 24
+        },
+        {
+          "code": 469142,
+          "before": 67,
+          "after": 86
+        },
+        {
+          "code": 616077,
+          "before": 13,
+          "after": 32
+        },
+        {
+          "code": 653481,
+          "before": 41,
+          "after": 22
+        },
+        {
+          "code": 174874,
+          "before": 1,
+          "after": 19
+        },
+        {
+          "code": 248056,
+          "before": 73,
+          "after": 55
+        },
+        {
+          "code": 249231,
+          "before": 76,
+          "after": 58
+        },
+        {
+          "code": 475168,
+          "before": 68,
+          "after": 86
+        },
+        {
+          "code": 489888,
+          "before": 6,
+          "after": 24
+        },
+        {
+          "code": 204561,
+          "before": 84,
+          "after": 67
+        },
+        {
+          "code": 204813,
+          "before": 18,
+          "after": 1
+        },
+        {
+          "code": 244850,
+          "before": 69,
+          "after": 86
+        },
+        {
+          "code": 444463,
+          "before": 1,
+          "after": 18
+        },
+        {
+          "code": 445087,
+          "before": 71,
+          "after": 88
+        },
+        {
+          "code": 463726,
+          "before": 10,
+          "after": 27
+        },
+        {
+          "code": 651426,
+          "before": 71,
+          "after": 88
+        },
+        {
+          "code": 180974,
+          "before": 68,
+          "after": 52
+        },
+        {
+          "code": 214590,
+          "before": 1,
+          "after": 17
+        },
+        {
+          "code": 242882,
+          "before": 2,
+          "after": 18
+        },
+        {
+          "code": 430871,
+          "before": 33,
+          "after": 17
+        },
+        {
+          "code": 433154,
+          "before": 34,
+          "after": 18
+        },
+        {
+          "code": 466075,
+          "before": 73,
+          "after": 57
+        },
+        {
+          "code": 109646,
+          "before": 15,
+          "after": 0
+        },
+        {
+          "code": 160817,
+          "before": 6,
+          "after": 21
+        },
+        {
+          "code": 173878,
+          "before": 42,
+          "after": 27
+        },
+        {
+          "code": 176297,
+          "before": 48,
+          "after": 63
+        },
+        {
+          "code": 209289,
+          "before": 8,
+          "after": 23
+        },
+        {
+          "code": 214285,
+          "before": 1,
+          "after": 16
+        },
+        {
+          "code": 219847,
+          "before": 74,
+          "after": 59
+        },
+        {
+          "code": 220627,
+          "before": 82,
+          "after": 67
+        },
+        {
+          "code": 440089,
+          "before": 76,
+          "after": 61
+        },
+        {
+          "code": 441164,
+          "before": 64,
+          "after": 79
+        },
+        {
+          "code": 460028,
+          "before": 75,
+          "after": 90
+        },
+        {
+          "code": 503139,
+          "before": 68,
+          "after": 83
+        },
+        {
+          "code": 533463,
+          "before": 72,
+          "after": 57
+        },
+        {
+          "code": 559152,
+          "before": 0,
+          "after": 15
+        },
+        {
+          "code": 560552,
+          "before": 34,
+          "after": 19
+        },
+        {
+          "code": 614071,
+          "before": 68,
+          "after": 53
+        },
+        {
+          "code": 638987,
+          "before": 38,
+          "after": 23
+        },
+        {
+          "code": 91651,
+          "before": 14,
+          "after": 0
+        },
+        {
+          "code": 216646,
+          "before": 9,
+          "after": 23
+        },
+        {
+          "code": 449434,
+          "before": 33,
+          "after": 19
+        },
+        {
+          "code": 463034,
+          "before": 79,
+          "after": 65
+        },
+        {
+          "code": 481624,
+          "before": 2,
+          "after": 16
+        },
+        {
+          "code": 493105,
+          "before": 1,
+          "after": 15
+        },
+        {
+          "code": 517052,
+          "before": 79,
+          "after": 65
+        },
+        {
+          "code": 568420,
+          "before": 70,
+          "after": 84
+        },
+        {
+          "code": 577285,
+          "before": 1,
+          "after": 15
+        },
+        {
+          "code": 592031,
+          "before": 10,
+          "after": 24
+        },
+        {
+          "code": 596777,
+          "before": 24,
+          "after": 10
+        },
+        {
+          "code": 624773,
+          "before": 24,
+          "after": 10
+        },
+        {
+          "code": 60689,
+          "before": 13,
+          "after": 0
+        },
+        {
+          "code": 83299,
+          "before": 13,
+          "after": 0
+        },
+        {
+          "code": 108413,
+          "before": 1,
+          "after": 14
+        },
+        {
+          "code": 114243,
+          "before": 53,
+          "after": 66
+        },
+        {
+          "code": 168144,
+          "before": 4,
+          "after": 17
+        },
+        {
+          "code": 200785,
+          "before": 74,
+          "after": 87
+        },
+        {
+          "code": 204480,
+          "before": 72,
+          "after": 85
+        },
+        {
+          "code": 463210,
+          "before": 75,
+          "after": 88
+        },
+        {
+          "code": 500151,
+          "before": 13,
+          "after": 0
+        },
+        {
+          "code": 101282,
+          "before": 56,
+          "after": 68
+        },
+        {
+          "code": 154043,
+          "before": 1,
+          "after": 13
+        },
+        {
+          "code": 207283,
+          "before": 14,
+          "after": 26
+        },
+        {
+          "code": 450063,
+          "before": 12,
+          "after": 0
+        },
+        {
+          "code": 482616,
+          "before": 69,
+          "after": 57
+        },
+        {
+          "code": 550615,
+          "before": 35,
+          "after": 47
+        },
+        {
+          "code": 554197,
+          "before": 5,
+          "after": 17
+        },
+        {
+          "code": 561245,
+          "before": 3,
+          "after": 15
+        },
+        {
+          "code": 172850,
+          "before": 11,
+          "after": 0
+        },
+        {
+          "code": 204580,
+          "before": 77,
+          "after": 88
+        },
+        {
+          "code": 219924,
+          "before": 75,
+          "after": 86
+        },
+        {
+          "code": 222683,
+          "before": 65,
+          "after": 54
+        },
+        {
+          "code": 244954,
+          "before": 66,
+          "after": 77
+        },
+        {
+          "code": 462635,
+          "before": 23,
+          "after": 12
+        },
+        {
+          "code": 465694,
+          "before": 49,
+          "after": 60
+        },
+        {
+          "code": 472713,
+          "before": 11,
+          "after": 0
+        },
+        {
+          "code": 474120,
+          "before": 74,
+          "after": 63
+        },
+        {
+          "code": 538007,
+          "before": 0,
+          "after": 11
+        },
+        {
+          "code": 547037,
+          "before": 1,
+          "after": 12
+        },
+        {
+          "code": 612855,
+          "before": 1,
+          "after": 12
+        },
+        {
+          "code": 627221,
+          "before": 25,
+          "after": 14
         }
       ]
     }
