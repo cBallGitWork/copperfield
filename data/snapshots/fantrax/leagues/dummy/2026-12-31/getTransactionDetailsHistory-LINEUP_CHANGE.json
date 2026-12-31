@@ -254,6 +254,7 @@
           "urlName": "dean-henderson",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "03yww",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "704"
@@ -263,8 +264,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 27, 4:14 PM: Henderson had six saves and allowed one...",
-              "typeId": "9"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:16 AM: Henderson recorded four saves and...",
+              "typeId": "14"
             }
           ],
           "rookie": false,

@@ -3,7 +3,7 @@
     "totalNumPages": 4,
     "pageNumber": 1,
     "maxResultsPerPage": 100,
-    "totalNumResults": 366
+    "totalNumResults": 370
   },
   "filterSettings": {
     "positionOrGroup": "ALL",
@@ -250,6 +250,825 @@
     "rows": [
       {
         "scorer": {
+          "teamName": "Brighton",
+          "urlName": "pascal-struijk",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Brighton_and_Hove_Albion.png",
+          "scorerId": "05mzz",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 26, 5:56 PM: Struijk generated two shots (zero on...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110240",
+          "name": "Pascal Struijk",
+          "teamShortName": "BHA",
+          "shortName": "P. Struijk"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "numInGroup": 2,
+        "txSetId": "7c4a3cr8mybupt2a",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Thu Dec 31, 2026, 12:42PM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Nottingham Forest",
+          "urlName": "neco-williams",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Nottingham_Forest.png",
+          "scorerId": "05a6e",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 9:45 AM: Williams recorded four shots (one on...",
+              "typeId": "14"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110105",
+          "name": "Neco Williams",
+          "teamShortName": "NOT",
+          "shortName": "N. Williams"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "txSetId": "7c4a3cr8mybupt2a",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Chelsea",
+          "urlName": "josh-acheampong",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Chelsea.png",
+          "scorerId": "06kwp",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 7:46 AM: Acheampong had one cross (one accurate)...",
+              "typeId": "14"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110040",
+          "name": "Josh Acheampong",
+          "teamShortName": "CHE",
+          "shortName": "J. Acheampong"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "disabled": true,
+        "numInGroup": 4,
+        "txSetId": "ujeyqsrbmybuggm2",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Thu Dec 31, 2026, 12:34PM",
+            "rowspan": 4,
+            "key": "date"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Everton",
+          "urlName": "kiernan-dewsbury-hall",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Everton.png",
+          "scorerId": "05gcc",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 30, 4:47 AM: Dewsbury-Hall generated three shots...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110050",
+          "name": "Kiernan Dewsbury-Hall",
+          "teamShortName": "EVE",
+          "shortName": "K. Dewsbury-Hall"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "disabled": true,
+        "txSetId": "ujeyqsrbmybuggm2",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Tottenham Hotspur",
+          "urlName": "james-maddison",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
+          "scorerId": "0414o",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 28, 9:19 AM: Maddison is making progress with his...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110160",
+          "name": "James Maddison",
+          "teamShortName": "TOT",
+          "shortName": "J. Maddison"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "disabled": true,
+        "txSetId": "ujeyqsrbmybuggm2",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Liverpool",
+          "urlName": "milos-kerkez",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
+          "scorerId": "06do9",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 30, 5:24 PM: Kerkez served his one-match suspension...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110070",
+          "name": "Milos Kerkez",
+          "teamShortName": "LIV",
+          "shortName": "M. Kerkez"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "disabled": true,
+        "txSetId": "ujeyqsrbmybuggm2",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "The Raccoons",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "l5kunst8msgbirdf"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Liverpool",
+          "urlName": "victor-munoz",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
+          "scorerId": "076qg",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702",
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "M,F",
+          "team": false,
+          "icons": [
+            {
+              "injuryStatus": "LATE_FITNESS_TEST",
+              "tooltip": "Illness - Late fitness test (Game-time decision) - Expected return Jan 2",
+              "typeId": "1"
+            },
+            {
+              "tooltip": "Dec 30, 2:19 PM: Munoz is not part of Liverpool's squad...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702",
+            "701"
+          ],
+          "teamId": "110070",
+          "name": "Victor Muñoz",
+          "teamShortName": "LIV",
+          "shortName": "V. Muñoz"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "numInGroup": 2,
+        "txSetId": "twkbpr64mybqajp7",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Hazza Maguazza's Redempshazza",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "ipnp5y4mmu9j7kop"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench, F",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active, M",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Thu Dec 31, 2026, 10:38AM",
+            "rowspan": 2,
+            "key": "date"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Everton",
+          "urlName": "james-tarkowski",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Everton.png",
+          "scorerId": "0427d",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 30, 4:48 AM: Tarkowski generated one shot (zero on...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110050",
+          "name": "James Tarkowski",
+          "teamShortName": "EVE",
+          "shortName": "J. Tarkowski"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "txSetId": "twkbpr64mybqajp7",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Hazza Maguazza's Redempshazza",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "ipnp5y4mmu9j7kop"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Nottingham Forest",
+          "urlName": "xaver-schlager",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Nottingham_Forest.png",
+          "scorerId": "0785g",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 30, 1:48 PM: Schlager (knee) is on the bench for...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110105",
+          "name": "Xaver Schlager",
+          "teamShortName": "NOT",
+          "shortName": "Xaver Schlager"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "disabled": true,
+        "numInGroup": 4,
+        "txSetId": "2isuvwp4mybl6se4",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Hazza Maguazza's Redempshazza",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "ipnp5y4mmu9j7kop"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "align": "LEFT",
+            "content": "Thu Dec 31, 2026, 8:15AM",
+            "rowspan": 4,
+            "key": "date"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Crystal Palace",
+          "urlName": "yeremy-pino",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
+          "scorerId": "070f9",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "702"
+          ],
+          "defaultPosId": "702",
+          "posShortNames": "M",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:16 AM: Yeremy Pino registered one shot (zero...",
+              "typeId": "14"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "702"
+          ],
+          "teamId": "110045",
+          "name": "Yeremy Pino",
+          "teamShortName": "CRY",
+          "shortName": "Y. Pino"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "disabled": true,
+        "txSetId": "2isuvwp4mybl6se4",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Hazza Maguazza's Redempshazza",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "ipnp5y4mmu9j7kop"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Arsenal",
+          "urlName": "ben-white",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Arsenal.png",
+          "scorerId": "04e1e",
+          "upcomingEventStatusId": "2",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "703"
+          ],
+          "defaultPosId": "703",
+          "posShortNames": "D",
+          "team": false,
+          "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 27, 5:50 PM: White registered one shot (one on...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "703"
+          ],
+          "teamId": "110000",
+          "name": "Ben White",
+          "teamShortName": "ARS",
+          "shortName": "B. White"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "disabled": true,
+        "txSetId": "2isuvwp4mybl6se4",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Hazza Maguazza's Redempshazza",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "ipnp5y4mmu9j7kop"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "to"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
+          "teamName": "Tottenham Hotspur",
+          "urlName": "omar-khaled-mohamed-abd-elsala-marmoush",
+          "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Tottenham_Hotspur.png",
+          "scorerId": "06rf9",
+          "teamLogo": true,
+          "posIdsNoFlex": [
+            "701"
+          ],
+          "defaultPosId": "701",
+          "posShortNames": "F",
+          "team": false,
+          "icons": [
+            {
+              "injuryStatus": "OUT_NEXT_GAME",
+              "gameDesignation": "OUT",
+              "tooltip": "Not injury related - Out for next game - Expected return Jan 6",
+              "typeId": "30"
+            },
+            {
+              "tooltip": "Dec 29, 6:29 PM: Marmoush scored a goal and received a...",
+              "typeId": "9"
+            }
+          ],
+          "rookie": false,
+          "minorsEligible": false,
+          "posIds": [
+            "701"
+          ],
+          "teamId": "110160",
+          "name": "Omar Marmoush",
+          "teamShortName": "TOT",
+          "shortName": "Omar Marmoush"
+        },
+        "itemCode": "LINEUP_CHANGE",
+        "executed": true,
+        "rosterLimitPeriod": 19,
+        "historyType": "LINEUP_CHANGE",
+        "disabled": true,
+        "txSetId": "2isuvwp4mybl6se4",
+        "period": 19,
+        "deleted": false,
+        "cells": [
+          {
+            "align": "LEFT",
+            "content": "Hazza Maguazza's Redempshazza",
+            "leagueId": "mqsjd23smsgbiqzr",
+            "key": "team",
+            "teamId": "ipnp5y4mmu9j7kop"
+          },
+          {
+            "align": "LEFT",
+            "content": "Active",
+            "key": "from"
+          },
+          {
+            "align": "LEFT",
+            "content": "Bench",
+            "key": "to"
+          },
+          {
+            "content": "19",
+            "key": "weekOrPeriod"
+          }
+        ]
+      },
+      {
+        "scorer": {
           "teamName": "Aston Villa",
           "urlName": "alysson-edward-franco-da-rocha-dos-santos",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Aston_Villa.png",
@@ -264,7 +1083,7 @@
           "icons": [
             {
               "tooltip": "Dec 30, 2:26 PM: Alysson (personal) is among the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -772,7 +1591,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -838,8 +1657,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 19, 11:44 AM: Fernandez-Pardo scored one goal to go...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 10:51 AM: Fernandez-Pardo registered one shot...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -1095,6 +1914,7 @@
           "urlName": "antonio-joao-pereira-de-albuquerque-tavares-da-silva",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "0787y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -1103,6 +1923,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 19, 3:10 PM: Silva scored one goal to go with four...",
               "typeId": "8"
@@ -1236,8 +2060,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:49 PM: Tielemans scored one goal to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 5:16 PM: Tielemans had two crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -1522,8 +2346,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 8:04 AM: Reinildo (undisclosed) is in the...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 4:18 PM: Reinildo had four crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -1588,8 +2412,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 2:48 PM: Murillo registered two shots (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:59 AM: Murillo generated three shots (one on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -2256,7 +3080,7 @@
             },
             {
               "tooltip": "Dec 30, 4:28 PM: Burn received a red card after a...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2314,6 +3138,7 @@
           "urlName": "adrien-truffert",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06uyc",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -2323,8 +3148,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:16 PM: Truffert has served his one-match...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2462,7 +3291,7 @@
             },
             {
               "tooltip": "Dec 30, 2:21 PM: Van Dijk (knee) is not in the squad for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2646,6 +3475,7 @@
           "urlName": "milos-kerkez",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
           "scorerId": "06do9",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -2655,8 +3485,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:24 PM: Kerkez served his one-match suspension...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -2773,6 +3607,7 @@
           "urlName": "yeremy-pino",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "070f9",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -2782,8 +3617,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 20, 8:28 PM: Pino assisted once to go with one shot...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:16 AM: Yeremy Pino registered one shot (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -3055,7 +3894,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 30, 1:46 PM: Munoz (knee) is not in the squad for...",
+              "tooltip": "Dec 31, 9:12 AM: Munoz (knee) remains uncertain for...",
               "typeId": "14"
             }
           ],
@@ -3459,8 +4298,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 19, 11:44 AM: Fernandez-Pardo scored one goal to go...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 10:51 AM: Fernandez-Pardo registered one shot...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -3510,6 +4349,7 @@
           "urlName": "dario-osorio",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "0794e",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -3519,8 +4359,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 27, 5:02 PM: Osorio recorded one shot (zero on goal)...",
-              "typeId": "9"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:17 AM: Osorio had two interceptions in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -3580,7 +4424,7 @@
           "icons": [
             {
               "tooltip": "Dec 30, 10:14 AM: Robertson recorded three crosses (zero...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -3655,7 +4499,7 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 30, 1:34 PM: Thiaw (head) starts Wednesday's match...",
+              "tooltip": "Dec 31, 10:29 AM: Thiaw assisted once to go with zero...",
               "typeId": "14"
             }
           ],
@@ -3792,11 +4636,11 @@
           "icons": [
             {
               "injuryStatus": "LATE_FITNESS_TEST",
-              "tooltip": "Leg - Late fitness test (Game-time decision) - Expected return Jan 2",
+              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Jan 2",
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 31, 2:46 AM: Barcola was forced off in the 69th...",
+              "tooltip": "Dec 31, 8:34 AM: Barcola (calf) has reportedly avoided...",
               "typeId": "14"
             }
           ],
@@ -3857,7 +4701,7 @@
           "icons": [
             {
               "tooltip": "Dec 30, 2:26 PM: Alysson (personal) is among the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4000,7 +4844,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4344,11 +5188,11 @@
           "icons": [
             {
               "injuryStatus": "LATE_FITNESS_TEST",
-              "tooltip": "Leg - Late fitness test (Game-time decision) - Expected return Jan 2",
+              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Jan 2",
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 31, 2:46 AM: Barcola was forced off in the 69th...",
+              "tooltip": "Dec 31, 8:34 AM: Barcola (calf) has reportedly avoided...",
               "typeId": "14"
             }
           ],
@@ -4417,7 +5261,7 @@
           "icons": [
             {
               "tooltip": "Dec 30, 2:26 PM: Alysson (personal) is among the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -4600,6 +5444,7 @@
           "urlName": "tyler-adams",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "062h7",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -4609,8 +5454,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:24 AM: Adams recorded one tackle (one won),...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 4:55 PM: Adams registered one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -4953,7 +5802,7 @@
             },
             {
               "tooltip": "Dec 30, 2:21 PM: Van Dijk (knee) is not in the squad for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -5281,6 +6130,7 @@
           "urlName": "adam-wharton",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06jgs",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -5289,6 +6139,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 27, 4:47 PM: Wharton recorded one cross (zero...",
               "typeId": "9"
@@ -5837,8 +6691,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 26, 4:04 PM: Roefs made two saves, recorded two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 2:58 PM: Roefs had two saves and allowed two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -5971,8 +6825,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 20, 8:05 PM: Hume assisted twice to go with four...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 3:30 PM: Hume registered one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -6029,6 +6883,7 @@
           "urlName": "dario-osorio",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "0794e",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -6038,8 +6893,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 27, 5:02 PM: Osorio recorded one shot (zero on goal)...",
-              "typeId": "9"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:17 AM: Osorio had two interceptions in...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -6309,8 +7168,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:01 PM: Williams generated five crosses (two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:45 AM: Williams recorded four shots (one on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -6588,8 +7447,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 2:48 PM: Murillo registered two shots (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:59 AM: Murillo generated three shots (one on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -6792,8 +7651,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 20, 8:05 PM: Hume assisted twice to go with four...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 3:30 PM: Hume registered one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -7344,7 +8203,7 @@
             },
             {
               "tooltip": "Dec 30, 5:33 PM: Gomes has served his two-match...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -7682,6 +8541,7 @@
           "urlName": "yeremy-pino",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "070f9",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -7691,8 +8551,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 20, 8:28 PM: Pino assisted once to go with one shot...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:16 AM: Yeremy Pino registered one shot (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -7827,8 +8691,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 13, 8:04 AM: Reinildo (undisclosed) is in the...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 4:18 PM: Reinildo had four crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -8034,8 +8898,8 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 23, 8:19 AM: McBurnie (quadriceps) is expected to...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 9:03 AM: McBurnie (quadriceps) has resumed...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -8177,7 +9041,7 @@
             },
             {
               "tooltip": "Dec 30, 10:12 AM: Solanke generated one shot (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8309,7 +9173,7 @@
           "icons": [
             {
               "tooltip": "Dec 30, 10:14 AM: Robertson recorded three crosses (zero...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -8373,7 +9237,7 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 30, 1:34 PM: Thiaw (head) starts Wednesday's match...",
+              "tooltip": "Dec 31, 10:29 AM: Thiaw assisted once to go with zero...",
               "typeId": "14"
             }
           ],
@@ -8639,6 +9503,7 @@
           "urlName": "rayan-vitor-simplicio-rocha",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "072wq",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -8649,8 +9514,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:53 AM: Rayan generated four shots (three on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9180,6 +10049,7 @@
           "urlName": "francisco-evanilson-de-lima-barbosa",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06p6j",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -9189,8 +10059,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 26, 4:53 PM: Evanilson registered three shots (one...",
-              "typeId": "9"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 9:40 AM: Evanilson generated four shots (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9241,6 +10115,7 @@
           "urlName": "adrien-truffert",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06uyc",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -9250,8 +10125,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:16 PM: Truffert has served his one-match...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9317,7 +10196,7 @@
             },
             {
               "tooltip": "Dec 30, 2:28 PM: Lindelof (hamstring) is not part of...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -9588,8 +10467,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 26, 7:01 PM: Murphy scored one goal to go with two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 10:46 AM: Murphy generated one shot (one on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -9655,8 +10534,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 18, 8:45 AM: Jesus (illness) has recovered and is...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 9:51 AM: Igor Jesus had three shots (two on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10263,8 +11142,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 26, 4:04 PM: Roefs made two saves, recorded two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 2:58 PM: Roefs had two saves and allowed two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -10728,8 +11607,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 2:48 PM: Murillo registered two shots (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:59 AM: Murillo generated three shots (one on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11008,7 +11887,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11207,8 +12086,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 19, 5:34 PM: Kluivert generated one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 9:11 AM: Kluivert scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11272,8 +12151,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 19, 11:44 AM: Fernandez-Pardo scored one goal to go...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 10:51 AM: Fernandez-Pardo registered one shot...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11345,8 +12224,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 20, 8:05 PM: Hume assisted twice to go with four...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 3:30 PM: Hume registered one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11552,7 +12431,7 @@
             },
             {
               "tooltip": "Dec 30, 2:19 PM: Munoz is not part of Liverpool's squad...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -11768,8 +12647,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 2:48 PM: Murillo registered two shots (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:59 AM: Murillo generated three shots (one on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -11909,8 +12788,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 18, 8:45 AM: Jesus (illness) has recovered and is...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 9:51 AM: Igor Jesus had three shots (two on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -12177,6 +13056,7 @@
           "urlName": "eli-kroupi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06xza",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -12187,8 +13067,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:45 AM: Junior Kroupi generated two shots (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -12255,8 +13139,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 4:14 PM: Mbeumo generated two crosses (two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 1:49 PM: Mbeumo assisted once to go with one...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -12394,8 +13278,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 4:14 PM: Mbeumo generated two crosses (two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 1:49 PM: Mbeumo assisted once to go with one...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -12532,11 +13416,11 @@
           "icons": [
             {
               "injuryStatus": "LATE_FITNESS_TEST",
-              "tooltip": "Leg - Late fitness test (Game-time decision) - Expected return Jan 2",
+              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Jan 2",
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 31, 2:46 AM: Barcola was forced off in the 69th...",
+              "tooltip": "Dec 31, 8:34 AM: Barcola (calf) has reportedly avoided...",
               "typeId": "14"
             }
           ],
@@ -12751,7 +13635,7 @@
             },
             {
               "tooltip": "Dec 30, 10:12 AM: Solanke generated one shot (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -12874,6 +13758,7 @@
           "urlName": "tyrick-mitchell",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "05akv",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -12882,6 +13767,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 27, 12:56 PM: Mitchell (knee) is in the starting XI...",
               "typeId": "9"
@@ -12934,6 +13823,7 @@
           "urlName": "rayan-vitor-simplicio-rocha",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "072wq",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -12944,8 +13834,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:53 AM: Rayan generated four shots (three on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -13019,8 +13913,8 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 23, 8:19 AM: McBurnie (quadriceps) is expected to...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 9:03 AM: McBurnie (quadriceps) has resumed...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -13071,6 +13965,7 @@
           "urlName": "adam-wharton",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06jgs",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -13079,6 +13974,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 27, 4:47 PM: Wharton recorded one cross (zero...",
               "typeId": "9"
@@ -13291,7 +14190,7 @@
             },
             {
               "tooltip": "Dec 30, 2:21 PM: Van Dijk (knee) is not in the squad for...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13351,8 +14250,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 19, 5:34 PM: Kluivert generated one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 9:11 AM: Kluivert scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -13425,7 +14324,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13560,7 +14459,7 @@
             },
             {
               "tooltip": "Dec 30, 2:19 PM: Munoz is not part of Liverpool's squad...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -13888,6 +14787,7 @@
           "urlName": "antonio-joao-pereira-de-albuquerque-tavares-da-silva",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "0787y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -13896,6 +14796,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 19, 3:10 PM: Silva scored one goal to go with four...",
               "typeId": "8"
@@ -14015,6 +14919,7 @@
           "urlName": "adrien-truffert",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06uyc",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -14024,8 +14929,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:16 PM: Truffert has served his one-match...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -14083,6 +14992,7 @@
           "urlName": "francisco-evanilson-de-lima-barbosa",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06p6j",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -14092,8 +15002,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 26, 4:53 PM: Evanilson registered three shots (one...",
-              "typeId": "9"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 9:40 AM: Evanilson generated four shots (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -14338,6 +15252,7 @@
           "urlName": "alex-scott",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06f8y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -14346,6 +15261,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
               "typeId": "8"
@@ -14693,11 +15612,11 @@
           "icons": [
             {
               "injuryStatus": "LATE_FITNESS_TEST",
-              "tooltip": "Leg - Late fitness test (Game-time decision) - Expected return Jan 2",
+              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Jan 2",
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 31, 2:46 AM: Barcola was forced off in the 69th...",
+              "tooltip": "Dec 31, 8:34 AM: Barcola (calf) has reportedly avoided...",
               "typeId": "14"
             }
           ],
@@ -14763,7 +15682,7 @@
             },
             {
               "tooltip": "Dec 30, 10:12 AM: Solanke generated one shot (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -14813,6 +15732,7 @@
           "urlName": "antonio-joao-pereira-de-albuquerque-tavares-da-silva",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "0787y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -14821,6 +15741,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 19, 3:10 PM: Silva scored one goal to go with four...",
               "typeId": "8"
@@ -15014,6 +15938,7 @@
           "urlName": "eli-kroupi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06xza",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -15024,8 +15949,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:45 AM: Junior Kroupi generated two shots (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -15215,6 +16144,7 @@
           "urlName": "alex-scott",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06f8y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -15223,6 +16153,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
               "typeId": "8"
@@ -15631,7 +16565,7 @@
             },
             {
               "tooltip": "Dec 30, 2:19 PM: Munoz is not part of Liverpool's squad...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -16179,6 +17113,7 @@
           "urlName": "milos-kerkez",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
           "scorerId": "06do9",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -16188,8 +17123,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:24 PM: Kerkez served his one-match suspension...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -16400,8 +17339,8 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 23, 8:19 AM: McBurnie (quadriceps) is expected to...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 9:03 AM: McBurnie (quadriceps) has resumed...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -16524,6 +17463,7 @@
           "urlName": "rayan-vitor-simplicio-rocha",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "072wq",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -16534,8 +17474,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:53 AM: Rayan generated four shots (three on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -16651,6 +17595,7 @@
           "urlName": "tyrick-mitchell",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "05akv",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -16659,6 +17604,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 27, 12:56 PM: Mitchell (knee) is in the starting XI...",
               "typeId": "9"
@@ -17001,7 +17950,7 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 30, 1:34 PM: Thiaw (head) starts Wednesday's match...",
+              "tooltip": "Dec 31, 10:29 AM: Thiaw assisted once to go with zero...",
               "typeId": "14"
             }
           ],
@@ -17149,7 +18098,7 @@
             },
             {
               "tooltip": "Dec 30, 4:28 PM: Burn received a red card after a...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17492,8 +18441,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 26, 7:01 PM: Murphy scored one goal to go with two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 10:46 AM: Murphy generated one shot (one on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -17567,7 +18516,7 @@
             },
             {
               "tooltip": "Dec 30, 5:33 PM: Gomes has served his two-match...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -17624,6 +18573,7 @@
           "urlName": "eli-kroupi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06xza",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -17634,8 +18584,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:45 AM: Junior Kroupi generated two shots (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -17896,6 +18850,7 @@
           "urlName": "alex-scott",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06f8y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -17904,6 +18859,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
               "typeId": "8"
@@ -18520,7 +19479,7 @@
             },
             {
               "tooltip": "Dec 30, 10:12 AM: Solanke generated one shot (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -19204,7 +20163,7 @@
           "icons": [
             {
               "tooltip": "Dec 30, 10:14 AM: Robertson recorded three crosses (zero...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -19401,7 +20360,7 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 30, 2:22 PM: Emersonn (knee) is on the bench for...",
+              "tooltip": "Dec 31, 7:50 AM: Emersonn generated one clearance in...",
               "typeId": "14"
             }
           ],
@@ -19475,7 +20434,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -19601,6 +20560,7 @@
           "urlName": "rayan-vitor-simplicio-rocha",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "072wq",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -19611,8 +20571,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:53 AM: Rayan generated four shots (three on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -19735,6 +20699,7 @@
           "urlName": "jorgen-strand-larsen",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06mow",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -19744,8 +20709,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 27, 1:01 PM: Strand Larsen (ankle) is on the bench...",
-              "typeId": "9"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:31 AM: Strand Larsen generated one shot (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -20329,6 +21298,7 @@
           "urlName": "milos-kerkez",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
           "scorerId": "06do9",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -20338,8 +21308,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:24 PM: Kerkez served his one-match suspension...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -20538,8 +21512,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 18, 8:45 AM: Jesus (illness) has recovered and is...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 9:51 AM: Igor Jesus had three shots (two on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -20678,7 +21652,7 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 30, 1:40 PM: Le Fee (knee) is on the bench for...",
+              "tooltip": "Dec 31, 3:47 PM: Le Fee made three tackles (two won) in...",
               "typeId": "14"
             }
           ],
@@ -20802,6 +21776,7 @@
           "urlName": "alex-scott",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06f8y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -20810,6 +21785,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
               "typeId": "8"
@@ -21154,8 +22133,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 26, 4:04 PM: Roefs made two saves, recorded two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 2:58 PM: Roefs had two saves and allowed two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -21345,6 +22324,7 @@
           "urlName": "adam-smith",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "02lp5",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -21353,6 +22333,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 14, 5:24 AM: Smith generated one clearance in...",
               "typeId": "8"
@@ -21406,6 +22390,7 @@
           "urlName": "alex-scott",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06f8y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -21414,6 +22399,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
               "typeId": "8"
@@ -21487,8 +22476,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 4:17 PM: Mainoo had two tackles (two won), one...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 2:39 PM: Mainoo completed a season-high 81...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -21628,8 +22617,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 2:48 PM: Murillo registered two shots (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:59 AM: Murillo generated three shots (one on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -22594,8 +23583,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:49 PM: Tielemans scored one goal to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 5:16 PM: Tielemans had two crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -23018,7 +24007,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 30, 1:46 PM: Munoz (knee) is not in the squad for...",
+              "tooltip": "Dec 31, 9:12 AM: Munoz (knee) remains uncertain for...",
               "typeId": "14"
             }
           ],
@@ -23203,6 +24192,7 @@
           "urlName": "alex-scott",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06f8y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -23211,6 +24201,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
               "typeId": "8"
@@ -23698,7 +24692,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -24030,7 +25024,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 30, 1:46 PM: Munoz (knee) is not in the squad for...",
+              "tooltip": "Dec 31, 9:12 AM: Munoz (knee) remains uncertain for...",
               "typeId": "14"
             }
           ],
@@ -24504,8 +25498,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:49 PM: Tielemans scored one goal to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 5:16 PM: Tielemans had two crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -24696,6 +25690,7 @@
           "urlName": "eli-kroupi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06xza",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -24706,8 +25701,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:45 AM: Junior Kroupi generated two shots (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -24927,8 +25926,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 26, 7:01 PM: Murphy scored one goal to go with two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 10:46 AM: Murphy generated one shot (one on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -25629,8 +26628,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 20, 7:56 PM: Mukiele scored one goal to go with...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 4:51 PM: Mukiele had six crosses (zero accurate)...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -26311,8 +27310,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 4:17 PM: Mainoo had two tackles (two won), one...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 2:39 PM: Mainoo completed a season-high 81...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -26651,7 +27650,7 @@
           "icons": [
             {
               "tooltip": "Dec 30, 2:26 PM: Alysson (personal) is among the...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -26926,7 +27925,7 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 30, 1:39 PM: Dorgu (undisclosed) starts against...",
+              "tooltip": "Dec 31, 1:59 PM: Dorgu recorded a season-high eight...",
               "typeId": "14"
             }
           ],
@@ -27394,6 +28393,7 @@
           "urlName": "tyler-adams",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "062h7",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -27403,8 +28403,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:24 AM: Adams recorded one tackle (one won),...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 4:55 PM: Adams registered one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -27540,8 +28544,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:55 PM: Fernandes assisted once to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 1:42 PM: Fernandes scored one goal to go with...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -27751,7 +28755,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 30, 1:46 PM: Munoz (knee) is not in the squad for...",
+              "tooltip": "Dec 31, 9:12 AM: Munoz (knee) remains uncertain for...",
               "typeId": "14"
             }
           ],
@@ -28153,8 +29157,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:55 PM: Fernandes assisted once to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 1:42 PM: Fernandes scored one goal to go with...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -28359,7 +29363,7 @@
             },
             {
               "tooltip": "Dec 30, 2:19 PM: Munoz is not part of Liverpool's squad...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -28615,6 +29619,7 @@
           "urlName": "james-hill",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "061vb",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -28623,6 +29628,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "injuryStatus": "LATE_FITNESS_TEST",
               "tooltip": "Head - Late fitness test (Game-time decision) - Expected return Jan 2",
@@ -28847,8 +29856,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:49 PM: Tielemans scored one goal to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 5:16 PM: Tielemans had two crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -29097,6 +30106,7 @@
           "urlName": "alex-scott",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06f8y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -29105,6 +30115,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 23, 10:15 AM: Scott (head) was not on the injury...",
               "typeId": "8"
@@ -29315,8 +30329,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 2:47 PM: Delap registered three shots (one on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:37 AM: Delap scored one goal to go with three...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -29451,7 +30465,7 @@
           "icons": [
             {
               "tooltip": "Dec 30, 10:14 AM: Robertson recorded three crosses (zero...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -30344,7 +31358,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 30, 1:46 PM: Munoz (knee) is not in the squad for...",
+              "tooltip": "Dec 31, 9:12 AM: Munoz (knee) remains uncertain for...",
               "typeId": "14"
             }
           ],
@@ -30660,6 +31674,7 @@
           "urlName": "milos-kerkez",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
           "scorerId": "06do9",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -30669,8 +31684,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:24 PM: Kerkez served his one-match suspension...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -31411,8 +32430,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:01 PM: Williams generated five crosses (two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:45 AM: Williams recorded four shots (one on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -31678,11 +32697,11 @@
           "icons": [
             {
               "injuryStatus": "LATE_FITNESS_TEST",
-              "tooltip": "Leg - Late fitness test (Game-time decision) - Expected return Jan 2",
+              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Jan 2",
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 31, 2:46 AM: Barcola was forced off in the 69th...",
+              "tooltip": "Dec 31, 8:34 AM: Barcola (calf) has reportedly avoided...",
               "typeId": "14"
             }
           ],
@@ -32040,8 +33059,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 2:47 PM: Delap registered three shots (one on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:37 AM: Delap scored one goal to go with three...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -32102,11 +33121,11 @@
           "icons": [
             {
               "injuryStatus": "LATE_FITNESS_TEST",
-              "tooltip": "Leg - Late fitness test (Game-time decision) - Expected return Jan 2",
+              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Jan 2",
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 31, 2:46 AM: Barcola was forced off in the 69th...",
+              "tooltip": "Dec 31, 8:34 AM: Barcola (calf) has reportedly avoided...",
               "typeId": "14"
             }
           ],
@@ -32382,7 +33401,7 @@
             },
             {
               "tooltip": "Dec 30, 2:19 PM: Munoz is not part of Liverpool's squad...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -32443,7 +33462,7 @@
           "icons": [
             {
               "tooltip": "Dec 30, 10:14 AM: Robertson recorded three crosses (zero...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -32781,7 +33800,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -32995,7 +34014,7 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 31, 3:07 AM: Ndoye (hip) underwent a scan at the...",
+              "tooltip": "Dec 31, 3:07 AM: Ndoye suffered a suspected hip flexor...",
               "typeId": "14"
             }
           ],
@@ -33130,11 +34149,11 @@
           "icons": [
             {
               "injuryStatus": "LATE_FITNESS_TEST",
-              "tooltip": "Leg - Late fitness test (Game-time decision) - Expected return Jan 2",
+              "tooltip": "Calf - Late fitness test (Game-time decision) - Expected return Jan 2",
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 31, 2:46 AM: Barcola was forced off in the 69th...",
+              "tooltip": "Dec 31, 8:34 AM: Barcola (calf) has reportedly avoided...",
               "typeId": "14"
             }
           ],
@@ -33332,7 +34351,7 @@
           "icons": [
             {
               "tooltip": "Dec 30, 10:14 AM: Robertson recorded three crosses (zero...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -33602,8 +34621,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 29, 10:54 AM: Hall has been managed between matches...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 10:32 AM: Hall had two shots (zero on goal),...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -33870,6 +34889,7 @@
           "urlName": "eli-kroupi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06xza",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -33880,8 +34900,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:45 AM: Junior Kroupi generated two shots (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -34090,8 +35114,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:55 PM: Fernandes assisted once to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 1:42 PM: Fernandes scored one goal to go with...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -34154,6 +35178,7 @@
           "urlName": "rayan-vitor-simplicio-rocha",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "072wq",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -34164,8 +35189,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:53 AM: Rayan generated four shots (three on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -34970,6 +35999,7 @@
           "urlName": "milos-kerkez",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
           "scorerId": "06do9",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -34979,8 +36009,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:24 PM: Kerkez served his one-match suspension...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -35245,6 +36279,7 @@
           "urlName": "adrien-truffert",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06uyc",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -35254,8 +36289,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:16 PM: Truffert has served his one-match...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -35378,6 +36417,7 @@
           "urlName": "rayan-vitor-simplicio-rocha",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "072wq",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -35388,8 +36428,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:53 AM: Rayan generated four shots (three on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -35516,8 +36560,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:49 PM: Tielemans scored one goal to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 5:16 PM: Tielemans had two crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -35568,6 +36612,7 @@
           "urlName": "antonio-joao-pereira-de-albuquerque-tavares-da-silva",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "0787y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -35576,6 +36621,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 19, 3:10 PM: Silva scored one goal to go with four...",
               "typeId": "8"
@@ -35705,13 +36754,14 @@
           "team": false,
           "icons": [
             {
-              "injuryStatus": "LATE_FITNESS_TEST",
-              "tooltip": "Groin - Late fitness test (Game-time decision) - Expected return Jan 2",
-              "typeId": "1"
+              "injuryStatus": "OUT_NEXT_GAME",
+              "gameDesignation": "OUT",
+              "tooltip": "Groin - Out for next game - Expected return Jan 16",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 10:39 AM: Sarr has resumed collective training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -36387,7 +37437,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -36455,8 +37505,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 19, 5:34 PM: Kluivert generated one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 9:11 AM: Kluivert scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -36908,6 +37958,7 @@
           "urlName": "adam-wharton",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06jgs",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -36916,6 +37967,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 27, 4:47 PM: Wharton recorded one cross (zero...",
               "typeId": "9"
@@ -36983,8 +38038,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 4:10 PM: Maguire registered two shots (zero on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 2:04 PM: Maguire registered one shot (zero on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -37327,7 +38382,7 @@
             },
             {
               "tooltip": "Dec 30, 2:19 PM: Munoz is not part of Liverpool's squad...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -37462,7 +38517,7 @@
             },
             {
               "tooltip": "Dec 30, 2:19 PM: Munoz is not part of Liverpool's squad...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -37802,8 +38857,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 20, 7:56 PM: Mukiele scored one goal to go with...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 4:51 PM: Mukiele had six crosses (zero accurate)...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -37927,6 +38982,7 @@
           "urlName": "james-hill",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "061vb",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -37935,6 +38991,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "injuryStatus": "LATE_FITNESS_TEST",
               "tooltip": "Head - Late fitness test (Game-time decision) - Expected return Jan 2",
@@ -38082,7 +39142,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -39015,6 +40075,7 @@
           "urlName": "jorgen-strand-larsen",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06mow",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "701"
@@ -39024,8 +40085,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 27, 1:01 PM: Strand Larsen (ankle) is on the bench...",
-              "typeId": "9"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:31 AM: Strand Larsen generated one shot (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -39096,13 +40161,14 @@
           "team": false,
           "icons": [
             {
-              "injuryStatus": "LATE_FITNESS_TEST",
-              "tooltip": "Groin - Late fitness test (Game-time decision) - Expected return Jan 2",
-              "typeId": "1"
+              "injuryStatus": "OUT_NEXT_GAME",
+              "gameDesignation": "OUT",
+              "tooltip": "Groin - Out for next game - Expected return Jan 16",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 10:39 AM: Sarr has resumed collective training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -39234,8 +40300,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 2:45 PM: Gibbs-White had five shots (one on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:42 AM: Gibbs-White scored one goal to go with...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -39292,6 +40358,7 @@
           "urlName": "adrien-truffert",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06uyc",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -39301,8 +40368,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:16 PM: Truffert has served his one-match...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -39706,13 +40777,14 @@
           "team": false,
           "icons": [
             {
-              "injuryStatus": "LATE_FITNESS_TEST",
-              "tooltip": "Groin - Late fitness test (Game-time decision) - Expected return Jan 2",
-              "typeId": "1"
+              "injuryStatus": "OUT_NEXT_GAME",
+              "gameDesignation": "OUT",
+              "tooltip": "Groin - Out for next game - Expected return Jan 16",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 10:39 AM: Sarr has resumed collective training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -39853,8 +40925,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 2:45 PM: Gibbs-White had five shots (one on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:42 AM: Gibbs-White scored one goal to go with...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -39914,13 +40986,14 @@
           "team": false,
           "icons": [
             {
-              "injuryStatus": "LATE_FITNESS_TEST",
-              "tooltip": "Groin - Late fitness test (Game-time decision) - Expected return Jan 2",
-              "typeId": "1"
+              "injuryStatus": "OUT_NEXT_GAME",
+              "gameDesignation": "OUT",
+              "tooltip": "Groin - Out for next game - Expected return Jan 16",
+              "typeId": "30"
             },
             {
-              "tooltip": "Dec 24, 1:44 PM: Sarr (groin) has trained the past two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 10:39 AM: Sarr has resumed collective training...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -39982,6 +41055,7 @@
           "urlName": "milos-kerkez",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
           "scorerId": "06do9",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -39991,8 +41065,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:24 PM: Kerkez served his one-match suspension...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -40199,7 +41277,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -40341,7 +41419,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 30, 1:46 PM: Munoz (knee) is not in the squad for...",
+              "tooltip": "Dec 31, 9:12 AM: Munoz (knee) remains uncertain for...",
               "typeId": "14"
             }
           ],
@@ -40476,8 +41554,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:49 PM: Tielemans scored one goal to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 5:16 PM: Tielemans had two crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -40605,6 +41683,7 @@
           "urlName": "eli-kroupi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06xza",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -40615,8 +41694,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:45 AM: Junior Kroupi generated two shots (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -40688,8 +41771,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 4:17 PM: Mainoo had two tackles (two won), one...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 2:39 PM: Mainoo completed a season-high 81...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -40739,6 +41822,7 @@
           "urlName": "eli-kroupi",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06xza",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -40749,8 +41833,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:23 AM: Kroupi registered one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:45 AM: Junior Kroupi generated two shots (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -41162,7 +42250,7 @@
             },
             {
               "tooltip": "Dec 30, 4:40 PM: Kamada picked up his fifth Premier...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -41563,7 +42651,7 @@
             },
             {
               "tooltip": "Dec 30, 10:12 AM: Solanke generated one shot (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -41687,6 +42775,7 @@
           "urlName": "adam-wharton",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06jgs",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -41695,6 +42784,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 27, 4:47 PM: Wharton recorded one cross (zero...",
               "typeId": "9"
@@ -41980,7 +43073,7 @@
             },
             {
               "tooltip": "Dec 30, 10:12 AM: Solanke generated one shot (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -42111,8 +43204,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:49 PM: Tielemans scored one goal to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 5:16 PM: Tielemans had two crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -42438,6 +43531,7 @@
           "urlName": "james-hill",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "061vb",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -42446,6 +43540,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "injuryStatus": "LATE_FITNESS_TEST",
               "tooltip": "Head - Late fitness test (Game-time decision) - Expected return Jan 2",
@@ -42585,7 +43683,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 30, 1:46 PM: Munoz (knee) is not in the squad for...",
+              "tooltip": "Dec 31, 9:12 AM: Munoz (knee) remains uncertain for...",
               "typeId": "14"
             }
           ],
@@ -42651,7 +43749,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 30, 1:46 PM: Munoz (knee) is not in the squad for...",
+              "tooltip": "Dec 31, 9:12 AM: Munoz (knee) remains uncertain for...",
               "typeId": "14"
             }
           ],
@@ -42783,7 +43881,7 @@
               "typeId": "1"
             },
             {
-              "tooltip": "Dec 30, 1:46 PM: Munoz (knee) is not in the squad for...",
+              "tooltip": "Dec 31, 9:12 AM: Munoz (knee) remains uncertain for...",
               "typeId": "14"
             }
           ],
@@ -43340,8 +44438,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 29, 10:54 AM: Hall has been managed between matches...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 10:32 AM: Hall had two shots (zero on goal),...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -43553,8 +44651,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 29, 10:54 AM: Hall has been managed between matches...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 10:32 AM: Hall had two shots (zero on goal),...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -45131,8 +46229,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 29, 10:54 AM: Hall has been managed between matches...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 10:32 AM: Hall had two shots (zero on goal),...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -46022,8 +47120,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 19, 11:44 AM: Fernandez-Pardo scored one goal to go...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 10:51 AM: Fernandez-Pardo registered one shot...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -46342,6 +47440,7 @@
           "urlName": "marcus-tavernier",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "0639x",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -46351,6 +47450,10 @@
           "posShortNames": "M,F",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 14, 5:24 AM: Tavernier generated two crosses (two...",
               "typeId": "8"
@@ -46690,8 +47793,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 4:17 PM: Mainoo had two tackles (two won), one...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 2:39 PM: Mainoo completed a season-high 81...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -46962,7 +48065,7 @@
             },
             {
               "tooltip": "Dec 30, 10:12 AM: Solanke generated one shot (one on...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -47449,7 +48552,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -48126,6 +49229,7 @@
           "urlName": "antonio-joao-pereira-de-albuquerque-tavares-da-silva",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "0787y",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -48134,6 +49238,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 19, 3:10 PM: Silva scored one goal to go with four...",
               "typeId": "8"
@@ -48201,8 +49309,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 19, 11:44 AM: Fernandez-Pardo scored one goal to go...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 10:51 AM: Fernandez-Pardo registered one shot...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -48715,8 +49823,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 19, 11:44 AM: Fernandez-Pardo scored one goal to go...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 10:51 AM: Fernandez-Pardo registered one shot...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -48972,6 +50080,7 @@
           "urlName": "yeremy-pino",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "070f9",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -48981,8 +50090,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 20, 8:28 PM: Pino assisted once to go with one shot...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:16 AM: Yeremy Pino registered one shot (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -49549,8 +50662,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:46 PM: Rashford scored one goal to go with two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 1:42 PM: Rashford scored one goal and assisted...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -49893,6 +51006,7 @@
           "urlName": "rayan-vitor-simplicio-rocha",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "072wq",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702",
@@ -49903,8 +51017,12 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 14, 5:22 AM: Rayan recorded four shots (one on goal)...",
-              "typeId": "8"
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
+              "tooltip": "Dec 31, 8:53 AM: Rayan generated four shots (three on...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -50512,7 +51630,7 @@
             },
             {
               "tooltip": "Dec 30, 4:40 PM: Kamada picked up his fifth Premier...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -50773,6 +51891,7 @@
           "urlName": "adam-wharton",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "06jgs",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "702"
@@ -50781,6 +51900,10 @@
           "posShortNames": "M",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 27, 4:47 PM: Wharton recorded one cross (zero...",
               "typeId": "9"
@@ -50920,8 +52043,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 20, 7:56 PM: Mukiele scored one goal to go with...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 4:51 PM: Mukiele had six crosses (zero accurate)...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -51263,8 +52386,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 19, 5:34 PM: Kluivert generated one shot (zero on...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 9:11 AM: Kluivert scored one goal to go with two...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -51338,7 +52461,7 @@
             },
             {
               "tooltip": "Dec 30, 2:16 PM: Gakpo (undisclosed) is absent from...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -51470,8 +52593,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 2:47 PM: Delap registered three shots (one on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:37 AM: Delap scored one goal to go with three...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -51937,8 +53060,8 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 18, 3:32 PM: Maeda has been an unused substitute in...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 7:48 AM: Maeda registered three tackles (one...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -52078,8 +53201,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 4:19 PM: Shaw generated one tackle (zero won)...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 2:25 PM: Shaw recorded one cross (one accurate)...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -52212,8 +53335,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 19, 11:44 AM: Fernandez-Pardo scored one goal to go...",
-              "typeId": "8"
+              "tooltip": "Dec 31, 10:51 AM: Fernandez-Pardo registered one shot...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -52689,7 +53812,7 @@
           "team": false,
           "icons": [
             {
-              "tooltip": "Dec 30, 2:22 PM: Emersonn (knee) is on the bench for...",
+              "tooltip": "Dec 31, 7:50 AM: Emersonn generated one clearance in...",
               "typeId": "14"
             }
           ],
@@ -52750,6 +53873,7 @@
           "urlName": "milos-kerkez",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Liverpool.png",
           "scorerId": "06do9",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -52759,8 +53883,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:24 PM: Kerkez served his one-match suspension...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -52949,8 +54077,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 2:47 PM: Delap registered three shots (one on...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 9:37 AM: Delap scored one goal to go with three...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -53022,8 +54150,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:46 PM: Rashford scored one goal to go with two...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 1:42 PM: Rashford scored one goal and assisted...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -53501,7 +54629,7 @@
             },
             {
               "tooltip": "Dec 30, 4:40 PM: Kamada picked up his fifth Premier...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -53775,7 +54903,7 @@
               "typeId": "30"
             },
             {
-              "tooltip": "Dec 31, 3:07 AM: Ndoye (hip) underwent a scan at the...",
+              "tooltip": "Dec 31, 3:07 AM: Ndoye suffered a suspected hip flexor...",
               "typeId": "14"
             }
           ],
@@ -53847,8 +54975,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 4:17 PM: Mainoo had two tackles (two won), one...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 2:39 PM: Mainoo completed a season-high 81...",
+              "typeId": "14"
             }
           ],
           "rookie": false,
@@ -54038,7 +55166,7 @@
           "icons": [
             {
               "tooltip": "Dec 30, 10:08 AM: Minteh recorded one shot (one on goal)...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -54089,6 +55217,7 @@
           "urlName": "adrien-truffert",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06uyc",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -54098,8 +55227,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:16 PM: Truffert has served his one-match...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -54223,6 +55356,7 @@
           "urlName": "adrien-truffert",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Bournemouth.png",
           "scorerId": "06uyc",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -54232,8 +55366,12 @@
           "team": false,
           "icons": [
             {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
+            {
               "tooltip": "Dec 30, 5:16 PM: Truffert has served his one-match...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -54568,8 +55706,8 @@
               "typeId": "32"
             },
             {
-              "tooltip": "Dec 27, 3:49 PM: Tielemans scored one goal to go with...",
-              "typeId": "9"
+              "tooltip": "Dec 31, 5:16 PM: Tielemans had two crosses (zero...",
+              "typeId": "14"
             }
           ],
           "rookie": false,

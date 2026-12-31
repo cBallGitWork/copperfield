@@ -325,7 +325,7 @@
             },
             {
               "tooltip": "Dec 30, 4:40 PM: Kamada picked up his fifth Premier...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
@@ -366,6 +366,7 @@
           "urlName": "tyrick-mitchell",
           "headshotUrl": "https://fantraximg.com/assets/images/logos/sportsteam/epl/Crystal_Palace.png",
           "scorerId": "05akv",
+          "upcomingEventStatusId": "2",
           "teamLogo": true,
           "posIdsNoFlex": [
             "703"
@@ -374,6 +375,10 @@
           "posShortNames": "D",
           "team": false,
           "icons": [
+            {
+              "tooltip": "Expected to play in upcoming/current game",
+              "typeId": "32"
+            },
             {
               "tooltip": "Dec 27, 12:56 PM: Mitchell (knee) is in the starting XI...",
               "typeId": "9"
@@ -626,7 +631,7 @@
             },
             {
               "tooltip": "Dec 30, 4:40 PM: Kamada picked up his fifth Premier...",
-              "typeId": "14"
+              "typeId": "9"
             }
           ],
           "rookie": false,
