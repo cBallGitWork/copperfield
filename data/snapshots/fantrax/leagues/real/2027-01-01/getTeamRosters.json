@@ -311,7 +311,7 @@
         {
           "id": "067yv",
           "position": "F",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "068ym",
@@ -344,11 +344,6 @@
           "status": "ACTIVE"
         },
         {
-          "id": "070f9",
-          "position": "M",
-          "status": "RESERVE"
-        },
-        {
           "id": "04e1e",
           "position": "D",
           "status": "ACTIVE"
@@ -377,6 +372,11 @@
           "id": "04y92",
           "position": "M",
           "status": "RESERVE"
+        },
+        {
+          "id": "06r2g",
+          "position": "F",
+          "status": "ACTIVE"
         }
       ],
       "salaryCap": 200
@@ -478,7 +478,7 @@
         {
           "id": "06ybp",
           "position": "F",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "05gcc",
@@ -488,7 +488,7 @@
         {
           "id": "05mzz",
           "position": "D",
-          "status": "RESERVE"
+          "status": "ACTIVE"
         },
         {
           "id": "0414o",
@@ -613,13 +613,13 @@
       "teamName": "If anyone can, Bannan can",
       "rosterItems": [
         {
-          "id": "04fk8",
-          "position": "D",
-          "status": "RESERVE"
-        },
-        {
           "id": "06hze",
           "position": "M",
+          "status": "ACTIVE"
+        },
+        {
+          "id": "06v0t",
+          "position": "F",
           "status": "ACTIVE"
         },
         {
@@ -645,7 +645,7 @@
         {
           "id": "06uyc",
           "position": "D",
-          "status": "ACTIVE"
+          "status": "RESERVE"
         },
         {
           "id": "05r8o",
