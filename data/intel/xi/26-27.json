@@ -2,7 +2,7 @@
   "manifest": {
     "season": "26-27",
     "gameweek": 19,
-    "exportedAt": "2026-12-31T22:07:19.911Z",
+    "exportedAt": "2027-01-01T16:00:08.646Z",
     "rows": 20,
     "sources": [
       {
@@ -15,7 +15,7 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-31T22:07:19.911Z",
+  "fetchedAt": "2027-01-01T16:00:08.646Z",
   "source": "rotowire+ffscout",
   "clubs": {
     "LEE": {
@@ -289,10 +289,6 @@
       "lineup": "predicted",
       "absent": [
         {
-          "code": 209365,
-          "status": "QUES"
-        },
-        {
           "code": 221820,
           "status": "QUES"
         },
@@ -306,6 +302,10 @@
         },
         {
           "code": 535301,
+          "status": "OUT"
+        },
+        {
+          "code": 209365,
           "status": "OUT"
         },
         {
@@ -785,10 +785,6 @@
       ],
       "lineup": "predicted",
       "absent": [
-        {
-          "code": 593174,
-          "status": "QUES"
-        },
         {
           "code": 432830,
           "status": "OUT"
