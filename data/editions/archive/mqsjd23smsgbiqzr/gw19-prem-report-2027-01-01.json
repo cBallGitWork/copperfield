@@ -1,0 +1,476 @@
+{
+  "slug": "gw19-prem-report-2027-01-01",
+  "kind": "match-report",
+  "leagueId": "mqsjd23smsgbiqzr",
+  "period": 19,
+  "gameweek": 19,
+  "filedAt": "2027-01-02T00:14:29.437Z",
+  "expiresAt": null,
+  "edition": "Friday Prem Report",
+  "byline": "The Back Page",
+  "headline": "Leeds break Everton before the break",
+  "deck": "Leeds United beat Everton 3-1",
+  "body": "",
+  "subjects": [
+    "match-report:gw19:2027-01-01"
+  ],
+  "image": null,
+  "face": {
+    "code": 435997,
+    "name": "Okafor",
+    "clubId": 13,
+    "position": null
+  },
+  "ties": [],
+  "extras": {
+    "reports": [
+      {
+        "fixtureCode": 2645380,
+        "kickoff": "2027-01-01T20:00:00Z",
+        "home": {
+          "code": 2,
+          "score": 3,
+          "goals": [
+            "Okafor 09",
+            "Longstaff 24",
+            "Calvert-Lewin 45"
+          ],
+          "assists": [
+            "Calvert-Lewin 09",
+            "Tanaka 24"
+          ],
+          "manager": "Daniel Farke",
+          "lineup": {
+            "formation": "3-4-2-1",
+            "lines": [
+              [
+                {
+                  "name": "Trafford",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.5
+                }
+              ],
+              [
+                {
+                  "name": "Justin",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.5
+                },
+                {
+                  "name": "Elvedi",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.1
+                },
+                {
+                  "name": "Muharemovic",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.1
+                }
+              ],
+              [
+                {
+                  "name": "Bogle",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Nmecha",
+                    "minute": "90+1",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 5.6
+                },
+                {
+                  "name": "Ampadu",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.1
+                },
+                {
+                  "name": "Tanaka",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "James",
+                    "minute": "83",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 6.2
+                },
+                {
+                  "name": "Gudmundsson",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Rodon",
+                    "minute": "83",
+                    "booked": false,
+                    "mark": null
+                  },
+                  "mark": 5.6
+                }
+              ],
+              [
+                {
+                  "name": "Longstaff",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Stach",
+                    "minute": "70",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 7.9
+                },
+                {
+                  "name": "Okafor",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Wilson",
+                    "minute": "70",
+                    "booked": false,
+                    "mark": 2.5
+                  },
+                  "mark": 6.7
+                }
+              ],
+              [
+                {
+                  "name": "Calvert-Lewin",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 7.2
+                }
+              ]
+            ],
+            "unused": [
+              "Bijol",
+              "Zetterer",
+              "Bard",
+              "Gruev"
+            ]
+          },
+          "next": "Manchester City (h)"
+        },
+        "away": {
+          "code": 11,
+          "score": 1,
+          "goals": [
+            "Alcaraz 80"
+          ],
+          "assists": [],
+          "manager": "David Moyes",
+          "lineup": {
+            "formation": "4-2-3-1",
+            "lines": [
+              [
+                {
+                  "name": "Pickford",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.5
+                }
+              ],
+              [
+                {
+                  "name": "O'Brien",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5.1
+                },
+                {
+                  "name": "Tarkowski",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 4.5
+                },
+                {
+                  "name": "Branthwaite",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Keane",
+                    "minute": "57",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 2.5
+                },
+                {
+                  "name": "Mykolenko",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3
+                }
+              ],
+              [
+                {
+                  "name": "Armstrong",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 3.5
+                },
+                {
+                  "name": "Garner",
+                  "booked": true,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 5
+                }
+              ],
+              [
+                {
+                  "name": "Röhl",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Grealish",
+                    "minute": "46",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 3.5
+                },
+                {
+                  "name": "Dewsbury-Hall",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "George",
+                    "minute": "78",
+                    "booked": false,
+                    "mark": 3.5
+                  },
+                  "mark": 4.5
+                },
+                {
+                  "name": "Alcaraz",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": null,
+                  "mark": 8.4
+                }
+              ],
+              [
+                {
+                  "name": "Johnson",
+                  "booked": false,
+                  "sentOff": false,
+                  "replacedBy": {
+                    "name": "Barry",
+                    "minute": "46",
+                    "booked": false,
+                    "mark": 3.4
+                  },
+                  "mark": 3.4
+                }
+              ]
+            ],
+            "unused": [
+              "Graham",
+              "Travers",
+              "King",
+              "Dibling",
+              "Maitland-Niles"
+            ]
+          },
+          "next": "Aston Villa (h)"
+        },
+        "halfTime": {
+          "home": 3,
+          "away": 0
+        },
+        "venue": "Elland Road",
+        "attendance": 37060,
+        "referee": "Farai Hallam",
+        "standfirst": "Leeds United beat Everton 3-1 after scoring twice in 15 minutes early on.",
+        "account": "Noah Okafor put Leeds ahead in the 9th minute, running on to a pass on the break from Dominic Calvert-Lewin and finishing low into the corner. Sean Longstaff added a second 15 minutes after Okafor's goal, meeting a pass from Ao Tanaka and striking from distance. Calvert-Lewin made it three on half-time, finishing into the top corner.\nJarrad Branthwaite went off injured for Everton after 57 minutes. Charly Alcaraz pulled one back with 10 minutes left, scoring from outside the box.",
+        "sections": [
+          {
+            "head": "Alcaraz strikes for Everton",
+            "pitch": "Charly Alcaraz had three shots for Everton across the match, his goal among them, and he was paid one defensive point.",
+            "stake": "A free agent, eight points."
+          },
+          {
+            "head": "Longstaff and Okafor score",
+            "pitch": "Sean Longstaff has three goals in the league this season, his strike in the first half the latest of them. Noah Okafor moved on to five league goals this season with the opener, the goal that gave Leeds their lead.",
+            "stake": "Longstaff, a free agent, eight points; Okafor, a free agent, six points."
+          },
+          {
+            "head": "Calvert-Lewin scores and makes",
+            "pitch": "Dominic Calvert-Lewin took five shots, and his goal just before the interval brought him to 11 for the season in the league.",
+            "stake": "Cowthenbeef have him, for nine points against GlengarryHearts."
+          }
+        ],
+        "keyStats": [
+          {
+            "label": "Points",
+            "value": "Calvert-Lewin 9 (Cowthenbeef), Longstaff 8, Alcaraz 8, Okafor 6"
+          },
+          {
+            "label": "Shots",
+            "value": "14 (6 on target) v 9 (2)"
+          },
+          {
+            "label": "xG",
+            "value": "Leeds 2.42, Everton 0.71"
+          },
+          {
+            "label": "Saves",
+            "value": "Pickford 3"
+          },
+          {
+            "label": "DefCon",
+            "value": "Gudmundsson 2, O'Brien 2, Garner 2"
+          },
+          {
+            "label": "Off before the hour",
+            "value": "Röhl 46, Branthwaite 57 (injured), Johnson 46"
+          },
+          {
+            "label": "Most shots",
+            "value": "Calvert-Lewin 5 (3 on target, 1 goal)"
+          },
+          {
+            "label": "Chances created",
+            "value": "Muharemovic 1, Justin 1, Tanaka 1 (1 assist), Gudmundsson 1, Longstaff 1, Calvert-Lewin 1 (1 assist), Okafor 1, Wilson 1, Stach 1, Röhl 1, Alcaraz 1, Mykolenko 1, Grealish 1, Keane 1"
+          },
+          {
+            "label": "Top xG",
+            "value": "Calvert-Lewin 1.41, Okafor 0.40"
+          }
+        ],
+        "star": {
+          "name": "Alcaraz",
+          "club": "Everton",
+          "holder": null,
+          "mark": 8.4,
+          "did": "1 goal"
+        },
+        "rows": [
+          {
+            "minute": "09",
+            "kind": "Goal",
+            "side": "home",
+            "text": "Okafor (Calvert-Lewin)"
+          },
+          {
+            "minute": "24",
+            "kind": "Goal",
+            "side": "home",
+            "text": "Longstaff (Tanaka)"
+          },
+          {
+            "minute": "45",
+            "kind": "Goal",
+            "side": "home",
+            "text": "Calvert-Lewin"
+          },
+          {
+            "minute": "46",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Barry for Johnson"
+          },
+          {
+            "minute": "46",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Grealish for Röhl"
+          },
+          {
+            "minute": "46",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Mykolenko"
+          },
+          {
+            "minute": "57",
+            "kind": "Sub",
+            "side": "away",
+            "text": "Keane for Branthwaite, injured"
+          },
+          {
+            "minute": "70",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Wilson for Okafor"
+          },
+          {
+            "minute": "70",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Stach for Longstaff"
+          },
+          {
+            "minute": "76",
+            "kind": "Booked",
+            "side": "home",
+            "text": "Bogle"
+          },
+          {
+            "minute": "78",
+            "kind": "Sub",
+            "side": "away",
+            "text": "George for Dewsbury-Hall"
+          },
+          {
+            "minute": "80",
+            "kind": "Goal",
+            "side": "away",
+            "text": "Alcaraz"
+          },
+          {
+            "minute": "83",
+            "kind": "Sub",
+            "side": "home",
+            "text": "James for Tanaka"
+          },
+          {
+            "minute": "83",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Rodon for Gudmundsson"
+          },
+          {
+            "minute": "89",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Armstrong"
+          },
+          {
+            "minute": "90",
+            "kind": "Booked",
+            "side": "away",
+            "text": "Garner"
+          },
+          {
+            "minute": "90+1",
+            "kind": "Sub",
+            "side": "home",
+            "text": "Nmecha for Bogle"
+          }
+        ],
+        "video": "pllvH1hVEmI"
+      }
+    ]
+  }
+}
